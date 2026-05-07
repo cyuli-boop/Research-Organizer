@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ADAPT Research Organizer — MIT Urban Risk Lab</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--surface:#f9fafb;--surface2:#f3f4f6;
+  --border:#e5e7eb;--border-md:#d1d5db;
+  --text:#111827;--text2:#374151;--muted:#6b7280;
+  --accent:#1e40af;--accent-h:#1d3a8a;--accent-light:#eff6ff;
+  --amber-bg:#fffbeb;--amber-bd:#f59e0b;--amber-text:#78350f;
+  --danger:#dc2626;--radius:6px;
+  --font:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html,body{height:100%;font-family:var(--font);font-size:13.5px;line-height:1.5;color:var(--text);background:var(--bg)}
+body{display:flex;flex-direction:column;overflow:hidden}
+
+/* ── Header ── */
+#hdr{height:50px;display:flex;align-items:center;padding:0 16px;gap:10px;border-bottom:1px solid var(--border);background:var(--bg);flex-shrink:0;z-index:10}
+.hdr-title{font-weight:600;font-size:14.5px;margin-right:auto}
+.hdr-title small{font-weight:400;color:var(--muted);font-size:12.5px}
+
+/* ── Buttons ── */
+.btn{display:inline-flex;align-items:center;gap:4px;padding:5px 11px;font-size:12.5px;font-family:var(--font);border:1px solid var(--border-md);border-radius:var(--radius);background:var(--bg);color:var(--text);cursor:pointer;white-space:nowrap;transition:background .1s}
+.btn:hover{background:var(--surface2)}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-primary:hover{background:var(--accent-h)}
+.btn-sm{padding:3px 9px;font-size:12px}
+.btn-icon{padding:3px 6px;border:none;background:transparent;cursor:pointer;color:var(--muted);border-radius:4px;font-size:13px;line-height:1;font-family:var(--font)}
+.btn-icon:hover{background:var(--surface2);color:var(--danger)}
+.btn-danger{color:var(--danger);border-color:#fca5a5}
+.btn-danger:hover{background:#fef2f2}
+
+/* ── Layout ── */
+#app-body{display:flex;flex:1;overflow:hidden}
+#main{flex:1;display:flex;flex-direction:column;overflow:hidden;min-width:0}
+.tab-nav{display:flex;border-bottom:1px solid var(--border);background:var(--surface);flex-shrink:0;padding:0 12px}
+.tab-btn{padding:10px 15px;background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-1px;font-family:var(--font);font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.tab-btn.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:500}
+.tab-btn:hover:not(.active){color:var(--text2)}
+.tab-panel{display:none;flex:1;overflow:auto;padding:18px 20px}
+.tab-panel.active{display:block}
+
+/* ══════════════════════════════════════════════════════
+   TAB 1 — SWIMLANE (special: flex column, no padding)
+══════════════════════════════════════════════════════ */
+#t1{padding:0}
+#t1.active{display:flex!important;flex-direction:column}
+
+.sl-topbar{padding:11px 18px 10px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border);flex-shrink:0;background:var(--bg)}
+.sl-topbar h2{font-size:15px;font-weight:600}
+.badge{display:inline-flex;align-items:center;padding:2px 9px;font-size:11.5px;font-weight:600;border-radius:20px;background:var(--amber-bg);color:var(--amber-text);border:1px solid var(--amber-bd)}
+.sl-actions{margin-left:auto;display:flex;gap:7px}
+
+.swimlane{flex:1;display:flex;overflow:hidden;min-height:0}
+
+/* Pool column */
+.pool-col{width:272px;min-width:272px;flex-shrink:0;display:flex;flex-direction:column;border-right:2px solid var(--border-md);overflow:hidden;background:var(--surface)}
+.pool-hdr{padding:8px 12px;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid var(--border);flex-shrink:0;background:var(--surface2);display:flex;align-items:center;justify-content:space-between}
+.pool-count-badge{font-size:10px;background:var(--border);color:var(--muted);border-radius:10px;padding:1px 6px;font-weight:600}
+.pool-search{padding:6px 8px;border-bottom:1px solid var(--border);flex-shrink:0;background:var(--surface2)}
+.pool-search input{width:100%;padding:4px 8px;font-size:12px;font-family:var(--font);border:1px solid var(--border-md);border-radius:4px;outline:none;background:var(--bg);color:var(--text)}
+.pool-search input:focus{border-color:var(--accent)}
+.pool-cards-wrap{flex:1;overflow-y:auto;padding:6px 7px;display:flex;flex-direction:column}
+.pool-mod-hdr{font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;padding:9px 3px 4px;margin-top:3px}
+.pool-mod-hdr:first-child{padding-top:3px;margin-top:0}
+
+/* Pool cards */
+.pool-card{border:1px solid var(--border-md);border-radius:5px;padding:7px 9px;cursor:grab;user-select:none;background:var(--bg);margin-bottom:4px;transition:box-shadow .1s}
+.pool-card:active{cursor:grabbing}
+.pool-card:hover{box-shadow:0 2px 5px rgba(0,0,0,.09)}
+.pool-card.pc-flagged{border-color:var(--amber-bd);background:var(--amber-bg)}
+.pool-card.dragging{opacity:.4;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.pc-top{display:flex;align-items:center;gap:5px;margin-bottom:4px}
+.pc-num{font-size:11px;font-weight:700;color:var(--muted);min-width:24px}
+.pc-flag{background:none;border:none;cursor:pointer;font-size:14px;color:var(--border-md);padding:0;line-height:1}
+.pc-flag.on{color:var(--amber-bd)}
+.pc-flag:hover{color:var(--amber-text)}
+.pc-notes-btn{background:none;border:none;cursor:pointer;font-size:11px;color:var(--border-md);padding:0 2px;line-height:1}
+.pc-notes-btn.has-notes{color:var(--accent)}
+.pc-notes-btn:hover{color:var(--text)}
+.pc-prog{font-size:10px;color:var(--muted);background:var(--surface2);border-radius:10px;padding:1px 6px;font-weight:600;margin-left:auto;white-space:nowrap;flex-shrink:0}
+.pc-text{font-size:12px;line-height:1.4;color:var(--text2)}
+.pc-notes-ta{width:100%;margin-top:6px;padding:5px 7px;font-size:12px;border:1px solid var(--border-md);border-radius:4px;resize:vertical;font-family:var(--font);color:var(--text2);background:var(--bg);min-height:52px}
+.pc-notes-ta:focus{outline:none;border-color:var(--accent)}
+
+/* Framework area */
+.fw-area{flex:1;display:flex;overflow-x:auto;overflow-y:hidden}
+.fw-col{width:215px;min-width:215px;flex-shrink:0;display:flex;flex-direction:column;border-right:1px solid var(--border);overflow-y:auto;overflow-x:hidden}
+.fw-hdr{position:sticky;top:0;z-index:3;background:var(--surface2);border-bottom:2px solid var(--border-md);padding:8px 10px;font-size:12px;font-weight:700;flex-shrink:0;color:var(--text);letter-spacing:.01em}
+.fw-hdr small{display:block;font-size:10px;font-weight:400;color:var(--muted);margin-top:1px}
+
+/* Unplaced tray */
+.unplaced-tray{background:var(--surface);border-bottom:2px solid var(--border-md);padding:6px 8px;flex-shrink:0;transition:background .12s,box-shadow .12s}
+.unplaced-tray.dz-over{background:var(--accent-light)!important;box-shadow:inset 0 0 0 2px var(--accent)}
+.tray-lbl{font-size:9px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.tray-cards{display:flex;flex-direction:column;gap:3px;min-height:22px;max-height:150px;overflow-y:auto}
+
+/* Dimension buckets */
+.bucket{border-bottom:1px solid var(--border);padding:6px 8px;min-height:62px;flex-shrink:0;transition:background .12s,box-shadow .12s}
+.bucket.dz-over{background:var(--accent-light)!important;box-shadow:inset 0 0 0 2px var(--accent)}
+.bucket.unsure{background:var(--amber-bg);border-top:2px solid var(--amber-bd);margin-top:3px}
+.bucket.unsure.dz-over{box-shadow:inset 0 0 0 2px var(--amber-bd);background:#fef9c3!important}
+.bucket-lbl{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:5px;outline:none;word-break:break-word;line-height:1.3}
+.bucket-lbl:focus{color:var(--text);background:var(--accent-light);border-radius:3px;outline:1px solid var(--accent);padding:0 3px}
+.bucket.unsure .bucket-lbl{color:var(--amber-text)}
+.bucket-lbl.unsure-fixed{cursor:default}
+.bucket-cards{display:flex;flex-direction:column;gap:3px;min-height:22px}
+
+/* Mini-cards */
+.mini-card{border:1px solid var(--border);border-radius:4px;padding:4px 6px;background:var(--bg);cursor:grab;user-select:none;font-size:11.5px;line-height:1.35;color:var(--text2);display:flex;align-items:flex-start;gap:4px;transition:box-shadow .1s;position:relative}
+.mini-card:hover{box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.mini-card:active{cursor:grabbing}
+.mini-card.dragging{opacity:.3}
+.mc-num{font-size:10px;font-weight:700;color:var(--muted);white-space:nowrap;flex-shrink:0;margin-top:1px}
+.mc-text{flex:1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.mc-rm{flex-shrink:0;background:none;border:none;cursor:pointer;color:var(--border-md);font-size:11px;line-height:1;padding:0;opacity:0;margin-left:2px;margin-top:1px}
+.mini-card:hover .mc-rm{opacity:1}
+.mc-rm:hover{color:var(--danger)}
+
+/* ══════════════════════════════════════════════════════
+   TABS 2–4 (shared components)
+══════════════════════════════════════════════════════ */
+.sec-hdr{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sec-hdr h2{font-size:15px;font-weight:600}
+.sec-actions{margin-left:auto;display:flex;gap:7px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius)}
+
+/* Tab 2 cards */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:16px;margin-top:4px}
+.m-card{border:1px solid var(--border-md);border-radius:var(--radius);background:var(--bg);display:flex;flex-direction:column}
+.card-hdr{display:flex;align-items:center;padding:9px 13px;border-bottom:1px solid var(--border);background:var(--surface);gap:8px}
+.card-name{flex:1;font-weight:600;font-size:14px;outline:none;background:transparent;min-width:80px}
+.card-name:focus{background:var(--accent-light);border-radius:3px;box-shadow:inset 0 0 0 2px var(--accent);padding:0 4px}
+.card-cits{display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--border)}
+.cit-item{padding:7px 11px;border-right:1px solid var(--border)}
+.cit-item:last-child{border-right:none}
+.cit-item label{display:block;font-size:10px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.cit-item [contenteditable]{display:block;outline:none;min-height:18px;font-size:12px;line-height:1.4}
+.cit-item [contenteditable]:focus{background:var(--accent-light);border-radius:3px}
+.card-body{padding:11px 13px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-fld label{display:block;font-size:10.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.card-fld [contenteditable]{display:block;outline:none;min-height:38px;font-size:13px;line-height:1.5;padding:5px 8px;border:1px solid var(--border);border-radius:4px;background:var(--surface)}
+.card-fld [contenteditable]:focus{background:var(--accent-light);border-color:var(--accent)}
+
+/* Tab 3 assumptions table */
+.a-table{width:100%;border-collapse:collapse;font-size:13px}
+.a-table th{background:var(--surface);border-bottom:2px solid var(--border-md);border-right:1px solid var(--border);padding:7px 11px;text-align:left;font-weight:600;position:sticky;top:0;z-index:2}
+.a-table td{border-bottom:1px solid var(--border);border-right:1px solid var(--border);padding:0;vertical-align:top}
+.a-table td.rnum{padding:7px 8px;color:var(--muted);text-align:center;width:34px;font-size:12px}
+.a-table td.del-c{width:34px;text-align:center;padding:5px 3px;vertical-align:middle}
+.ce{display:block;width:100%;min-height:30px;padding:5px 8px;outline:none;white-space:pre-wrap;word-break:break-word;line-height:1.5}
+.ce:focus{background:var(--accent-light);box-shadow:inset 0 0 0 2px var(--accent)}
+.ce[data-f="layer"]{min-width:58px;text-align:center}
+.ce[data-f="assumption"],.ce[data-f="reasoning"],.ce[data-f="reviewerQ"]{min-width:190px}
+
+/* Tab 4 accordion & ref tables */
+.acc{border:1px solid var(--border-md);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.acc-toggle{width:100%;display:flex;align-items:center;padding:11px 15px;background:var(--surface);border:none;cursor:pointer;font-family:var(--font);font-size:14px;font-weight:600;text-align:left;gap:9px;border-bottom:1px solid transparent}
+.acc-toggle.open{border-bottom-color:var(--border)}
+.acc-toggle .chev{font-size:10px;color:var(--muted);transition:transform .2s;display:inline-block}
+.acc-toggle.open .chev{transform:rotate(90deg)}
+.acc-body{display:none;padding:14px}
+.acc-body.open{display:block}
+.ref-tbl{width:100%;border-collapse:collapse;font-size:12.5px;margin-bottom:10px}
+.ref-tbl th{background:var(--surface2);border:1px solid var(--border);padding:6px 9px;text-align:left;font-weight:600;font-size:12px}
+.ref-tbl td{border:1px solid var(--border);padding:0;vertical-align:top}
+.ref-tbl td.del-c{width:34px;text-align:center;padding:5px 3px;vertical-align:middle}
+.rc{display:block;padding:6px 9px;outline:none;min-height:30px;white-space:pre-wrap;word-break:break-word;line-height:1.5}
+.rc:focus{background:var(--accent-light);box-shadow:inset 0 0 0 2px var(--accent)}
+.rc[data-f="option"]{min-width:150px;font-weight:500}
+.rc[data-f="pros"],.rc[data-f="cons"],.rc[data-f="bestUsed"]{min-width:170px}
+.rc[data-f="citation"]{min-width:150px;font-style:italic;color:var(--muted)}
+
+/* ── Sidebar ── */
+#sidebar{width:370px;min-width:370px;border-left:1px solid var(--border);display:flex;flex-direction:column;background:var(--bg);overflow:hidden;flex-shrink:0;transition:width .2s,min-width .2s,border .2s}
+#sidebar.collapsed{width:0;min-width:0;border-left:none}
+.sb-hdr{padding:9px 13px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:9px;flex-shrink:0}
+.sb-title{font-weight:600;font-size:13px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text2)}
+.sb-body{flex:1;overflow-y:auto;padding:14px;font-size:13px;line-height:1.75;color:var(--text2);white-space:pre-wrap;word-break:break-word}
+.sb-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;color:var(--muted);text-align:center;gap:10px;padding:24px}
+.sb-empty .ico{font-size:30px}
+.sb-foot{padding:9px 13px;border-top:1px solid var(--border);display:flex;gap:8px;flex-shrink:0}
+
+/* ── Misc ── */
+.empty-msg{color:var(--muted);font-size:12.5px;margin-top:14px}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border-md);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:var(--muted)}
+.spinner{display:inline-block;width:16px;height:16px;border:2px solid var(--border-md);border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="hdr-title">ADAPT Research Organizer <small>— MIT Urban Risk Lab</small></div>
+  <button class="btn btn-sm" onclick="saveSnapshot()">&#8595; Save snapshot</button>
+  <label class="btn btn-sm" style="cursor:pointer">&#8593; Load snapshot<input type="file" accept=".json" style="display:none" onchange="loadSnapshot(event)"></label>
+  <button class="btn btn-sm" id="sb-toggle-btn" onclick="toggleSidebar()">&#9776; PDF Reader</button>
+</header>
+
+<div id="app-body">
+  <div id="main">
+    <nav class="tab-nav">
+      <button class="tab-btn active" onclick="switchTab('t1',this)">Question Mapping</button>
+      <button class="tab-btn" onclick="switchTab('t2',this)">Method Decision Log</button>
+      <button class="tab-btn" onclick="switchTab('t3',this)">Assumptions Register</button>
+      <button class="tab-btn" onclick="switchTab('t4',this)">Layer Reference</button>
+    </nav>
+
+    <!-- ══ TAB 1 — SWIMLANE ══ -->
+    <div id="t1" class="tab-panel active">
+      <div class="sl-topbar">
+        <h2>Question Mapping</h2>
+        <span class="badge" id="flag-count">0 flagged</span>
+        <div class="sl-actions">
+          <button class="btn btn-sm" onclick="exportQuestionsCSV()">Export CSV</button>
+          <button class="btn btn-sm btn-danger" onclick="clearPlacements()">Clear placements</button>
+        </div>
+      </div>
+      <div class="swimlane">
+        <div class="pool-col">
+          <div class="pool-hdr">Question Pool <span class="pool-count-badge" id="pool-badge">58</span></div>
+          <div class="pool-search"><input type="text" placeholder="Filter by text or Q#…" oninput="filterPool(this.value)"></div>
+          <div class="pool-cards-wrap" id="pool-wrap"></div>
+        </div>
+        <div class="fw-area" id="fw-area"></div>
+      </div>
+    </div>
+
+    <!-- ══ TAB 2 ══ -->
+    <div id="t2" class="tab-panel">
+      <div class="sec-hdr">
+        <h2>Method Decision Log</h2>
+        <div class="sec-actions">
+          <button class="btn btn-sm" onclick="addCard()">+ New combination</button>
+          <button class="btn btn-sm" onclick="exportCardsJSON()">Export JSON</button>
+        </div>
+      </div>
+      <div id="cards-grid" class="cards-grid"></div>
+      <p id="cards-empty" class="empty-msg">No combinations yet. Click &ldquo;+ New combination&rdquo; to add one.</p>
+    </div>
+
+    <!-- ══ TAB 3 ══ -->
+    <div id="t3" class="tab-panel">
+      <div class="sec-hdr">
+        <h2>Assumptions Register</h2>
+        <div class="sec-actions">
+          <button class="btn btn-sm" onclick="addAssumption()">+ Add assumption</button>
+          <button class="btn btn-sm" onclick="exportAssumptionsCSV()">Export CSV</button>
+        </div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="a-table">
+          <thead><tr>
+            <th style="width:34px">#</th>
+            <th>Assumption</th>
+            <th style="width:62px;text-align:center">Layer</th>
+            <th>Reasoning</th>
+            <th>Reviewer question it anticipates</th>
+            <th style="width:34px"></th>
+          </tr></thead>
+          <tbody id="a-tbody"></tbody>
+        </table>
+      </div>
+      <p id="a-empty" class="empty-msg">No assumptions yet.</p>
+    </div>
+
+    <!-- ══ TAB 4 ══ -->
+    <div id="t4" class="tab-panel">
+      <div class="sec-hdr"><h2>Layer Reference</h2></div>
+      <div class="acc" id="acc1">
+        <button class="acc-toggle open" onclick="toggleAcc('acc1')"><span class="chev">&#9654;</span>Layer 1 &mdash; Dimension Frameworks</button>
+        <div class="acc-body open">
+          <div class="tbl-wrap" style="margin-bottom:10px">
+            <table class="ref-tbl"><thead><tr><th>Framework Option</th><th>Pros</th><th>Cons</th><th>Best used when</th><th>Citation</th><th style="width:34px"></th></tr></thead><tbody id="ref1-tbody"></tbody></table>
+          </div>
+          <button class="btn btn-sm" onclick="addRefRow('layer1')">+ Add option</button>
+        </div>
+      </div>
+      <div class="acc" id="acc2">
+        <button class="acc-toggle open" onclick="toggleAcc('acc2')"><span class="chev">&#9654;</span>Layer 2 &mdash; Calculation Methods</button>
+        <div class="acc-body open">
+          <div class="tbl-wrap" style="margin-bottom:10px">
+            <table class="ref-tbl"><thead><tr><th>Method Option</th><th>Pros</th><th>Cons</th><th>Best used when</th><th>Citation</th><th style="width:34px"></th></tr></thead><tbody id="ref2-tbody"></tbody></table>
+          </div>
+          <button class="btn btn-sm" onclick="addRefRow('layer2')">+ Add option</button>
+        </div>
+      </div>
+      <div class="acc" id="acc3">
+        <button class="acc-toggle open" onclick="toggleAcc('acc3')"><span class="chev">&#9654;</span>Layer 3 &mdash; Weighting Schemes</button>
+        <div class="acc-body open">
+          <div class="tbl-wrap" style="margin-bottom:10px">
+            <table class="ref-tbl"><thead><tr><th>Weighting Option</th><th>Pros</th><th>Cons</th><th>Best used when</th><th>Citation</th><th style="width:34px"></th></tr></thead><tbody id="ref3-tbody"></tbody></table>
+          </div>
+          <button class="btn btn-sm" onclick="addRefRow('layer3')">+ Add option</button>
+        </div>
+      </div>
+    </div>
+  </div><!-- /main -->
+
+  <!-- ══ SIDEBAR ══ -->
+  <aside id="sidebar">
+    <div class="sb-hdr">
+      <span class="sb-title" id="sb-filename">PDF Reader</span>
+      <button class="btn btn-sm" onclick="copyExcerpt()">Copy excerpt</button>
+      <button class="btn-icon" onclick="toggleSidebar()" title="Close">&#10005;</button>
+    </div>
+    <div id="sb-body" class="sb-body">
+      <div class="sb-empty">
+        <div class="ico">&#128196;</div>
+        <div>Upload a paper to read alongside your mapping work</div>
+        <label class="btn" style="cursor:pointer;margin-top:6px">Choose PDF<input type="file" id="pdf-input" accept=".pdf" style="display:none" onchange="loadPDF(event)"></label>
+        <div style="color:var(--muted);font-size:12px;margin-top:6px">Berke &amp; Godschalk &middot; Flanagan &middot; OECD Handbook &middot; Cutter et al.</div>
+      </div>
+    </div>
+    <div class="sb-foot" id="sb-foot" style="display:none">
+      <label class="btn btn-sm" style="cursor:pointer">&#8593; New PDF<input type="file" accept=".pdf" style="display:none" onchange="loadPDF(event)"></label>
+      <button class="btn btn-sm" onclick="copyExcerpt()">Copy excerpt</button>
+    </div>
+  </aside>
+</div>
+
+<script>
+// ─── PDF.js ───────────────────────────────────────────────────────────────────
+if (typeof pdfjsLib !== 'undefined') {
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+}
+
+// ─── Static data ─────────────────────────────────────────────────────────────
+const MODULES = [
+  {name:'Getting Started',          from:1,  to:5},
+  {name:'Long-Term Housing Vision', from:6,  to:12},
+  {name:'Situational Mapping',      from:13, to:17},
+  {name:'Post-Disaster Housing',    from:18, to:48},
+  {name:'Resilient Housing',        from:49, to:58}
+];
+
+const Q_TEXT = [
+  "Do you have a core planning team that handles housing preparation and response for disasters?",
+  "Does each member of your core disaster housing planning team have clear roles and responsibilities?",
+  "Have you ensured that your broader committee that informs the disaster housing planning process is representative of your entire community, including STT, local government, private, and nonprofit partners?",
+  "Does each member of your broader committee have clear roles and responsibilities that pertain to disaster housing planning and recovery?",
+  "Have you established formal agreements to clarify each member’s roles, capabilities, and gaps in supporting recovery and mitigation efforts?",
+  "Have you assessed the effectiveness of previous community outreach?",
+  "Have you assessed which outreach methods work best for each stakeholder in your community?",
+  "Have you analyzed how well your current local housing plan reflects your community’s long-term housing vision?",
+  "Have you identified concrete, tangible objectives to be completed that will accomplish each long-term housing goal?",
+  "Have you integrated your long-term housing goals and objectives into your community’s current/active housing plans?",
+  "Have you drafted community outreach materials regarding your long-term housing vision and goals?",
+  "Have you already begun community outreach regarding your long-term housing vision and goals?",
+  "Have you used mapping tools (e.g., GIS, HAZUS, RAPT, etc.) before?",
+  "Have you mapped the hazards in your community?",
+  "Have you mapped the vulnerabilities in your community?",
+  "Have you mapped the risks in your community?",
+  "Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?",
+  "Have you set housing recovery objectives for each part of the recovery timeline?",
+  "Have you tested your housing priorities in the context of the most likely and most extreme scenario?",
+  "Have you created and formalized a recovery sequence of delivery?",
+  "Have you assessed existing federal grey-skies and blue skies housing programs?",
+  "Have you assessed the existing state, tribe, and territory roles in housing programs?",
+  "Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?",
+  "Have you determined which members of your team are responsible for each program?",
+  "Have you assessed previous instances of disaster declarations in your community with the goal of improving the process?",
+  "Do you have a damage assessment team?",
+  "Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?",
+  "Have you assessed previous experience with sheltering and temporary housing in your community with the goal of improving the process?",
+  "Do you have internal and/or external databases for sheltering and temporary housing?",
+  "Have you mapped your sheltering and temporary housing options?",
+  "Has your team assessed the temporary direct housing options?",
+  "Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?",
+  "Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?",
+  "Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?",
+  "Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?",
+  "Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?",
+  "Is your community’s permitting and inspections process laid out such that it is clear and comprehensible to your planning team(s)?",
+  "Have you tested your permitting and inspections streamlining methods in scenario planning exercises?",
+  "Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?",
+  "Have you assessed your community’s existing construction capacity with the goal of determining efficacy in a disaster scenario?",
+  "Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?",
+  "Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community’s construction capacity?",
+  "Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?",
+  "Does your plan have specific measures to prevent housing discrimination?",
+  "Have you connected with community partners for feedback on the inclusivity and equity of your plan?",
+  "Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community’s housing recovery process?",
+  "Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community’s housing recovery process?",
+  "Have you compared and prioritized state and federal programs for permanent housing based on how difficult they would be to implement and how much impact they would have in your community’s housing recovery process?",
+  "Have you identified housing resilience goals and objectives for your community?",
+  "Have you tested your resilience goals and objectives in scenario planning exercises?",
+  "Have you set a post-disaster rebuilding strategy for your community that considers both the relocation of development to safer areas and the implementation of new, disaster-resilient building standards?",
+  "To encourage safer rebuilding, has your community implemented incentives that include updated zoning requirements, tax rate adjustments, and construction standards?",
+  "Have you tested your housing resilience measures using both likely and extreme disaster scenarios?",
+  "Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?",
+  "Have you identified, assessed, and planned for STT funding opportunities aimed at building housing resilience in your community?",
+  "Have you reviewed the equity of your housing resilience plans, specifically addressing potential sources of discrimination, coercion, and bias?",
+  "Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?",
+  "Have you begun outreach to engage the public around your community’s progress towards its resilient housing goals?"
+];
+
+const FRAMEWORKS = [
+  {id:'sendai', label:'Sendai Framework',   sub:'2015–2030'},
+  {id:'berke',  label:'Berke et al.',        sub:'Plan quality lens'},
+  {id:'cdri',   label:'CDRI Hybrid',         sub:'Cross-sectoral'},
+  {id:'fema',   label:'FEMA THIRA',          sub:'Disaster-cycle'},
+  {id:'bric',   label:'BRIC',                sub:'Empirically validated'}
+];
+
+const DEFAULT_DIMENSIONS = {
+  sendai: ['P1: Understand Risk','P2: Strengthen Governance','P3: Invest in DRR','P4: Enhance Preparedness'],
+  berke:  ['Goals','Fact Base','Policies','Implementation','Monitoring & Evaluation','Coordination'],
+  cdri:   ['Physical','Social','Economic','Institutional','Natural'],
+  fema:   ['Prevention','Protection','Mitigation','Response','Recovery'],
+  bric:   ['Social','Economic','Community Capital','Institutional','Infrastructure','Environmental']
+};
+
+const DEFAULT_LAYER_REF = {
+  layer1:[
+    {id:'l1_1',option:'Sendai Framework',pros:'Internationally validated, used by UNDRR for cross-country comparison, maps well to government planning cycles',cons:'4 priorities are very broad, may obscure within-dimension variation, not designed for municipal scale',bestUsed:'Comparing across countries or reporting to international bodies',citation:'UNDRR Sendai Framework 2015–2030'},
+    {id:'l1_2',option:'Berke et al.',pros:'Directly grounded in plan quality evaluation, captures institutional coordination and spatial targeting, most applicable to planning documents like ADAPT produces',cons:'Focuses on formal plans not operational readiness, requires plans to exist to score',bestUsed:'ADAPT questions touch governance, planning integration, and policy consistency',citation:'Berke & Godschalk 2009; Berke et al. 2015/2019'},
+    {id:'l1_3',option:'CDRI Hybrid',pros:'Cross-sectoral by design, covers physical/social/economic/institutional/natural in one framework, widely used in Asia-Pacific contexts',cons:'Dimensions may overlap in practice, originally designed for Likert not binary data',bestUsed:'Questions span infrastructure and community capacity together',citation:'CDRI 2014'},
+    {id:'l1_4',option:'FEMA THIRA',pros:'Operationally grounded, disaster-cycle structure maps to pre/during/post phases, directly applicable to US municipal context',cons:'Federal framing may not match local scale, capability definitions are prescriptive',bestUsed:'Questions map to response and recovery functions',citation:'FEMA THIRA/STRA methodology documents'},
+    {id:'l1_5',option:'BRIC',pros:'Most empirically validated against actual disaster outcomes, 6 domains well-defined, strongest external validity argument',cons:'Originally built for county-level census data not planning checklists, some domains may not have matching ADAPT questions',bestUsed:'Making an argument that your score predicts real outcomes',citation:'Cutter et al. 2010'}
+  ],
+  layer2:[
+    {id:'l2_1',option:'Geometric Composite Index',pros:'Mathematically penalizes imbalance across dimensions, a single zero dimension drags the whole score down, one output easy to communicate',cons:'Single number hides where gaps are, sensitive to how dimensions are defined, normative assumption that balance matters more than excellence',bestUsed:'Communicating overall preparedness to a non-technical audience or comparing across jurisdictions',citation:'Vernaccini et al. DPM'},
+    {id:'l2_2',option:'Multi-Dimensional Radar Profile',pros:'Directly answers “why does it have to be one number,” shows shape of preparedness not just level, makes gaps visible by dimension',cons:'No single number makes comparison harder, profile interpretation requires more sophistication from the reader',bestUsed:'The goal is diagnostic and actionable for a specific municipality',citation:'CDRI radar visualization approach'}
+  ],
+  layer3:[
+    {id:'l3_1',option:'Equal weighting',pros:'Transparent, replicable, no expert bias, easiest to defend methodologically',cons:'Treats a legislation question the same as an awareness question, normative silence is itself a choice',bestUsed:'Establishing a baseline to compare other schemes against',citation:'Freudenberg 2003; Rall et al.'},
+    {id:'l3_2',option:'AHP Expert weighting',pros:'Captures domain knowledge systematically, pairwise comparison forces explicit tradeoffs, well-documented method',cons:'Requires expert panel which takes time, results sensitive to who the experts are',bestUsed:'You have access to experienced planners willing to complete a structured survey',citation:'Saaty 1980'},
+    {id:'l3_3',option:'Criticality-tier weighting',pros:'Directly captures that some steps matter more in high-vulnerability contexts, permanent institutional changes weighted more than awareness tasks',cons:'Tier assignments are themselves normative, risk of researcher bias in tier decisions',bestUsed:'Questions vary substantially in permanence and institutional weight, as in ADAPT',citation:'Berke & Godschalk 2009'},
+    {id:'l3_4',option:'Social vulnerability weighting',pros:'Grounds the score in who is actually at risk, justifies differential weighting with empirical data',cons:'Requires SVI data overlay which is a separate data layer, adds complexity',bestUsed:'The goal is equity-aware preparedness scoring',citation:'Flanagan et al. 2011'},
+    {id:'l3_5',option:'Hazard-exposure weighting',pros:'Makes score conditional on actual risk context, same capacity means different things in different hazard environments',cons:'Requires hazard data input, less generalizable across contexts',bestUsed:'Comparing municipalities with different hazard profiles',citation:'FEMA THIRA methodology; Vernaccini et al. DPM'},
+    {id:'l3_6',option:'Coverage / depth weighting',pros:'Weights questions by scope of what they cover, deeper or broader steps count more',cons:'Scope is difficult to operationalize from binary answers alone, requires sub-question analysis like Texas A&M matrix',bestUsed:'You have gone deeper than step-level to sub-question content',citation:'OECD Handbook on Composite Indicators 2008'}
+  ]
+};
+
+function buildDefaultQuestions() {
+  return Q_TEXT.map((text, i) => ({id: i+1, text, flagged: false, notes: ''}));
+}
+
+function buildDefaultPlacements(questions) {
+  const p = {};
+  questions.forEach(q => {
+    p[q.id] = {sendai: null, berke: null, cdri: null, fema: null, bric: null};
+  });
+  return p;
+}
+
+// ─── Storage ──────────────────────────────────────────────────────────────────
+const SK = {
+  questions:   'adapt_v2_questions',
+  placements:  'adapt_v2_placements',
+  dimensions:  'adapt_v2_dimensions',
+  cards:       'adapt_v1_cards',
+  assumptions: 'adapt_v1_assumptions',
+  layerRef:    'adapt_v1_layerRef',
+  sidebarOpen: 'adapt_v1_sidebarOpen'
+};
+
+function loadState() {
+  const questions = JSON.parse(localStorage.getItem(SK.questions) || 'null') || buildDefaultQuestions();
+  return {
+    questions,
+    placements:  JSON.parse(localStorage.getItem(SK.placements) || 'null') || buildDefaultPlacements(questions),
+    dimensions:  JSON.parse(localStorage.getItem(SK.dimensions) || 'null') || JSON.parse(JSON.stringify(DEFAULT_DIMENSIONS)),
+    cards:       JSON.parse(localStorage.getItem(SK.cards)       || '[]'),
+    assumptions: JSON.parse(localStorage.getItem(SK.assumptions) || '[]'),
+    layerRef:    JSON.parse(localStorage.getItem(SK.layerRef)    || 'null') || DEFAULT_LAYER_REF,
+    sidebarOpen: localStorage.getItem(SK.sidebarOpen) !== 'false'
+  };
+}
+
+let S = loadState();
+
+function ensurePlacements() {
+  S.questions.forEach(q => {
+    if (!S.placements[q.id]) S.placements[q.id] = {sendai:null,berke:null,cdri:null,fema:null,bric:null};
+    FRAMEWORKS.forEach(fw => {
+      if (S.placements[q.id][fw.id] === undefined) S.placements[q.id][fw.id] = null;
+    });
+  });
+}
+
+function save() {
+  localStorage.setItem(SK.questions,   JSON.stringify(S.questions));
+  localStorage.setItem(SK.placements,  JSON.stringify(S.placements));
+  localStorage.setItem(SK.dimensions,  JSON.stringify(S.dimensions));
+  localStorage.setItem(SK.cards,       JSON.stringify(S.cards));
+  localStorage.setItem(SK.assumptions, JSON.stringify(S.assumptions));
+  localStorage.setItem(SK.layerRef,    JSON.stringify(S.layerRef));
+  localStorage.setItem(SK.sidebarOpen, S.sidebarOpen);
+}
+
+function debounce(fn, ms) {
+  let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); };
+}
+
+// ─── Tab switching ────────────────────────────────────────────────────────────
+function switchTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TAB 1 — SWIMLANE
+// ─────────────────────────────────────────────────────────────────────────────
+let DC = null; // drag context: { qId }
+
+// ── Pool ──────────────────────────────────────────────────────────────────────
+function renderPool() {
+  const wrap = document.getElementById('pool-wrap');
+  wrap.innerHTML = '';
+  let modIdx = 0;
+  S.questions.forEach(q => {
+    const mod = MODULES[modIdx];
+    if (mod && q.id === mod.from) {
+      const hdr = document.createElement('div');
+      hdr.className = 'pool-mod-hdr';
+      hdr.textContent = mod.name;
+      hdr.dataset.mod = modIdx;
+      wrap.appendChild(hdr);
+      modIdx++;
+    }
+    wrap.appendChild(makePoolCard(q));
+  });
+}
+
+function makePoolCard(q) {
+  const card = document.createElement('div');
+  card.className = 'pool-card' + (q.flagged ? ' pc-flagged' : '');
+  card.draggable = true;
+  card.dataset.qid = q.id;
+  card.title = q.text;
+
+  // top row
+  const top = document.createElement('div');
+  top.className = 'pc-top';
+
+  const num = document.createElement('span');
+  num.className = 'pc-num';
+  num.textContent = 'Q' + q.id;
+  top.appendChild(num);
+
+  const flagBtn = document.createElement('button');
+  flagBtn.className = 'pc-flag' + (q.flagged ? ' on' : '');
+  flagBtn.innerHTML = '&#9873;';
+  flagBtn.title = q.flagged ? 'Unflag' : 'Flag';
+  flagBtn.addEventListener('mousedown', e => e.stopPropagation());
+  flagBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    q.flagged = !q.flagged;
+    card.classList.toggle('pc-flagged', q.flagged);
+    flagBtn.classList.toggle('on', q.flagged);
+    flagBtn.title = q.flagged ? 'Unflag' : 'Flag';
+    save(); updateFlagCount();
+  });
+  top.appendChild(flagBtn);
+
+  const notesBtn = document.createElement('button');
+  notesBtn.className = 'pc-notes-btn' + (q.notes ? ' has-notes' : '');
+  notesBtn.textContent = '📝';
+  notesBtn.title = q.notes ? 'Edit notes' : 'Add notes';
+  notesBtn.addEventListener('mousedown', e => e.stopPropagation());
+  notesBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    toggleNotesEdit(q, card, notesBtn);
+  });
+  top.appendChild(notesBtn);
+
+  // progress indicator
+  const prog = document.createElement('span');
+  prog.className = 'pc-prog';
+  prog.dataset.qid = q.id;
+  const placed = FRAMEWORKS.filter(fw => S.placements[q.id] && S.placements[q.id][fw.id] !== null).length;
+  prog.textContent = placed + '/5';
+  top.appendChild(prog);
+
+  card.appendChild(top);
+
+  const txt = document.createElement('div');
+  txt.className = 'pc-text';
+  txt.textContent = q.text;
+  card.appendChild(txt);
+
+  // drag
+  card.addEventListener('dragstart', e => {
+    DC = { qId: q.id };
+    e.dataTransfer.effectAllowed = 'copy';
+    e.dataTransfer.setData('text/plain', String(q.id));
+    card.classList.add('dragging');
+  });
+  card.addEventListener('dragend', () => {
+    card.classList.remove('dragging');
+    clearDragOver();
+    DC = null;
+  });
+
+  return card;
+}
+
+function toggleNotesEdit(q, cardEl, notesBtn) {
+  let ta = cardEl.querySelector('.pc-notes-ta');
+  if (ta) { ta.remove(); notesBtn.title = q.notes ? 'Edit notes' : 'Add notes'; return; }
+  ta = document.createElement('textarea');
+  ta.className = 'pc-notes-ta';
+  ta.value = q.notes || '';
+  ta.placeholder = 'Add notes…';
+  ta.rows = 2;
+  ta.addEventListener('mousedown', e => e.stopPropagation());
+  ta.addEventListener('input', debounce(() => {
+    q.notes = ta.value;
+    notesBtn.classList.toggle('has-notes', !!q.notes);
+    notesBtn.title = q.notes ? 'Edit notes' : 'Add notes';
+    save();
+  }, 400));
+  cardEl.appendChild(ta);
+  ta.focus();
+}
+
+function filterPool(query) {
+  const q = query.toLowerCase().trim();
+  const wrap = document.getElementById('pool-wrap');
+  let anyVisible = Array(MODULES.length).fill(false);
+  wrap.querySelectorAll('.pool-card').forEach(card => {
+    const qid = parseInt(card.dataset.qid);
+    const question = S.questions.find(x => x.id === qid);
+    const matches = !q || question.text.toLowerCase().includes(q) || String(question.id).includes(q);
+    card.style.display = matches ? '' : 'none';
+    if (matches) {
+      const modIdx = MODULES.findIndex(m => qid >= m.from && qid <= m.to);
+      if (modIdx >= 0) anyVisible[modIdx] = true;
+    }
+  });
+  wrap.querySelectorAll('.pool-mod-hdr').forEach(hdr => {
+    const idx = parseInt(hdr.dataset.mod);
+    hdr.style.display = anyVisible[idx] ? '' : 'none';
+  });
+  document.getElementById('pool-badge').textContent = wrap.querySelectorAll('.pool-card:not([style*="display: none"])').length;
+}
+
+function updatePoolProgress() {
+  document.querySelectorAll('.pc-prog').forEach(el => {
+    const qid = parseInt(el.dataset.qid);
+    const placed = FRAMEWORKS.filter(fw => S.placements[qid] && S.placements[qid][fw.id] !== null).length;
+    el.textContent = placed + '/5';
+  });
+}
+
+// ── Framework columns ─────────────────────────────────────────────────────────
+function buildAllFrameworkCols() {
+  const area = document.getElementById('fw-area');
+  area.innerHTML = '';
+  FRAMEWORKS.forEach(fw => area.appendChild(buildFwCol(fw)));
+}
+
+function buildFwCol(fw) {
+  const col = document.createElement('div');
+  col.className = 'fw-col';
+  col.id = 'fwcol-' + fw.id;
+
+  const hdr = document.createElement('div');
+  hdr.className = 'fw-hdr';
+  hdr.innerHTML = fw.label + '<small>' + fw.sub + '</small>';
+  col.appendChild(hdr);
+
+  // Unplaced tray
+  const tray = document.createElement('div');
+  tray.className = 'unplaced-tray';
+  const trayLbl = document.createElement('div');
+  trayLbl.className = 'tray-lbl';
+  trayLbl.textContent = 'Unplaced';
+  tray.appendChild(trayLbl);
+  const trayCards = document.createElement('div');
+  trayCards.className = 'tray-cards';
+  tray.appendChild(trayCards);
+  attachDropZone(tray, fw.id, '__unplaced__');
+  col.appendChild(tray);
+
+  // Dimension buckets
+  S.dimensions[fw.id].forEach((dimName, idx) => {
+    col.appendChild(buildBucket(fw.id, idx, dimName, false));
+  });
+
+  // Unsure bucket
+  col.appendChild(buildBucket(fw.id, 'unsure', 'Unsure / Doesn’t map cleanly', true));
+
+  return col;
+}
+
+function buildBucket(fwId, bucket, label, isUnsure) {
+  const div = document.createElement('div');
+  div.className = 'bucket' + (isUnsure ? ' unsure' : '');
+  div.dataset.bkt = bucket;
+
+  const lbl = document.createElement('div');
+  lbl.className = 'bucket-lbl' + (isUnsure ? ' unsure-fixed' : '');
+  lbl.textContent = label;
+  if (!isUnsure) {
+    lbl.contentEditable = 'true';
+    lbl.addEventListener('mousedown', e => e.stopPropagation());
+    lbl.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); lbl.blur(); }});
+    lbl.addEventListener('blur', () => {
+      const newName = lbl.innerText.trim() || label;
+      lbl.textContent = newName;
+      if (typeof bucket === 'number') {
+        S.dimensions[fwId][bucket] = newName;
+        save();
+      }
+    });
+  }
+  div.appendChild(lbl);
+
+  const cards = document.createElement('div');
+  cards.className = 'bucket-cards';
+  div.appendChild(cards);
+
+  attachDropZone(div, fwId, bucket);
+  return div;
+}
+
+function attachDropZone(el, fwId, bucket) {
+  el.addEventListener('dragover', e => {
+    if (!DC) return;
+    e.preventDefault();
+    e.dataTransfer.dropEffect = 'copy';
+    el.classList.add('dz-over');
+  });
+  el.addEventListener('dragleave', e => {
+    if (!el.contains(e.relatedTarget)) el.classList.remove('dz-over');
+  });
+  el.addEventListener('drop', e => {
+    e.preventDefault();
+    e.stopPropagation();
+    el.classList.remove('dz-over');
+    if (!DC) return;
+    const qId = DC.qId;
+    if (bucket === '__unplaced__') {
+      S.placements[qId][fwId] = null;
+    } else if (bucket === 'unsure') {
+      S.placements[qId][fwId] = 'unsure';
+    } else {
+      S.placements[qId][fwId] = bucket; // numeric index
+    }
+    save();
+    renderFwCol(fwId);
+    updateFlagCount();
+    updatePoolProgress();
+  });
+}
+
+function renderFwCol(fwId) {
+  const col = document.getElementById('fwcol-' + fwId);
+  if (!col) return;
+
+  // Unplaced tray
+  const trayCards = col.querySelector('.unplaced-tray .tray-cards');
+  trayCards.innerHTML = '';
+  S.questions.forEach(q => {
+    if (S.placements[q.id] && S.placements[q.id][fwId] === null) {
+      trayCards.appendChild(makeMiniCard(q, fwId, null));
+    }
+  });
+
+  // Dimension buckets
+  col.querySelectorAll('.bucket:not(.unsure)').forEach(bucket => {
+    const bkt = bucket.dataset.bkt;
+    const idx = parseInt(bkt);
+    const cardsDiv = bucket.querySelector('.bucket-cards');
+    cardsDiv.innerHTML = '';
+    S.questions.forEach(q => {
+      if (S.placements[q.id] && S.placements[q.id][fwId] === idx) {
+        cardsDiv.appendChild(makeMiniCard(q, fwId, idx));
+      }
+    });
+  });
+
+  // Unsure bucket
+  const unsureDiv = col.querySelector('.bucket.unsure .bucket-cards');
+  if (unsureDiv) {
+    unsureDiv.innerHTML = '';
+    S.questions.forEach(q => {
+      if (S.placements[q.id] && S.placements[q.id][fwId] === 'unsure') {
+        unsureDiv.appendChild(makeMiniCard(q, fwId, 'unsure'));
+      }
+    });
+  }
+}
+
+function makeMiniCard(q, fwId, fromBucket) {
+  const div = document.createElement('div');
+  div.className = 'mini-card';
+  div.draggable = true;
+  div.title = q.text;
+
+  const num = document.createElement('span');
+  num.className = 'mc-num';
+  num.textContent = 'Q' + q.id;
+  div.appendChild(num);
+
+  const txt = document.createElement('span');
+  txt.className = 'mc-text';
+  txt.textContent = q.text;
+  div.appendChild(txt);
+
+  const rm = document.createElement('button');
+  rm.className = 'mc-rm';
+  rm.innerHTML = '&#10005;';
+  rm.title = 'Remove from this bucket';
+  rm.addEventListener('mousedown', e => e.stopPropagation());
+  rm.addEventListener('click', e => {
+    e.stopPropagation();
+    S.placements[q.id][fwId] = null;
+    save();
+    renderFwCol(fwId);
+    updateFlagCount();
+    updatePoolProgress();
+  });
+  div.appendChild(rm);
+
+  div.addEventListener('dragstart', e => {
+    DC = { qId: q.id, fromFw: fwId, fromBucket };
+    e.dataTransfer.effectAllowed = 'move';
+    e.dataTransfer.setData('text/plain', String(q.id));
+    div.classList.add('dragging');
+    e.stopPropagation();
+  });
+  div.addEventListener('dragend', () => {
+    div.classList.remove('dragging');
+    clearDragOver();
+    DC = null;
+  });
+
+  return div;
+}
+
+function clearDragOver() {
+  document.querySelectorAll('.dz-over').forEach(el => el.classList.remove('dz-over'));
+}
+
+function renderAllFwCols() {
+  FRAMEWORKS.forEach(fw => renderFwCol(fw.id));
+}
+
+function updateFlagCount() {
+  const flagged = new Set();
+  S.questions.forEach(q => {
+    if (q.flagged) flagged.add(q.id);
+    FRAMEWORKS.forEach(fw => {
+      if (S.placements[q.id] && S.placements[q.id][fw.id] === 'unsure') flagged.add(q.id);
+    });
+  });
+  document.getElementById('flag-count').textContent = flagged.size + ' flagged';
+}
+
+function clearPlacements() {
+  if (!confirm('Clear all framework placements? Question text and notes are kept.')) return;
+  S.placements = buildDefaultPlacements(S.questions);
+  save();
+  renderAllFwCols();
+  updateFlagCount();
+  updatePoolProgress();
+}
+
+// ─── Tab 1 CSV export ─────────────────────────────────────────────────────────
+function exportQuestionsCSV() {
+  const hdrs = ['#','Question Text','Sendai Framework','Berke et al.','CDRI Hybrid','FEMA THIRA','BRIC','Flagged','Notes'];
+  const rows = S.questions.map(q => {
+    const pl = S.placements[q.id] || {};
+    const getFw = fwId => {
+      const v = pl[fwId];
+      if (v === null || v === undefined) return '';
+      if (v === 'unsure') return 'Unsure';
+      return S.dimensions[fwId][v] || '';
+    };
+    const anyUnsure = FRAMEWORKS.some(fw => pl[fw.id] === 'unsure');
+    return [q.id, q.text, getFw('sendai'), getFw('berke'), getFw('cdri'), getFw('fema'), getFw('bric'), (q.flagged||anyUnsure)?'Yes':'No', q.notes];
+  });
+  dlCSV('adapt_question_mapping.csv', [hdrs,...rows]);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TAB 2 — Method Decision Log
+// ─────────────────────────────────────────────────────────────────────────────
+function renderCards() {
+  const grid = document.getElementById('cards-grid');
+  const empty = document.getElementById('cards-empty');
+  grid.innerHTML = '';
+  empty.style.display = S.cards.length ? 'none' : 'block';
+  S.cards.forEach(c => grid.appendChild(makeCard(c)));
+}
+
+function makeCard(card) {
+  const wrap = document.createElement('div');
+  wrap.className = 'm-card'; wrap.dataset.cid = card.id;
+  wrap.innerHTML = `
+    <div class="card-hdr">
+      <div class="card-name" contenteditable="true" data-cf="name">${esc(card.name)}</div>
+      <button class="btn-icon" onclick="deleteCard('${card.id}')" title="Delete">&#10005;</button>
+    </div>
+    <div class="card-cits">
+      <div class="cit-item"><label>Framework citation</label><div contenteditable="true" data-cf="frameworkCit">${esc(card.frameworkCit)}</div></div>
+      <div class="cit-item"><label>Method citation</label><div contenteditable="true" data-cf="methodCit">${esc(card.methodCit)}</div></div>
+      <div class="cit-item"><label>Weighting citation</label><div contenteditable="true" data-cf="weightingCit">${esc(card.weightingCit)}</div></div>
+    </div>
+    <div class="card-body">
+      <div class="card-fld"><label>What this combination can tell you</label><div contenteditable="true" data-cf="canTell">${esc(card.canTell)}</div></div>
+      <div class="card-fld"><label>What it cannot tell you</label><div contenteditable="true" data-cf="cannotTell">${esc(card.cannotTell)}</div></div>
+      <div class="card-fld"><label>Why you chose it</label><div contenteditable="true" data-cf="whyChosen">${esc(card.whyChosen)}</div></div>
+    </div>`;
+  const fields = ['name','frameworkCit','methodCit','weightingCit','canTell','cannotTell','whyChosen'];
+  wrap.addEventListener('input', debounce(() => {
+    fields.forEach(f => { const el = wrap.querySelector(`[data-cf="${f}"]`); if (el) card[f] = el.innerText; });
+    save();
+  }, 500));
+  return wrap;
+}
+
+function addCard() {
+  const card = {id:'card_'+Date.now(),name:'New combination',frameworkCit:'',methodCit:'',weightingCit:'',canTell:'',cannotTell:'',whyChosen:''};
+  S.cards.push(card); save(); renderCards();
+  setTimeout(() => { const el = document.querySelector(`[data-cid="${card.id}"] .card-name`); if(el){el.focus();selAll(el);} }, 40);
+}
+
+function deleteCard(id) {
+  if (!confirm('Delete this combination card?')) return;
+  S.cards = S.cards.filter(c => c.id !== id); save(); renderCards();
+}
+
+function exportCardsJSON() { dlFile('adapt_method_cards.json', JSON.stringify(S.cards,null,2), 'application/json'); }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TAB 3 — Assumptions Register
+// ─────────────────────────────────────────────────────────────────────────────
+function renderAssumptions() {
+  const tbody = document.getElementById('a-tbody');
+  const empty = document.getElementById('a-empty');
+  tbody.innerHTML = '';
+  empty.style.display = S.assumptions.length ? 'none' : 'block';
+  S.assumptions.forEach((a, i) => tbody.appendChild(makeARow(a, i+1)));
+}
+
+function makeARow(a, n) {
+  const tr = document.createElement('tr');
+  tr.dataset.aid = a.id;
+  const tdN = document.createElement('td'); tdN.className = 'rnum'; tdN.textContent = n; tr.appendChild(tdN);
+  ['assumption','layer','reasoning','reviewerQ'].forEach(f => {
+    const td = document.createElement('td');
+    const div = document.createElement('div');
+    div.contentEditable = 'true'; div.className = 'ce'; div.dataset.f = f; div.textContent = a[f]||'';
+    div.addEventListener('input', debounce(() => { a[f] = div.innerText; save(); }, 500));
+    td.appendChild(div); tr.appendChild(td);
+  });
+  const tdDel = document.createElement('td'); tdDel.className = 'del-c';
+  const btn = document.createElement('button'); btn.className = 'btn-icon'; btn.title = 'Delete'; btn.innerHTML = '&#10005;';
+  btn.onclick = () => { S.assumptions = S.assumptions.filter(x => x.id !== a.id); save(); renderAssumptions(); };
+  tdDel.appendChild(btn); tr.appendChild(tdDel);
+  return tr;
+}
+
+function addAssumption() {
+  const a = {id:'a_'+Date.now(),assumption:'',layer:'',reasoning:'',reviewerQ:''};
+  S.assumptions.push(a); save(); renderAssumptions();
+  setTimeout(() => { const el = document.querySelector(`[data-aid="${a.id}"] [data-f="assumption"]`); if(el) el.focus(); }, 40);
+}
+
+function exportAssumptionsCSV() {
+  const hdrs = ['#','Assumption','Layer','Reasoning','Reviewer question it anticipates'];
+  dlCSV('adapt_assumptions.csv', [hdrs, ...S.assumptions.map((a,i) => [i+1,a.assumption,a.layer,a.reasoning,a.reviewerQ])]);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TAB 4 — Layer Reference
+// ─────────────────────────────────────────────────────────────────────────────
+const REF_TBODY = {layer1:'ref1-tbody',layer2:'ref2-tbody',layer3:'ref3-tbody'};
+
+function renderLayerRef() {
+  ['layer1','layer2','layer3'].forEach(layer => {
+    const tbody = document.getElementById(REF_TBODY[layer]);
+    tbody.innerHTML = '';
+    S.layerRef[layer].forEach(row => tbody.appendChild(makeRefRow(row, layer)));
+  });
+}
+
+function makeRefRow(row, layer) {
+  const tr = document.createElement('tr'); tr.dataset.rid = row.id;
+  ['option','pros','cons','bestUsed','citation'].forEach(f => {
+    const td = document.createElement('td');
+    const div = document.createElement('div'); div.contentEditable='true'; div.className='rc'; div.dataset.f=f; div.textContent=row[f]||'';
+    div.addEventListener('input', debounce(() => { row[f]=div.innerText; save(); }, 500));
+    td.appendChild(div); tr.appendChild(td);
+  });
+  const tdDel = document.createElement('td'); tdDel.className = 'del-c';
+  const btn = document.createElement('button'); btn.className='btn-icon'; btn.title='Delete row'; btn.innerHTML='&#10005;';
+  btn.onclick = () => { if(!confirm('Delete this row?')) return; S.layerRef[layer]=S.layerRef[layer].filter(r=>r.id!==row.id); save(); renderLayerRef(); };
+  tdDel.appendChild(btn); tr.appendChild(tdDel);
+  return tr;
+}
+
+function addRefRow(layer) {
+  const row = {id:layer+'_'+Date.now(),option:'',pros:'',cons:'',bestUsed:'',citation:''};
+  S.layerRef[layer].push(row); save();
+  const tbody = document.getElementById(REF_TBODY[layer]);
+  tbody.appendChild(makeRefRow(row, layer));
+  setTimeout(() => { const el=tbody.querySelector(`[data-rid="${row.id}"] [data-f="option"]`); if(el) el.focus(); }, 40);
+}
+
+function toggleAcc(id) {
+  const sec = document.getElementById(id);
+  sec.querySelector('.acc-toggle').classList.toggle('open');
+  sec.querySelector('.acc-body').classList.toggle('open');
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Sidebar & PDF
+// ─────────────────────────────────────────────────────────────────────────────
+function toggleSidebar() {
+  S.sidebarOpen = !S.sidebarOpen;
+  document.getElementById('sidebar').classList.toggle('collapsed', !S.sidebarOpen);
+  document.getElementById('sb-toggle-btn').textContent = S.sidebarOpen ? '✕ Close PDF' : '≡ PDF Reader';
+  localStorage.setItem(SK.sidebarOpen, S.sidebarOpen);
+}
+
+async function loadPDF(event) {
+  const file = event.target.files[0]; if (!file) return;
+  const body = document.getElementById('sb-body');
+  document.getElementById('sb-filename').textContent = file.name;
+  body.className = 'sb-body';
+  body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%"><span class="spinner"></span><span style="margin-left:10px;color:var(--muted)">Extracting text…</span></div>';
+  try {
+    const buf = await file.arrayBuffer();
+    const pdf = await pdfjsLib.getDocument({data:buf}).promise;
+    let out = '';
+    for (let p=1; p<=pdf.numPages; p++) {
+      const page = await pdf.getPage(p);
+      const tc   = await page.getTextContent();
+      let txt = ''; let lastY = null;
+      tc.items.forEach(item => {
+        if (lastY !== null && Math.abs(item.transform[5]-lastY) > 4) txt += '\n';
+        txt += item.str;
+        if (item.hasEOL) txt += '\n';
+        lastY = item.transform[5];
+      });
+      out += '── Page ' + p + ' ──\n\n' + txt + '\n\n';
+    }
+    body.textContent = out;
+    document.getElementById('sb-foot').style.display = 'flex';
+  } catch(e) {
+    body.innerHTML = `<div class="sb-empty"><div style="color:var(--danger)">&#9888; Failed to load PDF</div><div style="color:var(--muted);font-size:12px;margin-top:6px">${esc(e.message)}</div><label class="btn" style="cursor:pointer;margin-top:10px">Try another PDF<input type="file" accept=".pdf" style="display:none" onchange="loadPDF(event)"></label></div>`;
+  }
+  event.target.value = '';
+}
+
+function copyExcerpt() {
+  const sel = window.getSelection();
+  const txt = sel ? sel.toString().trim() : '';
+  if (!txt) { alert('Select some text in the PDF pane first.'); return; }
+  navigator.clipboard.writeText(txt).then(() => {
+    document.querySelectorAll('.sb-foot .btn-sm, .sb-hdr .btn-sm').forEach(b => {
+      if (b.textContent.includes('Copy')) { const o=b.textContent; b.textContent='✓ Copied'; setTimeout(()=>b.textContent=o,1500); }
+    });
+  }).catch(() => document.execCommand('copy'));
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Snapshot
+// ─────────────────────────────────────────────────────────────────────────────
+function saveSnapshot() {
+  const snap = {version:2,exportedAt:new Date().toISOString(),questions:S.questions,placements:S.placements,dimensions:S.dimensions,cards:S.cards,assumptions:S.assumptions,layerRef:S.layerRef};
+  dlFile('adapt_snapshot_'+new Date().toISOString().slice(0,10)+'.json', JSON.stringify(snap,null,2), 'application/json');
+}
+
+function loadSnapshot(event) {
+  const file = event.target.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const snap = JSON.parse(e.target.result);
+      if (!snap.questions) throw new Error('Invalid snapshot — missing questions array');
+      S.questions   = snap.questions;
+      S.placements  = snap.placements  || buildDefaultPlacements(S.questions);
+      S.dimensions  = snap.dimensions  || JSON.parse(JSON.stringify(DEFAULT_DIMENSIONS));
+      S.cards       = snap.cards       || [];
+      S.assumptions = snap.assumptions || [];
+      S.layerRef    = snap.layerRef    || DEFAULT_LAYER_REF;
+      ensurePlacements();
+      save(); renderAll();
+      alert('Snapshot loaded.');
+    } catch(err) { alert('Could not load snapshot:\n'+err.message); }
+  };
+  reader.readAsText(file);
+  event.target.value = '';
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Helpers
+// ─────────────────────────────────────────────────────────────────────────────
+function esc(s) { return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function selAll(el) { const r=document.createRange(); r.selectNodeContents(el); const s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+function dlCSV(filename, rows) {
+  const csv = rows.map(row => row.map(c => { const v=String(c??''); return (v.includes(',')||v.includes('"')||v.includes('\n'))?'"'+v.replace(/"/g,'""')+'"':v; }).join(',')).join('\r\n');
+  dlFile(filename, '﻿'+csv, 'text/csv;charset=utf-8;');
+}
+function dlFile(name, content, mime) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([content],{type:mime}));
+  a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Init
+// ─────────────────────────────────────────────────────────────────────────────
+function renderAll() {
+  ensurePlacements();
+  // Tab 1
+  renderPool();
+  buildAllFrameworkCols();
+  renderAllFwCols();
+  updateFlagCount();
+  updatePoolProgress();
+  // Tabs 2–4
+  renderCards();
+  renderAssumptions();
+  renderLayerRef();
+  // Sidebar
+  if (!S.sidebarOpen) {
+    document.getElementById('sidebar').classList.add('collapsed');
+    document.getElementById('sb-toggle-btn').textContent = '≡ PDF Reader';
+  }
+}
+
+renderAll();
+</script>
+</body>
+</html>
