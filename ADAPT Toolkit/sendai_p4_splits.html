@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ADAPT — P4 Split Options</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #F9FAFB; margin: 0; padding: 32px; color: #111827; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+  .intro { font-size: 13px; color: #6B7280; margin-bottom: 8px; line-height: 1.6; max-width: 720px; }
+  .legend { font-size: 12px; color: #6B7280; margin: 16px 0 32px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>P4 Sub-dimension Split Options</h1>
+  <p class="intro">
+    Three proposed ways to split Sendai Priority 4 (Preparedness for Response &amp; Recovery) into sub-dimensions
+    before aggregating with P1&ndash;P3 via geometric mean. P1&ndash;P3 scores are fixed across all options.
+    Each option changes only how P4 is structured internally.
+  </p>
+
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px">
+    <div style="background:#1F2937;color:white;border-radius:8px;padding:10px 16px;font-size:12px;font-weight:600;display:flex;align-items:center">
+      Fixed across all options &darr;
+    </div>
+    <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+    <div style="font-size:10px;color:#3B82F6;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">P1 — Understanding Risk</div>
+    <div style="font-size:20px;font-weight:700;color:#111827">0.875</div>
+    <div style="font-size:11px;font-weight:500;color:#10B981">High</div>
+  </div><div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+    <div style="font-size:10px;color:#8B5CF6;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">P2 — Strengthening Governance</div>
+    <div style="font-size:20px;font-weight:700;color:#111827">0.857</div>
+    <div style="font-size:11px;font-weight:500;color:#10B981">High</div>
+  </div><div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+    <div style="font-size:10px;color:#10B981;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">P3 — Investing in Resilience</div>
+    <div style="font-size:20px;font-weight:700;color:#111827">0.667</div>
+    <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+  </div>
+  </div>
+
+  <div class="legend">
+    <span style="color:#10B981">&#9679; Yes</span> &nbsp;
+    <span style="color:#EF4444">&#9679; No</span> &nbsp;
+    <span style="color:#9CA3AF">&#9679; No answer (treated as No)</span>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <span style="color:#10B981;font-weight:600">High &ge;0.80</span> &nbsp;
+    <span style="color:#F59E0B;font-weight:600">Moderate &ge;0.60</span> &nbsp;
+    <span style="color:#F97316;font-weight:600">Developing &ge;0.40</span> &nbsp;
+    <span style="color:#EF4444;font-weight:600">Early Stage &lt;0.40</span>
+  </div>
+
+  
+  <div style="margin-bottom:48px">
+    <h2 style="font-size:17px;font-weight:700;color:#111827;margin-bottom:4px">Option A: Functional Domain</h2>
+    <p style="font-size:13px;color:#6B7280;margin-bottom:16px;line-height:1.5">Groups questions by <em>what kind of preparedness work</em> is being done — knowledge-building, operations, legal, community. Clean conceptual boundaries, aligned with how practitioners think about their work.</p>
+    
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;align-items:center">
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08);min-width:140px">
+        <div style="font-size:10px;color:#9CA3AF;text-transform:uppercase;letter-spacing:0.05em">Composite (this split)</div>
+        <div style="font-size:22px;font-weight:700;color:#111827">0.722</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#F59E0B;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">A1 — Recovery Planning & Programs (9q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.556</div>
+        <div style="font-size:11px;font-weight:500;color:#F97316">Developing</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#EF4444;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">A2 — Operational Capacity (8q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.625</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#EC4899;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">A3 — Legal & Regulatory Readiness (8q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.750</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#06B6D4;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">A4 — Community Engagement & Equity (6q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.333</div>
+        <div style="font-size:11px;font-weight:500;color:#EF4444">Early Stage</div>
+      </div></div>
+    
+    <div style="margin-bottom:16px">
+      <div style="background:#F59E0B;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>A1 — Recovery Planning & Programs</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">5/9 yes &middot; 0.56 &middot; Developing</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#9CA3AF;font-size:14px">&#9679;</span> Have you set housing recovery objectives for each part of the recovery timeline?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Set Recovery Goals and Objectives</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your housing priorities in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Recovery Scenarios</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you created and formalized a recovery sequence of delivery?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ratify Your Goals and Objectives</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you assessed existing federal grey-skies and blue skies housing programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Federal Assistance</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed the existing state, tribe, and territory roles in housing programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">STT Assistance</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Local Assistance</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Sheltering & Transitional Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Temporary Housing</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Permanent Housing</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#EF4444;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>A2 — Operational Capacity</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">5/8 yes &middot; 0.62 &middot; Moderate</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Do you have a damage assessment team?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Disaster Declarations and Damage Assessments</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Assemble a Damage Assessment Team</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Disaster Declarations and Damage Assessments</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Training and Implementation</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Do you have internal and/or external databases for sheltering and temporary housing?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Collect Databases for Temporary Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you mapped your sheltering and temporary housing options?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Map Sheltering and Temporary Housing</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Has your team assessed the temporary direct housing options?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify Direct Temporary Housing Options</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Scenario Planning</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Connecting with Partners: Agreements and Contracts</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community's construction capacity?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Private Construction Capacity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify and Connect with Partners</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#EC4899;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>A3 — Legal & Regulatory Readiness</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">6/8 yes &middot; 0.75 &middot; Moderate</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#9CA3AF;font-size:14px">&#9679;</span> Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Generating and Modifying Ordinances</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ordinances and Policies for Disaster Housing</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ordinance Scenario Planning </td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your permitting and inspections streamlining methods in scenario planning exercises?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Permitting and Inspections</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Streamlining Your Permitting and Inspections Processes</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Permitting and Inspections</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Implementing Streamlining Strategies</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Private Construction Capacity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Construction Ordinances and Policies</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Tailor Plan to All Residents</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Does your plan have specific measures to prevent housing discrimination?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Monitor Program Delivery for Discrimination</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#06B6D4;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>A4 — Community Engagement & Equity</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">2/6 yes &middot; 0.33 &middot; Early Stage</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed the effectiveness of previous community outreach?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Assess Previous Outreach Effectiveness</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed which outreach methods work best for each stakeholder in your community?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Match Outreach Methods to Stakeholders</td>
+    </tr><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you drafted community outreach materials regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Draft Outreach Materials</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you already begun community outreach regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Begin Outreach</td>
+    </tr><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you connected with community partners for feedback on the inclusivity and equity of your plan?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify and Connect with Partners</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Funding Resources</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Evaluate and Implement Methods of Community Outreach</td>
+    </tr></tbody></table></div>
+  </div>
+  <hr style="border:none;border-top:2px dashed #E5E7EB;margin-bottom:40px">
+  <div style="margin-bottom:48px">
+    <h2 style="font-size:17px;font-weight:700;color:#111827;margin-bottom:4px">Option B: Recovery Timeline</h2>
+    <p style="font-size:13px;color:#6B7280;margin-bottom:16px;line-height:1.5">Groups questions by <em>when in the disaster cycle</em> they matter — pre-event knowledge, immediate activation, long-term recovery. Maps onto the academic literature on disaster phases (preparedness → response → recovery).</p>
+    
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;align-items:center">
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08);min-width:140px">
+        <div style="font-size:10px;color:#9CA3AF;text-transform:uppercase;letter-spacing:0.05em">Composite (this split)</div>
+        <div style="font-size:22px;font-weight:700;color:#111827">0.736</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#F59E0B;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">B1 — Pre-event Planning & Knowledge (13q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.385</div>
+        <div style="font-size:11px;font-weight:500;color:#EF4444">Early Stage</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#EF4444;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">B2 — Immediate Response Capacity (10q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.600</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#EC4899;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">B3 — Sustained Recovery & Equity (8q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.875</div>
+        <div style="font-size:11px;font-weight:500;color:#10B981">High</div>
+      </div></div>
+    
+    <div style="margin-bottom:16px">
+      <div style="background:#F59E0B;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>B1 — Pre-event Planning & Knowledge</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">5/13 yes &middot; 0.38 &middot; Early Stage</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed the effectiveness of previous community outreach?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Assess Previous Outreach Effectiveness</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed which outreach methods work best for each stakeholder in your community?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Match Outreach Methods to Stakeholders</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you drafted community outreach materials regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Draft Outreach Materials</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you already begun community outreach regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Begin Outreach</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#9CA3AF;font-size:14px">&#9679;</span> Have you set housing recovery objectives for each part of the recovery timeline?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Set Recovery Goals and Objectives</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your housing priorities in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Recovery Scenarios</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you created and formalized a recovery sequence of delivery?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ratify Your Goals and Objectives</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you assessed existing federal grey-skies and blue skies housing programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Federal Assistance</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed the existing state, tribe, and territory roles in housing programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">STT Assistance</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Local Assistance</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Sheltering & Transitional Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Temporary Housing</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Permanent Housing</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#EF4444;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>B2 — Immediate Response Capacity</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">6/10 yes &middot; 0.60 &middot; Moderate</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Do you have a damage assessment team?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Disaster Declarations and Damage Assessments</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Assemble a Damage Assessment Team</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Disaster Declarations and Damage Assessments</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Training and Implementation</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Do you have internal and/or external databases for sheltering and temporary housing?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Collect Databases for Temporary Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you mapped your sheltering and temporary housing options?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Map Sheltering and Temporary Housing</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Has your team assessed the temporary direct housing options?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify Direct Temporary Housing Options</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Scenario Planning</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Connecting with Partners: Agreements and Contracts</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#9CA3AF;font-size:14px">&#9679;</span> Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Generating and Modifying Ordinances</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ordinances and Policies for Disaster Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community's construction capacity?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Private Construction Capacity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify and Connect with Partners</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#EC4899;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>B3 — Sustained Recovery & Equity</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">7/8 yes &middot; 0.88 &middot; High</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ordinance Scenario Planning </td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your permitting and inspections streamlining methods in scenario planning exercises?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Permitting and Inspections</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Streamlining Your Permitting and Inspections Processes</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Permitting and Inspections</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Implementing Streamlining Strategies</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Private Construction Capacity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Construction Ordinances and Policies</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Tailor Plan to All Residents</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Does your plan have specific measures to prevent housing discrimination?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Monitor Program Delivery for Discrimination</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you connected with community partners for feedback on the inclusivity and equity of your plan?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify and Connect with Partners</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Funding Resources</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Evaluate and Implement Methods of Community Outreach</td>
+    </tr></tbody></table></div>
+  </div>
+  <hr style="border:none;border-top:2px dashed #E5E7EB;margin-bottom:40px">
+  <div style="margin-bottom:48px">
+    <h2 style="font-size:17px;font-weight:700;color:#111827;margin-bottom:4px">Option C: Stakeholder Focus</h2>
+    <p style="font-size:13px;color:#6B7280;margin-bottom:16px;line-height:1.5">Groups questions by <em>who you are coordinating with</em> — your internal team, government programs, private sector partners, or the broader community. Useful if the research framing emphasizes multi-actor governance.</p>
+    
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;align-items:center">
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08);min-width:140px">
+        <div style="font-size:10px;color:#9CA3AF;text-transform:uppercase;letter-spacing:0.05em">Composite (this split)</div>
+        <div style="font-size:22px;font-weight:700;color:#111827">0.737</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#F59E0B;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">C1 — Internal Team Readiness (5q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.800</div>
+        <div style="font-size:11px;font-weight:500;color:#10B981">High</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#EF4444;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">C2 — Government Programs & Legal (10q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.600</div>
+        <div style="font-size:11px;font-weight:500;color:#F59E0B">Moderate</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#EC4899;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">C3 — Private Sector & Operational Partners (8q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.500</div>
+        <div style="font-size:11px;font-weight:500;color:#F97316">Developing</div>
+      </div>
+      <div style="background:white;border-radius:8px;padding:10px 16px;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+        <div style="font-size:10px;color:#06B6D4;text-transform:uppercase;letter-spacing:0.04em;font-weight:600">C4 — Community & Equity (8q)</div>
+        <div style="font-size:20px;font-weight:700;color:#111827">0.500</div>
+        <div style="font-size:11px;font-weight:500;color:#F97316">Developing</div>
+      </div></div>
+    
+    <div style="margin-bottom:16px">
+      <div style="background:#F59E0B;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>C1 — Internal Team Readiness</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">4/5 yes &middot; 0.80 &middot; High</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you created and formalized a recovery sequence of delivery?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ratify Your Goals and Objectives</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Do you have a damage assessment team?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Disaster Declarations and Damage Assessments</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Assemble a Damage Assessment Team</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Disaster Declarations and Damage Assessments</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Training and Implementation</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your permitting and inspections streamlining methods in scenario planning exercises?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Permitting and Inspections</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Streamlining Your Permitting and Inspections Processes</td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Permitting and Inspections</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Implementing Streamlining Strategies</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#EF4444;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>C2 — Government Programs & Legal</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">6/10 yes &middot; 0.60 &middot; Moderate</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#9CA3AF;font-size:14px">&#9679;</span> Have you set housing recovery objectives for each part of the recovery timeline?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Set Recovery Goals and Objectives</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your housing priorities in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Recovery Goals</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Recovery Scenarios</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you assessed existing federal grey-skies and blue skies housing programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Federal Assistance</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed the existing state, tribe, and territory roles in housing programs?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">STT Assistance</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Federal, STT, and Local Role</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Local Assistance</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#9CA3AF;font-size:14px">&#9679;</span> Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Generating and Modifying Ordinances</td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ordinances and Policies for Disaster Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Local Ordinances and Regulations</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Ordinance Scenario Planning </td>
+    </tr><tr style="background:#FEE2E2;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Sheltering & Transitional Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Temporary Housing</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#EC4899;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>C3 — Private Sector & Operational Partners</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">4/8 yes &middot; 0.50 &middot; Developing</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Do you have internal and/or external databases for sheltering and temporary housing?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Collect Databases for Temporary Housing</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you mapped your sheltering and temporary housing options?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Map Sheltering and Temporary Housing</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Has your team assessed the temporary direct housing options?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify Direct Temporary Housing Options</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Scenario Planning</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Sheltering and Temporary Housing</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Connecting with Partners: Agreements and Contracts</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Private Construction Capacity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Construction Ordinances and Policies</td>
+    </tr><tr style="background:#FCE7F3;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community's construction capacity?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Private Construction Capacity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify and Connect with Partners</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Post-Disaster Housing Synthesis</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Permanent Housing</td>
+    </tr></tbody></table></div>
+    <div style="margin-bottom:16px">
+      <div style="background:#06B6D4;color:white;padding:8px 14px;border-radius:6px 6px 0 0;font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center">
+        <span>C4 — Community & Equity</span>
+        <span style="background:rgba(255,255,255,0.2);padding:2px 10px;border-radius:10px;font-size:11px">4/8 yes &middot; 0.50 &middot; Developing</span>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-family:inherit">
+        <thead><tr style="background:#F9FAFB">
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:50%">Question</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Phase</th>
+          <th style="padding:6px 12px;font-size:10px;color:#6B7280;text-align:left;text-transform:uppercase;letter-spacing:0.05em;width:25%">Step (gates)</th>
+        </tr></thead>
+        <tbody><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed the effectiveness of previous community outreach?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Assess Previous Outreach Effectiveness</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you assessed which outreach methods work best for each stakeholder in your community?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Match Outreach Methods to Stakeholders</td>
+    </tr><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you drafted community outreach materials regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Draft Outreach Materials</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#EF4444;font-size:14px">&#9679;</span> Have you already begun community outreach regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Outreach Methods</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Begin Outreach</td>
+    </tr><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Tailor Plan to All Residents</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Does your plan have specific measures to prevent housing discrimination?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Monitor Program Delivery for Discrimination</td>
+    </tr><tr style="background:#CFFAFE;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you connected with community partners for feedback on the inclusivity and equity of your plan?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Housing Equity</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Identify and Connect with Partners</td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:50%"><span style="color:#10B981;font-size:14px">&#9679;</span> Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?</td>
+      <td style="padding:7px 12px;font-size:11px;color:#6B7280;vertical-align:top;width:25%">Funding Resources</td>
+      <td style="padding:7px 12px;font-size:11px;color:#374151;vertical-align:top;width:25%">Evaluate and Implement Methods of Community Outreach</td>
+    </tr></tbody></table></div>
+  </div>
+  <hr style="border:none;border-top:2px dashed #E5E7EB;margin-bottom:40px">
+</div>
+</body>
+</html>

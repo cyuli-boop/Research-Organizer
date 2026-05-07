@@ -1,0 +1,468 @@
+{
+  "name": "adapt",
+  "children": [
+    {
+      "name": "Getting Started",
+      "children": [
+        {
+          "name": "Core Planning Team",
+          "children": [
+            {
+              "name": "Form Your Core Planning Team",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Document Roles and Responsibilities for the Core Planning Team",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Collaborative Planning Team",
+          "children": [
+            {
+              "name": "Form Your Collaborative Planning Team",
+              "value": 6,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Document Roles and Responsibilities",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Set Up Meetings and Agreements",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Long-term Housing Vision",
+      "children": [
+        {
+          "name": "Outreach Methods",
+          "children": [
+            {
+              "name": "Assess Previous Outreach Effectiveness",
+              "value": 2,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Match Outreach Methods to Stakeholders",
+              "value": 3,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Draft Outreach Materials",
+              "value": 15,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Begin Outreach",
+              "value": 1,
+              "prepared": false,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Develop Long-Term Housing Vision",
+          "children": [
+            {
+              "name": "Identify Housing Priorities",
+              "value": 2,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify Goals and Objectives",
+              "value": 1,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Integrate Objectives into Existing Plans",
+              "value": 6,
+              "prepared": false,
+              "hasRequired": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Situational Mapping",
+      "children": [
+        {
+          "name": "Mapping Hazards, Vulnerability and Risk",
+          "children": [
+            {
+              "name": "Introduction to Mapping Disaster Risk ",
+              "value": 2,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Map Hazards",
+              "value": 9,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Map Vulnerability",
+              "value": 52,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Map Risk",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Identify Partners and Plan Outreach",
+          "children": [
+            {
+              "name": "Identify Partners and Plan Outreach",
+              "value": 3,
+              "prepared": null,
+              "hasRequired": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Post-disaster Housing",
+      "children": [
+        {
+          "name": "Recovery Goals",
+          "children": [
+            {
+              "name": "Set Recovery Goals and Objectives",
+              "value": 4,
+              "prepared": null,
+              "hasRequired": false
+            },
+            {
+              "name": "Recovery Scenarios",
+              "value": 6,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Ratify Your Goals and Objectives",
+              "value": 2,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Federal, STT, and Local Role",
+          "children": [
+            {
+              "name": "Federal Assistance",
+              "value": 8,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "STT Assistance",
+              "value": 8,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Local Assistance",
+              "value": 11,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Disaster Housing Program Plan",
+              "value": 4,
+              "prepared": false,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Disaster Declarations and Damage Assessments",
+          "children": [
+            {
+              "name": "Assessing Past Experience",
+              "value": 6,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Assemble a Damage Assessment Team",
+              "value": 11,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Training and Implementation",
+              "value": 1,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Sheltering and Temporary Housing",
+          "children": [
+            {
+              "name": "Assess Existing Housing Stock and Past Experience",
+              "value": 11,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Collect Databases for Temporary Housing",
+              "value": 8,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Map Sheltering and Temporary Housing",
+              "value": 6,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify Direct Temporary Housing Options",
+              "value": 7,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Scenario Planning",
+              "value": 12,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Connecting with Partners: Agreements and Contracts",
+              "value": 11,
+              "prepared": false,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Local Ordinances and Regulations",
+          "children": [
+            {
+              "name": "Generating and Modifying Ordinances",
+              "value": 3,
+              "prepared": null,
+              "hasRequired": false
+            },
+            {
+              "name": "Ordinances and Policies for Disaster Housing",
+              "value": 47,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Ordinance Scenario Planning ",
+              "value": 8,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Permitting and Inspections",
+          "children": [
+            {
+              "name": "Understanding Permitting and Inspection Processes",
+              "value": 3,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Streamlining Your Permitting and Inspections Processes",
+              "value": 4,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Implementing Streamlining Strategies",
+              "value": 11,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Private Construction Capacity",
+          "children": [
+            {
+              "name": "Assessing Existing Construction Capacity",
+              "value": 3,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Construction Ordinances and Policies",
+              "value": 4,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify and Connect with Partners",
+              "value": 8,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Housing Equity",
+          "children": [
+            {
+              "name": "Tailor Plan to All Residents",
+              "value": 3,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Monitor Program Delivery for Discrimination",
+              "value": 2,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify and Connect with Partners",
+              "value": 8,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Post-Disaster Housing Synthesis",
+          "children": [
+            {
+              "name": "Sheltering & Transitional Housing",
+              "value": 3,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Temporary Housing",
+              "value": 3,
+              "prepared": false,
+              "hasRequired": false
+            },
+            {
+              "name": "Permanent Housing",
+              "value": 3,
+              "prepared": false,
+              "hasRequired": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resilient Housing",
+      "children": [
+        {
+          "name": "Envisioning Resilience",
+          "children": [
+            {
+              "name": "Set Resilience Goals and Objectives",
+              "value": 1,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Resilience Objectives: Scenario Planning",
+              "value": 6,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Mitigation Strategy Planning",
+          "children": [
+            {
+              "name": "Assess Four Cases for Rebuilding: Standards vs. Location",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify Local Ordinances for Resilient Housing",
+              "value": 12,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Test Mitigation Strategies",
+              "value": 3,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        },
+        {
+          "name": "Funding Resources",
+          "children": [
+            {
+              "name": "Identify Federal Funding Mechanisms",
+              "value": 5,
+              "prepared": null,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify STT Funding Mechanisms",
+              "value": 5,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Ensure Equity in Mitigation Resilience",
+              "value": 2,
+              "prepared": true,
+              "hasRequired": false
+            },
+            {
+              "name": "Identify Potential Planning Network Partners",
+              "value": 7,
+              "prepared": null,
+              "hasRequired": false
+            },
+            {
+              "name": "Evaluate and Implement Methods of Community Outreach",
+              "value": 7,
+              "prepared": true,
+              "hasRequired": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

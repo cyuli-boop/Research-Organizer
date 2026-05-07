@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ADAPT — Vulnerability-Weighted Gap Score</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         background:#F9FAFB; margin:0; padding:32px; color:#111827; }
+  .container { max-width:1150px; margin:0 auto; }
+  h1 { font-size:22px; font-weight:800; margin-bottom:4px; }
+  .subtitle { font-size:13px; color:#6B7280; margin-bottom:28px; line-height:1.6; max-width:800px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; margin-bottom:32px; }
+  .card { background:white; border-radius:12px; padding:20px; box-shadow:0 1px 4px rgba(0,0,0,0.08); }
+  .card h3 { font-size:11px; color:#9CA3AF; text-transform:uppercase; letter-spacing:0.05em; margin:0 0 8px; }
+  .formula { background:#1F2937; color:#E5E7EB; border-radius:10px; padding:20px 24px;
+              font-family:monospace; font-size:12px; line-height:1.8; margin-bottom:28px; }
+  .formula .comment { color:#6B7280; }
+  .formula .highlight { color:#34D399; }
+  table { width:100%; border-collapse:collapse; background:white; border-radius:10px;
+           overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,0.08); font-family:inherit; }
+  thead th { background:#F3F4F6; padding:8px 12px; font-size:10px; font-weight:600;
+              color:#6B7280; text-align:left; text-transform:uppercase; letter-spacing:0.05em; }
+  .note { font-size:11px; color:#9CA3AF; margin-top:16px; line-height:1.6; }
+  .note strong { color:#6B7280; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Vulnerability-Weighted Gap Score</h1>
+  <p class="subtitle">
+    A risk-conditional preparedness metric where gaps in high-hazard, high-vulnerability domains
+    pull the score down more than gaps in low-risk domains. Score = 1 &minus; weighted gap proportion.
+    Community: <strong>Fairbanks North Star Borough, AK</strong>. &nbsp;
+    Weights: structural depth (numberOfForms) &times; FEMA NRI hazard exposure &times; SVI.
+  </p>
+
+  <div class="formula">
+    <span class="comment"># Weight for each question i:</span>
+    w<sub>i</sub> = <span class="highlight">depth_i</span> &times; <span class="highlight">hazard_nri_i</span> &times; <span class="highlight">svi</span>
+    <span class="comment">       ↑ forms gated    ↑ FEMA NRI score (0.2–1.0)   ↑ community SVI (0.58)</span>
+
+    <span class="comment"># Gap score:</span>
+    S = 1 &minus; [ &Sigma;(w<sub>i</sub> &times; gap<sub>i</sub>) / &Sigma;(w<sub>i</sub>) ]    <span class="comment">where gap_i = 0 if Yes, 1 if No or unanswered</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Composite Gap Score</h3>
+      <div style="font-size:42px;font-weight:800;color:#F59E0B">0.789</div>
+      <div style="font-size:13px;font-weight:600;color:#F59E0B;margin-top:4px">Moderate</div>
+      <div style="font-size:11px;color:#9CA3AF;margin-top:8px">
+        Weighted gap: 32.7 / 155.4 total weight
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Community Risk Profile</h3>
+      <div style="margin-bottom:10px;font-size:11px;color:#6B7280">
+        Social Vulnerability Index (SVI): <strong style="color:#111827">0.58</strong>
+        &nbsp; (58th percentile nationally)
+      </div>
+      
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Cold Wave</span><span style="color:#EF4444;font-weight:600">88/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#EF4444;width:88%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Earthquake</span><span style="color:#EF4444;font-weight:600">82/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#EF4444;width:82%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Winter Weather</span><span style="color:#EF4444;font-weight:600">79/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#EF4444;width:79%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Wildfire</span><span style="color:#F59E0B;font-weight:600">64/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#F59E0B;width:64%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Riverine Flood</span><span style="color:#F59E0B;font-weight:600">52/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#F59E0B;width:52%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Ice Storm</span><span style="color:#10B981;font-weight:600">45/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#10B981;width:45%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Avalanche</span><span style="color:#10B981;font-weight:600">38/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#10B981;width:38%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:#374151;margin-bottom:3px">
+        <span>Baseline</span><span style="color:#10B981;font-weight:600">10/100</span>
+      </div>
+      <div style="background:#F3F4F6;border-radius:4px;height:8px">
+        <div style="background:#10B981;width:10%;height:8px;border-radius:4px"></div>
+      </div>
+    </div>
+    </div>
+
+    <div class="card">
+      <h3>Weight Layers</h3>
+      <div style="font-size:12px;color:#374151;line-height:2">
+        <div><strong>Depth (numberOfForms)</strong><br>
+          <span style="color:#6B7280;font-size:11px">Structural coverage — how far into the toolkit a question reaches. Range: 1–52 forms.</span></div>
+        <br>
+        <div><strong>Hazard NRI (rescaled 0.2–1.0)</strong><br>
+          <span style="color:#6B7280;font-size:11px">FEMA NRI percentile score for the hazard domain most relevant to each question. ⚠️ Estimated — verify at RAPT.</span></div>
+        <br>
+        <div><strong>SVI scalar (0.58)</strong><br>
+          <span style="color:#6B7280;font-size:11px">Flat community-level multiplier. All questions scaled equally by social vulnerability.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 style="font-size:16px;font-weight:700;margin-bottom:4px">All 58 Questions — Sorted by Gap Severity</h2>
+  <p style="font-size:12px;color:#6B7280;margin-bottom:16px">
+    Red rows are gaps. The gap bar shows relative severity of each gap's weighted contribution to the total score penalty.
+    Yes answers show no bar (they contribute 0 to the gap). Sorted worst gap first.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:40%">Question</th>
+        <th style="width:10%">Path</th>
+        <th style="width:8%;text-align:center">Depth<br>(forms)</th>
+        <th style="width:12%">Hazard domain</th>
+        <th style="width:8%;text-align:center">Weight<br>w_i</th>
+        <th style="width:22%">Gap contribution</th>
+      </tr>
+    </thead>
+    <tbody><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.3.6</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">11</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">cold wave</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">5.768</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:100px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-5.768</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Do you have a damage assessment team?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.2.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">11</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">5.461</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:94px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-5.461</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you mapped your sheltering and temporary housing options?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.3.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">6</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">cold wave</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">3.146</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:54px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-3.146</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you integrated your long-term housing goals and objectives into your community's current/active housing plans?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.0.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">6</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.478</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:42px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-2.478</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you drafted community outreach materials regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.1.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">15</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.436</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:42px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-2.436</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.2.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.065</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:35px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-2.065</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you set housing recovery objectives for each part of the recovery timeline?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.0.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">4</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.986</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:34px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-1.986</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.6.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">4</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.986</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:34px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-1.986</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.4.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.489</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:25px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-1.489</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you assessed the existing state, tribe, and territory roles in housing programs?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.1.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">8</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.299</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:22px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-1.299</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.2.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">7</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.137</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:19px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-1.137</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you determined which members of your team are responsible for each program?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.1.5</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">4</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.650</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:11px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.650</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you assessed which outreach methods work best for each stakeholder in your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.1.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.487</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:8px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.487</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">smp.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.487</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:8px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.487</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.8.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.487</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:8px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.487</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.8.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.487</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:8px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.487</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you identified concrete, tangible objectives to be completed that will accomplish each long-term housing goal?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.0.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">1</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.413</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:7px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.413</span></div></td>
+    </tr><tr style="background:#FEF3C7;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you assessed the effectiveness of previous community outreach?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.1.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">2</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.325</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:5px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.325</span></div></td>
+    </tr><tr style="background:#FFF7ED;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#EF4444;font-size:13px">&#9679;</span> Have you already begun community outreach regarding your long-term housing vision and goals?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.1.5</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">1</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.162</td>
+      <td style="padding:7px 12px;width:22%"><div style="display:flex;align-items:center;gap:6px"><div style="background:#EF4444;height:6px;width:2px;border-radius:3px;flex-shrink:0"></div><span style="font-size:11px;color:#EF4444;font-weight:600">-0.162</span></div></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Do you have a core planning team that handles housing preparation and response for disasters?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">gst.2.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.812</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Does each member of your core disaster housing planning team have clear roles and responsibilities?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">gst.2.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.812</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you ensured that your broader committee that informs the disaster housing planning process is representative of your entire community, including STT, local government, private, and nonprofit partners?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">gst.3.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">6</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.974</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Does each member of your broader committee have clear roles and responsibilities that pertain to disaster housing planning and recovery?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">gst.3.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.812</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you established formal agreements to clarify each member’s roles, capabilities, and gaps in supporting recovery and mitigation efforts?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">gst.3.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.812</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you analyzed how well your current local housing plan reflects your community's long-term housing vision?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">lhv.0.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">2</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.826</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you used mapping tools (e.g., GIS, HAZUS, RAPT, etc.) before?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">smp.0.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">2</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.993</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you mapped the hazards in your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">smp.0.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">9</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">4.468</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you mapped the vulnerabilities in your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">smp.0.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">52</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">riverine flood</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">18.579</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you mapped the risks in your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">smp.0.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.482</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tested your housing priorities in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.0.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">6</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.979</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you created and formalized a recovery sequence of delivery?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.0.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">2</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.993</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you assessed existing federal grey-skies and blue skies housing programs?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.1.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">8</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.299</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.1.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">11</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.786</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you assessed previous instances of disaster declarations in your community with the goal of improving the process?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.2.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">6</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.979</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.2.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">1</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.496</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you assessed previous experience with sheltering and temporary housing in your community with the goal of improving the process?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.3.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">11</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">cold wave</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">5.768</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Do you have internal and/or external databases for sheltering and temporary housing?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.3.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">8</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">cold wave</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">4.195</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Has your team assessed the temporary direct housing options?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.3.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">7</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">cold wave</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">3.670</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.3.5</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">12</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">cold wave</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">6.292</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.4.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">47</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">23.335</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.4.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">8</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">3.972</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Is your community's permitting and inspections process laid out such that it is clear and comprehensible to your planning team(s)?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.5.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.489</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tested your permitting and inspections streamlining methods in scenario planning exercises?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.5.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">4</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.986</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.5.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">11</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">5.461</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you assessed your community's existing construction capacity with the goal of determining efficacy in a disaster scenario?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.6.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.489</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community's construction capacity?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.6.4</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">8</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">3.972</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.7.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.487</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Does your plan have specific measures to prevent housing discrimination?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.7.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">2</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.325</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you connected with community partners for feedback on the inclusivity and equity of your plan?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.7.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">8</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.299</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">pdh.8.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.487</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you identified housing resilience goals and objectives for your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.0.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">1</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.413</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tested your resilience goals and objectives in scenario planning exercises?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.0.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">6</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.478</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you set a post-disaster rebuilding strategy for your community that considers both the relocation of development to safer areas and the implementation of new, disaster-resilient building standards?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.1.1</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.482</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> To encourage safer rebuilding, has your community implemented incentives that include updated zoning requirements, tax rate adjustments, and construction standards?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.1.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">12</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">5.958</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you tested your housing resilience measures using both likely and extreme disaster scenarios?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.1.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">3</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">earthquake</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.489</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you identified, assessed, and planned for STT funding opportunities aimed at building housing resilience in your community?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.2.2</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">5</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">wildfire</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">2.065</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:white;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you reviewed the equity of your housing resilience plans, specifically addressing potential sources of discrimination, coercion, and bias?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.2.3</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">2</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">0.325</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr><tr style="background:#F9FAFB;border-bottom:1px solid #F3F4F6">
+      <td style="padding:7px 12px;font-size:11px;color:#374151;width:40%"><span style="color:#10B981;font-size:13px">&#9679;</span> Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?</td>
+      <td style="padding:7px 12px;font-size:10px;color:#6B7280;width:10%">rsh.2.5</td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%">7</td>
+      <td style="padding:7px 12px;width:12%"><span style="background:#E5E7EB;color:#374151;font-size:9px;padding:1px 6px;border-radius:8px">baseline</span></td>
+      <td style="padding:7px 12px;font-size:11px;text-align:center;width:8%;color:#6B7280">1.137</td>
+      <td style="padding:7px 12px;width:22%"><span style="color:#9CA3AF;font-size:11px">—</span></td>
+    </tr></tbody>
+  </table>
+
+  <div class="note">
+    <strong>⚠️ Data note:</strong> FEMA NRI scores above are estimated from published Alaska hazard literature
+    (cold wave, earthquake, winter weather: Very High; wildfire: High; riverine flood: Moderate).
+    The FEMA NRI API migrated to the RAPT platform. Verify and replace NRI_RAW values in
+    <code>gen_gap_score.py</code> using the tool at
+    <a href="https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool"
+       style="color:#6366F1">hazards.fema.gov/nri</a>
+    (search Fairbanks North Star Borough, AK &rarr; export county data).
+    Hazard-to-question mapping in HAZARD_MAP should be reviewed by your research team.
+  </div>
+</div>
+</body>
+</html>

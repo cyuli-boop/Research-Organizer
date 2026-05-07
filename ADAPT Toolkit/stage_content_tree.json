@@ -1,0 +1,4341 @@
+{
+  "name": "adapt",
+  "children": [
+    {
+      "name": "Getting Started",
+      "children": [
+        {
+          "name": "Understanding Toolkit",
+          "children": [
+            {
+              "name": "About Toolkit",
+              "children": [
+                {
+                  "name": "Toolkit Motivations",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Why Housing?",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Why Complete This Toolkit?",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Toolkit Structure",
+              "children": [
+                {
+                  "name": "Toolkit Structure and Process",
+                  "children": [
+                    {
+                      "name": "The Toolkit Structure",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Toolkit Process",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Toolkit Outcomes",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Disaster Housing Phases Introduction",
+              "children": [
+                {
+                  "name": "Introduction to Disaster Housing",
+                  "children": [
+                    {
+                      "name": "Sheltering phase",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Transitional sheltering housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Temporary housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Permanent housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Mitigation phase",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Prep Check-In",
+          "children": [
+            {
+              "name": "Getting Started",
+              "children": [
+                {
+                  "name": "Core Planning Team",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Collaborative Planning Team",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Housing Recovery and Resilience Plan",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Long-Term Housing Vision",
+              "children": [
+                {
+                  "name": "Develop Long-Term Housing Vision",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Outreach Methods",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Situational Mapping",
+              "children": [
+                {
+                  "name": "Map Hazards, Vulnerability, and Risk",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 8
+                    }
+                  ]
+                },
+                {
+                  "name": "Build Scenarios",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Identify Partners and Plan Outreach",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Post-Disaster Housing",
+              "children": [
+                {
+                  "name": "Recovery Goals",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Federal, STT, and Local Role",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Disaster Declarations and Damage Assessments",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Sheltering and Temporary Housing",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 7
+                    }
+                  ]
+                },
+                {
+                  "name": "Local Ordinances and Regulations",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Permitting and Inspections",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 6
+                    }
+                  ]
+                },
+                {
+                  "name": "Private Construction Capacity",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Housing Equity",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Post-Disaster Housing Synthesis",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Resilient Housing",
+              "children": [
+                {
+                  "name": "Envisioning Resilience",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Mitigation Strategy Planning",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Funding Resources",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Core Planning Team",
+          "children": [
+            {
+              "name": "Form Your Core Planning Team",
+              "children": [
+                {
+                  "name": "About the Core Planning Team",
+                  "children": [
+                    {
+                      "name": "What Is the Core Planning Team?",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "What Does the Core Planning Team Do?",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Add Members",
+                  "children": [
+                    {
+                      "name": "Examples of Core Planning Team Members",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 7
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Add Members to your Team",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Review and Engage",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Ensure Representation",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Document Roles and Responsibilities for the Core Planning Team",
+              "children": [
+                {
+                  "name": "Roles and Responsibilities ",
+                  "children": [
+                    {
+                      "name": "Blue Skies",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Grey Skies",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Meetings",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Coordination",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Disruptions",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Collaborative Planning Team",
+          "children": [
+            {
+              "name": "Form Your Collaborative Planning Team",
+              "children": [
+                {
+                  "name": "About the Collaborative Planning Team",
+                  "children": [
+                    {
+                      "name": "What is the Collaborative Planning Team",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Collaborative Planning Team Responsibilities",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 3
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Add Members",
+                  "children": [
+                    {
+                      "name": "State, Tribal, Territories (STT)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Federal Government",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Local Government",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Private Sector",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Nonprofits",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Ensure Representation in your Collaborative Planning Team ",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 3
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Document Roles and Responsibilities",
+              "children": [
+                {
+                  "name": "Set Responsibilities",
+                  "children": [
+                    {
+                      "name": "State, Tribal, Territories (STT) Government",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Federal Government",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Local Government",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Private Sector",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Nonprofits",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Set Up Meetings and Agreements",
+              "children": [
+                {
+                  "name": "Meetings",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Understand Agreements",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Review and Engage",
+              "children": [
+                {
+                  "name": "Engagement Processes",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Housing Recovery and Resilience Plan ",
+          "children": [
+            {
+              "name": "Plan Overview and Structure",
+              "children": [
+                {
+                  "name": "fixed",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "name": "Plan Feedback & Communication Strategy",
+              "children": [
+                {
+                  "name": "form",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "name": "Plan Adoption and Maintenance",
+              "children": [
+                {
+                  "name": "form",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "name": "fixed",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Long-term Housing Vision",
+      "children": [
+        {
+          "name": "Outreach Methods",
+          "children": [
+            {
+              "name": "Review Past Outreach Methods",
+              "children": [
+                {
+                  "name": "Previous Outreach",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Assess Previous Outreach Effectiveness",
+              "children": [
+                {
+                  "name": "Previous Outreach Effectiveness",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Match Outreach Methods to Stakeholders",
+              "children": [
+                {
+                  "name": "Determine Best Methods for Stakeholder Outreach",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Draft Outreach Materials",
+              "children": [
+                {
+                  "name": "Prepare For Outreach",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Draft Your Materials",
+                  "children": [
+                    {
+                      "name": "Outreach Method #1",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Outreach Method #2",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Outreach Method #3",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Outreach Method #4",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Outreach Method #5",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Begin Outreach",
+              "children": [
+                {
+                  "name": "Outreach Checklist",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Develop Long-Term Housing Vision",
+          "children": [
+            {
+              "name": "Collect and Review Existing Plans",
+              "children": [
+                {
+                  "name": "Gather Documents",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Identify Housing Priorities",
+              "children": [
+                {
+                  "name": "Identify Long-Term Housing Priorities",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Identify Goals and Objectives",
+              "children": [
+                {
+                  "name": "Set Long-Term Housing Goals and Objectives",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Integrate Objectives into Existing Plans",
+              "children": [
+                {
+                  "name": "Plan Integration",
+                  "children": [
+                    {
+                      "name": "Housing and Vision Plan Integration",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 3
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Disaster- and Recovery-Related Plans",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Vision Plans and Resilience Plans",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "fixed",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Situational Mapping",
+      "children": [
+        {
+          "name": "Mapping Hazards, Vulnerability and Risk",
+          "children": [
+            {
+              "name": "Introduction to Mapping Disaster Risk ",
+              "children": [
+                {
+                  "name": "Disaster Risk Formula",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Mapping tools",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Map Hazards",
+              "children": [
+                {
+                  "name": "Introduction to Hazards",
+                  "children": [
+                    {
+                      "name": "What is a Hazard?",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 5
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Assess past and future hazards",
+                  "children": [
+                    {
+                      "name": "Existing plans regarding hazards",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Federal Disaster Declarations",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Future Hazards",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Identify Hazards",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Map hazards",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Select Key Hazards of Concern",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Map Vulnerability",
+              "children": [
+                {
+                  "name": "Intro to Disaster Risk and Vulnerability",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Map Social vulnerability",
+                  "children": [
+                    {
+                      "name": "Household Composition and Disability",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 9
+                        },
+                        {
+                          "name": "form",
+                          "value": 11
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Socio-Economic Characteristics",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 8
+                        },
+                        {
+                          "name": "form",
+                          "value": 11
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Minority Status and Language",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 6
+                        },
+                        {
+                          "name": "form",
+                          "value": 7
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Physical Vulnerability",
+                  "children": [
+                    {
+                      "name": "Map Physical Vulnerability",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 12
+                        },
+                        {
+                          "name": "form",
+                          "value": 18
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Future Social and Physical Vulnerability",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Select Key Vulnerability Measures",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Map Risk",
+              "children": [
+                {
+                  "name": "Identify Risk",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Mapping Risk",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Anticipate challenges",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Build Planning Scenarios",
+          "children": [
+            {
+              "name": "Introduction to Scenario Planning",
+              "children": [
+                {
+                  "name": "fixed",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "name": "Rank Risks",
+              "children": [
+                {
+                  "name": "Identify Impact and Uncertainty",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Rank Risk Combinations",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Create your Most Likely Scenario",
+              "children": [
+                {
+                  "name": "Define Most Likely Scenarios",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Set Scenario Parameters: Determine Extent of Need",
+                  "children": [
+                    {
+                      "name": "Overall Extent of Need",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Vulnerability Extent of Need",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Set Scenario Planning Assumptions",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Finalize Scenario",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Create your Most Extreme Scenario",
+              "children": [
+                {
+                  "name": "Define Most Extreme Scenario",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Set Scenario Parameters: Determine Extent of Need",
+                  "children": [
+                    {
+                      "name": "Overall Extent of Need",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Vulnerability Extent of Need",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Set Scenario Planning Assumptions",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Finalize Scenario",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Identify Partners and Plan Outreach",
+          "children": [
+            {
+              "name": "Identify Partners",
+              "children": [
+                {
+                  "name": "Vulnerable Communities",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Mapping Resources",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Contact Partners",
+              "children": [
+                {
+                  "name": "form",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Post-disaster Housing",
+      "children": [
+        {
+          "name": "Recovery Goals",
+          "children": [
+            {
+              "name": "Set Recovery Goals and Objectives",
+              "children": [
+                {
+                  "name": "Identify Housing Recovery Goals and Objectives ",
+                  "children": [
+                    {
+                      "name": "Before Disaster",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Immediate (0-2 months)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Short Term (0-6 months)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Mid Term (6-48 months)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Recovery Scenarios",
+              "children": [
+                {
+                  "name": "The Most Likely Scenario",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "The Most Extreme Scenario",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Ratify Your Goals and Objectives",
+              "children": [
+                {
+                  "name": "Review Your Goals and Objectives",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Sequence of Delivery for Recovery Operations",
+                  "children": [
+                    {
+                      "name": "Months 0-2",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Months 0-6",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Months 6-48",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Begin the Ratification Process",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Federal, STT, and Local Role",
+          "children": [
+            {
+              "name": "Overview",
+              "children": [
+                {
+                  "name": "Introduction to Government Disaster Assistance",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Federal Assistance",
+              "children": [
+                {
+                  "name": "Federal Role",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Federal Disaster Housing Programs (Grey-Skies)",
+                  "children": [
+                    {
+                      "name": "Sheltering Programs",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Transitional Sheltering Housing Programs",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Temporary Housing Programs",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Permanent Housing Programs",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 3
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Other Major Permanent Housing Programs",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 3
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Federal Non-Disaster Housing Programs (Blue-Skies)",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "STT Assistance",
+              "children": [
+                {
+                  "name": "State, Tribe, Territory (STT) Role",
+                  "children": [
+                    {
+                      "name": "STT Disaster Housing Planning Teams",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        },
+                        {
+                          "name": "form",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "STT Disaster Housing Plan",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "STT Disaster (Grey-Skies) Housing Programs ",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "STT Non-Disaster (Blue-Skies) Housing Recovery Programs",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Local Assistance",
+              "children": [
+                {
+                  "name": "Local Role",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Local Plan for Federal Programs",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 5
+                    },
+                    {
+                      "name": "form",
+                      "value": 6
+                    }
+                  ]
+                },
+                {
+                  "name": "Local Plan for STT Programs",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Disaster Housing Program Plan",
+              "children": [
+                {
+                  "name": "Finalizing Program Participation",
+                  "children": [
+                    {
+                      "name": "Federal Programs",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "STT Programs",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Disaster Declarations and Damage Assessments",
+          "children": [
+            {
+              "name": "Understanding Damage Assessments",
+              "children": [
+                {
+                  "name": "Disaster Declarations and Damage Assessment ",
+                  "children": [
+                    {
+                      "name": "Damage Assessment Process",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Mechanics of an Initial Damage Assessment",
+                  "children": [
+                    {
+                      "name": "Information to Collect for an Individual Assistance (IA) Declaration",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 13
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Types of Damage",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Methods to Use in an Initial Damage Assessment",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Other Federal Declarations",
+                  "children": [
+                    {
+                      "name": "Overview of Other Federal Declarations",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Assessing Past Experience",
+              "children": [
+                {
+                  "name": "Past Declaration Experience",
+                  "children": [
+                    {
+                      "name": "Declarations and Assistance",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 3
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Local Experience with Assessment",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Assemble a Damage Assessment Team",
+              "children": [
+                {
+                  "name": "Disaster Assessment Team Leadership and Members",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 5
+                    },
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Federal Direct Housing Assessment Team (DHAT)",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Team Liaisons",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Confirming Your Team",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Training and Implementation",
+              "children": [
+                {
+                  "name": "Training",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Scheduling",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sheltering and Temporary Housing",
+          "children": [
+            {
+              "name": "Assess Existing Housing Stock and Past Experience",
+              "children": [
+                {
+                  "name": "Existing Housing Stock Summary",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Sheltering and Temporary Housing History",
+                  "children": [
+                    {
+                      "name": "Sheltering Experience",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Temporary Housing Experience - Existing Buildings",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Temporary Housing Units Experience",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Document Previous Post-Disaster Housing Experience",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Collect Databases for Temporary Housing",
+              "children": [
+                {
+                  "name": "Identify Databases for Sheltering",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Identify Internal Databases for Temporary Housing",
+                  "children": [
+                    {
+                      "name": "Identify Internal Databases for Temporary Housing - Existing Units",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Identify Databases for Temporary Housing Units ",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Identify External Databases for Temporary Housing",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Map Sheltering and Temporary Housing",
+              "children": [
+                {
+                  "name": "Map Sheltering Options",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Map Temporary Housing - Existing Units",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Map Temporary Housing Units Requiring Install or Construction",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "name": "Identify Direct Temporary Housing Options",
+              "children": [
+                {
+                  "name": "Overview",
+                  "children": [
+                    {
+                      "name": "Types of Temporary Direct Housing Units",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 7
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Temporary Housing Planning Objectives",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Authorizations and Funds for Direct Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Identifying Site Criteria for Temporary Housing Units",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 11
+                    },
+                    {
+                      "name": "form",
+                      "value": 7
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Scenario Planning",
+              "children": [
+                {
+                  "name": "Identify Gaps in Resources and Needs",
+                  "children": [
+                    {
+                      "name": "Most Likely Disaster Scenario",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 6
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Most Extreme Disaster Scenario",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 6
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Connecting with Partners: Agreements and Contracts",
+              "children": [
+                {
+                  "name": "Types of Agreements and Contracts",
+                  "children": [
+                    {
+                      "name": "Emergency Mutual Aid Compacts (EMAC)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Request For Information (RFI)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Letters",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Memorandum of Understanding (MOU)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Contracts",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Other Agreement Formats",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Neighboring Localities",
+                  "children": [
+                    {
+                      "name": "List of Partners and Prior Agreements",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Template/Reference",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Contractors and Utility Providers",
+                  "children": [
+                    {
+                      "name": "List of Partners and Prior Agreements",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Template/Reference",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Shelter and Temporary Housing Providers",
+                  "children": [
+                    {
+                      "name": "List of Partners and Prior Agreements",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Template/Reference",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Homeowners' Associations",
+                  "children": [
+                    {
+                      "name": "List of Partners and Prior Agreements",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Template/Reference",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Local Ordinances and Regulations",
+          "children": [
+            {
+              "name": "Generating and Modifying Ordinances",
+              "children": [
+                {
+                  "name": "Emergency Ordinances and Policies",
+                  "children": [
+                    {
+                      "name": "Types of Ordinances",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 5
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Ordinance Specificity",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Ordinance Jurisdiction",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Ordinance Scope",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Ordinances and Policies for Disaster Housing",
+              "children": [
+                {
+                  "name": "Construction for Temporary Housing",
+                  "children": [
+                    {
+                      "name": "Repairs to Create Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Installation of Temporary Mobile Homes on Public Land or Leased Lots",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Installation of Temporary Mobile Homes on Homeowners' Private Lots",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Demolition Ordinances and Policies ",
+                  "children": [
+                    {
+                      "name": "Demolition of Damaged Homes ",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Demolition of Historic Homes",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Demolition of Vacant Homes",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Debris Management Ordinances and Policies",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Construction for Repairs and Rebuilding",
+                  "children": [
+                    {
+                      "name": "Repairs and Rebuilding of Historic Structures",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Installation of Temporary Mobile Homes",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 3
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Repairs and Rebuilding",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 5
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Construction Standards for Repairs and Rebuilding",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Prohibitions on Rebuilding",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Land-Use for Temporary Housing",
+                  "children": [
+                    {
+                      "name": "Zoning Use of Mobile Homes for Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Zoning Residential Use for Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Zoning Occupancy Allowances for Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Land-Use for Repairs and Rebuilding",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Rental Market Controls for Permanent and Temporary Housing",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Environment Management Ordinances and Policies",
+                  "children": [
+                    {
+                      "name": "Environmental Management for Repair and Rebuilding",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Environmental Management for Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Homeowner Association or Condo Rules ",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "name": "Ordinance Scenario Planning ",
+              "children": [
+                {
+                  "name": "Ordinances Applied to Scenarios",
+                  "children": [
+                    {
+                      "name": "Demolition Ordinances and Policies ",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Debris Management Ordinances and Policies",
+                      "children": []
+                    },
+                    {
+                      "name": "Land-Use Regulations for Repairs and Rebuilding",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Construction for Repairs and Rebuilding",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 6
+                        },
+                        {
+                          "name": "form",
+                          "value": 5
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Rental Market Controls for Permanent and Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Environment Management Ordinances and Policies",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Land-Use Regulations for Temporary Housing",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Construction for Temporary Housing Ordinances and Policies",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Permitting and Inspections",
+          "children": [
+            {
+              "name": "Understanding Permitting and Inspection Processes",
+              "children": [
+                {
+                  "name": "Why Permitting and Inspections Processes Matter",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Documenting and Assessing Your Permitting and Inspections Processes",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Streamlining Your Permitting and Inspections Processes",
+              "children": [
+                {
+                  "name": "Strategies for Streamlining Your Permitting and Inspections Process",
+                  "children": [
+                    {
+                      "name": "Add Resources",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 5
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Waivers & Suspensions",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Standardize & Consolidate Process",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Communication",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 5
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Streamline Through a Scenario",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Implementing Streamlining Strategies",
+              "children": [
+                {
+                  "name": "Add Resources",
+                  "children": [
+                    {
+                      "name": "Extra Staff and Third-Party Consultants",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 4
+                        },
+                        {
+                          "name": "form",
+                          "value": 4
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Increase Training",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 2
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Electronic Permit-Tracking System",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Waivers & Suspensions",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Standardize & Consolidate Processes",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Communication",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Private Construction Capacity",
+          "children": [
+            {
+              "name": "Overview of Private Construction Capacity",
+              "children": [
+                {
+                  "name": "Overview of Construction Capacity",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Assessing Existing Construction Capacity",
+              "children": [
+                {
+                  "name": "Labor, Materials, and Transportation",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Construction Ordinances and Policies",
+              "children": [
+                {
+                  "name": "Construction",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Utilities",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Identify and Connect with Partners",
+              "children": [
+                {
+                  "name": "Local Contractors and Material Suppliers",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Local and Regional Utility Providers",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Housing Equity",
+          "children": [
+            {
+              "name": "Tailor Plan to All Residents",
+              "children": [
+                {
+                  "name": "Overview",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Tribal cooperative lands",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Unclear titles",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Informal leases",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Monitor Program Delivery for Discrimination",
+              "children": [
+                {
+                  "name": "*Monitor Program Delivery for Discrimination",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Civil Rights and Fair Housing after Disasters",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Discrimination in Housing",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Post-Disaster Housing Market Discrimination",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Identify and Connect with Partners",
+              "children": [
+                {
+                  "name": "Local Organizations",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Inter-Agency Partners",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Resident Outreach",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Post-Disaster Housing Synthesis",
+          "children": [
+            {
+              "name": "Overview of Post-Disaster Housing Synthesis",
+              "children": [
+                {
+                  "name": "fixed",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "name": "Sheltering & Transitional Housing",
+              "children": [
+                {
+                  "name": "Understanding Gaps",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Ranking Housing Type/Program Priority",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Steps to Implementation",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Temporary Housing",
+              "children": [
+                {
+                  "name": "Understanding Gaps",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Ranking Housing Type/Program Priority",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Steps to Implementation",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Permanent Housing",
+              "children": [
+                {
+                  "name": "Understanding Gaps",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Ranking Housing Type/Program Priority",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Steps to Implementation",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resilient Housing",
+      "children": [
+        {
+          "name": "Envisioning Resilience",
+          "children": [
+            {
+              "name": "What is Resilience?",
+              "children": [
+                {
+                  "name": "fixed",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "name": "Set Resilience Goals and Objectives",
+              "children": [
+                {
+                  "name": "Identify Long-Term Housing Resilience Goals and Objectives",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 6
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Resilience Objectives: Scenario Planning",
+              "children": [
+                {
+                  "name": "Most Likely Scenario",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Extreme Scenario",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mitigation Strategy Planning",
+          "children": [
+            {
+              "name": "Assess Four Cases for Rebuilding: Standards vs. Location",
+              "children": [
+                {
+                  "name": "Circumstances for Mitigation",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Local Tools for Managing Resilient Housing",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Four Cases for Rebuilding",
+                  "children": [
+                    {
+                      "name": "Location",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Building Standards",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Set Rebuilding Strategy",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Identify Local Ordinances for Resilient Housing",
+              "children": [
+                {
+                  "name": "Zoning and Urban Design Requirements",
+                  "children": [
+                    {
+                      "name": "Ensure Setback from Certain Hazards",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Require Stormwater Retention in Developments",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Induce Clustered Development (Especially in Subdivisions)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Prohibit Building in Floodplains",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Overlay Zoning",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Incentives and Taxes",
+                  "children": [
+                    {
+                      "name": "Lower Tax Rates",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Transfer of development rights (TDR)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Density Bonuses (Location of Building)",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Participation in National Flood Insurance Program",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Participation in Community Rating System Program",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Construction Standards and Building Codes",
+                  "children": [
+                    {
+                      "name": "Conditional Rebuilding in Flood Plains ",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Building Codes",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "fixed",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Test Mitigation Strategies",
+              "children": [
+                {
+                  "name": "Linking Tools to Vulnerable Areas",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Linking Tools to \"Most Likely\" vs. \"Most Extreme\" Scenarios",
+                  "children": [
+                    {
+                      "name": "The Most Likely Scenario",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "The Most Extreme Scenario",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Linking Tools to the Two Scenarios",
+                      "children": [
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Funding Resources",
+          "children": [
+            {
+              "name": "Identify Federal Funding Mechanisms",
+              "children": [
+                {
+                  "name": "FEMA Mitigation Assistance",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 5
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "FEMA Mitigation Insurance",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Other Federal Mitigation Programs",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Local Plan for Federal Programs ",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Identify STT Funding Mechanisms",
+              "children": [
+                {
+                  "name": "STT Recovery Programs",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Local Plan for State Programs ",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Ensure Equity in Mitigation Resilience",
+              "children": [
+                {
+                  "name": "Tailor Plan to Account for All Residents",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 3
+                    }
+                  ]
+                },
+                {
+                  "name": "Monitor Program Delivery for Discrimination, Coercion, and Bias",
+                  "children": [
+                    {
+                      "name": "Discrimination",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Coercion",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Bias",
+                      "children": [
+                        {
+                          "name": "fixed",
+                          "value": 1
+                        },
+                        {
+                          "name": "form",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Identify Potential Planning Network Partners",
+              "children": [
+                {
+                  "name": "Review Communication",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "Inter-Agency Partners",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "name": "Residents",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 1
+                    },
+                    {
+                      "name": "form",
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "name": "Connect With Partners",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 2
+                    },
+                    {
+                      "name": "form",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Evaluate and Implement Methods of Community Outreach",
+              "children": [
+                {
+                  "name": "Recovery Outreach",
+                  "children": [
+                    {
+                      "name": "fixed",
+                      "value": 4
+                    },
+                    {
+                      "name": "form",
+                      "value": 4
+                    }
+                  ]
+                },
+                {
+                  "name": "Resilience and Mitigation Outreach",
+                  "children": [
+                    {
+                      "name": "form",
+                      "value": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+P4 OPTION A | Sub-dim A2 — Operational Capacity
+
+❌ Do you have a damage assessment team?  [pdh.2.3 | Post-disaster Housing > Assemble a Damage Assessment Team]
+✅ Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?  [pdh.2.4 | Post-disaster Housing > Training and Implementation]
+✅ Do you have internal and/or external databases for sheltering and temporary housing?  [pdh.3.2 | Post-disaster Housing > Collect Databases for Temporary Housing]
+❌ Have you mapped your sheltering and temporary housing options?  [pdh.3.3 | Post-disaster Housing > Map Sheltering and Temporary Housing]
+✅ Has your team assessed the temporary direct housing options?  [pdh.3.4 | Post-disaster Housing > Identify Direct Temporary Housing Options]
+✅ Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?  [pdh.3.5 | Post-disaster Housing > Scenario Planning]
+❌ Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?  [pdh.3.6 | Post-disaster Housing > Connecting with Partners: Agreements and Contracts]
+✅ Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community's construction capacity?  [pdh.6.4 | Post-disaster Housing > Identify and Connect with Partners]

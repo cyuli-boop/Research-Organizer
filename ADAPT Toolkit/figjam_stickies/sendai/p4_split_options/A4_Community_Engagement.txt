@@ -1,0 +1,8 @@
+P4 OPTION A | Sub-dim A4 — Community Engagement & Equity
+
+❌ Have you assessed the effectiveness of previous community outreach?  [lhv.1.2 | Long-term Housing Vision > Assess Previous Outreach Effectiveness]
+❌ Have you assessed which outreach methods work best for each stakeholder in your community?  [lhv.1.3 | Long-term Housing Vision > Match Outreach Methods to Stakeholders]
+❌ Have you drafted community outreach materials regarding your long-term housing vision and goals?  [lhv.1.4 | Long-term Housing Vision > Draft Outreach Materials]
+❌ Have you already begun community outreach regarding your long-term housing vision and goals?  [lhv.1.5 | Long-term Housing Vision > Begin Outreach]
+✅ Have you connected with community partners for feedback on the inclusivity and equity of your plan?  [pdh.7.3 | Post-disaster Housing > Identify and Connect with Partners]
+✅ Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?  [rsh.2.5 | Resilient Housing > Evaluate and Implement Methods of Community Outreach]

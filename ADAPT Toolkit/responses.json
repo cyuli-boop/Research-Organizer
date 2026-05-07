@@ -1,0 +1,462 @@
+[
+  {
+    "contentID": 290,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 291,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 292,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 294,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 295,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 296,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 297,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 293,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 299,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 301,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 302,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 303,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 304,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 305,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 306,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 307,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 308,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 300,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 309,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 311,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 312,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 313,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 314,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 315,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 316,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 317,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 318,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 319,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 320,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 320,
+    "value": null,
+    "userAnswer": null
+  },
+  {
+    "contentID": 310,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 335,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 321,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 322,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 323,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 323,
+    "value": null,
+    "userAnswer": null
+  },
+  {
+    "contentID": 324,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 325,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 326,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 331,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 332,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 333,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 334,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 336,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 337,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 338,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 339,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 340,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 341,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 342,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 343,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 343,
+    "value": null,
+    "userAnswer": null
+  },
+  {
+    "contentID": 344,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 345,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 346,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 347,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 348,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 349,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 350,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 351,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 352,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 353,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 354,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 355,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 356,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 357,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 358,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 359,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 360,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 361,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 362,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 363,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 364,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 327,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 328,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 329,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 330,
+    "value": "No",
+    "userAnswer": false
+  },
+  {
+    "contentID": 365,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 366,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 367,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 368,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 369,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 370,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 371,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 372,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 372,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 372,
+    "value": null,
+    "userAnswer": null
+  },
+  {
+    "contentID": 373,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 374,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 375,
+    "value": "Yes",
+    "userAnswer": true
+  },
+  {
+    "contentID": 375,
+    "value": null,
+    "userAnswer": null
+  },
+  {
+    "contentID": 376,
+    "value": "Yes",
+    "userAnswer": true
+  }
+]

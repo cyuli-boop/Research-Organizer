@@ -1,0 +1,11 @@
+FRAMEWORK 3 (CDRI Hybrid) | Dim 5 — Financial Resilience
+
+❌ Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?  [pdh.6.3 | Post-disaster Housing > Construction Ordinances and Policies]
+✅ Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?  [pdh.8.2 | Post-disaster Housing > Sheltering & Transitional Housing]
+❌ Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?  [pdh.8.3 | Post-disaster Housing > Temporary Housing]
+❌ Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?  [pdh.8.4 | Post-disaster Housing > Permanent Housing]
+✅ Have you identified housing resilience goals and objectives for your community?  [rsh.0.2 | Resilient Housing > Set Resilience Goals and Objectives]
+✅ Have you tested your resilience goals and objectives in scenario planning exercises?  [rsh.0.3 | Resilient Housing > Resilience Objectives: Scenario Planning]
+✅ Have you tested your housing resilience measures using both likely and extreme disaster scenarios?  [rsh.1.3 | Resilient Housing > Test Mitigation Strategies]
+❓ Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?  [rsh.2.1 | Resilient Housing > Identify Federal Funding Mechanisms]
+✅ Have you identified, assessed, and planned for STT funding opportunities aimed at building housing resilience in your community?  [rsh.2.2 | Resilient Housing > Identify STT Funding Mechanisms]

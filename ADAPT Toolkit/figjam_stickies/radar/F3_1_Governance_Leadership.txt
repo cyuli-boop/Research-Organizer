@@ -1,0 +1,12 @@
+FRAMEWORK 3 (CDRI Hybrid) | Dim 1 — Governance & Leadership
+
+✅ Do you have a core planning team that handles housing preparation and response for disasters?  [gst.2.1 | Getting Started > Form Your Core Planning Team]
+✅ Does each member of your core disaster housing planning team have clear roles and responsibilities?  [gst.2.2 | Getting Started > Document Roles and Responsibilities for the Core Planning Team]
+✅ Have you ensured that your broader committee that informs the disaster housing planning process is representative of your entire community, including STT, local government, private, and nonprofit partners?  [gst.3.1 | Getting Started > Form Your Collaborative Planning Team]
+✅ Does each member of your broader committee have clear roles and responsibilities that pertain to disaster housing planning and recovery?  [gst.3.2 | Getting Started > Document Roles and Responsibilities]
+✅ Have you established formal agreements to clarify each member’s roles, capabilities, and gaps in supporting recovery and mitigation efforts?  [gst.3.3 | Getting Started > Set Up Meetings and Agreements]
+✅ Have you created and formalized a recovery sequence of delivery?  [pdh.0.3 | Post-disaster Housing > Ratify Your Goals and Objectives]
+❌ Have you determined which members of your team are responsible for each program?  [pdh.1.5 | Post-disaster Housing > Disaster Housing Program Plan]
+✅ Is your community's permitting and inspections process laid out such that it is clear and comprehensible to your planning team(s)?  [pdh.5.1 | Post-disaster Housing > Understanding Permitting and Inspection Processes]
+❓ Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?  [rsh.2.4 | Resilient Housing > Identify Potential Planning Network Partners]
+❓ Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?  [smp.2 | Situational Mapping > Identify Partners and Plan Outreach]

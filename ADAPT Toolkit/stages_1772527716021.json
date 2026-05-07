@@ -1,0 +1,4069 @@
+[
+  {
+    "id": 1,
+    "children": [
+      {
+        "id": 2,
+        "children": [
+          {
+            "id": 3,
+            "children": [
+              {
+                "id": 4,
+                "children": [],
+                "number": 0,
+                "title": "Toolkit Motivations",
+                "path": "gst.0.1.0",
+                "metadata": null
+              },
+              {
+                "id": 5,
+                "children": [],
+                "number": 1,
+                "title": "Why Housing?",
+                "path": "gst.0.1.1",
+                "metadata": null
+              },
+              {
+                "id": 6,
+                "children": [],
+                "number": 2,
+                "title": "Why Complete This Toolkit?",
+                "path": "gst.0.1.2",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "About Toolkit",
+            "path": "gst.0.1",
+            "metadata": null
+          },
+          {
+            "id": 7,
+            "children": [
+              {
+                "id": 8,
+                "children": [
+                  {
+                    "id": 9,
+                    "children": [],
+                    "number": 0,
+                    "title": "The Toolkit Structure",
+                    "path": "gst.0.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 10,
+                    "children": [],
+                    "number": 1,
+                    "title": "Toolkit Process",
+                    "path": "gst.0.2.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Toolkit Structure and Process",
+                "path": "gst.0.2.0",
+                "metadata": null
+              },
+              {
+                "id": 11,
+                "children": [],
+                "number": 1,
+                "title": "Toolkit Outcomes",
+                "path": "gst.0.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Toolkit Structure",
+            "path": "gst.0.2",
+            "metadata": null
+          },
+          {
+            "id": 12,
+            "children": [
+              {
+                "id": 13,
+                "children": [
+                  {
+                    "id": 14,
+                    "children": [],
+                    "number": 0,
+                    "title": "Sheltering phase",
+                    "path": "gst.0.3.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 15,
+                    "children": [],
+                    "number": 1,
+                    "title": "Transitional sheltering housing",
+                    "path": "gst.0.3.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 16,
+                    "children": [],
+                    "number": 2,
+                    "title": "Temporary housing",
+                    "path": "gst.0.3.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 17,
+                    "children": [],
+                    "number": 3,
+                    "title": "Permanent housing",
+                    "path": "gst.0.3.0.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 18,
+                    "children": [],
+                    "number": 4,
+                    "title": "Mitigation phase",
+                    "path": "gst.0.3.0.4",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Introduction to Disaster Housing",
+                "path": "gst.0.3.0",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Disaster Housing Phases Introduction",
+            "path": "gst.0.3",
+            "metadata": {
+              "blurb": "These phases are designed to provide shelter and facilitate recovery while transitioning from immediate relief to long-term rebuilding.\n\nMOVE - MAYBE PHASE 3"
+            }
+          }
+        ],
+        "number": 0,
+        "title": "Understanding Toolkit",
+        "path": "gst.0",
+        "metadata": {
+          "blurb": "This module provides an overview of why you are here, the advantages of completing this toolkit over other processes, and the outputs you can expect to create and receive. This will help your team set expectations. You do not need to assemble your team to complete this Module, but it can be a valuable reference throughout the Toolkit process.",
+          "splashImage": "gst_0_splash--cb75.svg"
+        }
+      },
+      {
+        "id": 19,
+        "children": [
+          {
+            "id": 20,
+            "children": [
+              {
+                "id": 21,
+                "children": [],
+                "number": 0,
+                "title": "Core Planning Team",
+                "path": "gst.1.1.0",
+                "metadata": null
+              },
+              {
+                "id": 22,
+                "children": [],
+                "number": 1,
+                "title": "Collaborative Planning Team",
+                "path": "gst.1.1.1",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Getting Started Module Questions",
+            "path": "gst.1.1",
+            "metadata": null
+          },
+          {
+            "id": 23,
+            "children": [
+              {
+                "id": 24,
+                "children": [],
+                "number": 0,
+                "title": "Long-Term Objectives",
+                "path": "gst.1.2.0",
+                "metadata": null
+              },
+              {
+                "id": 25,
+                "children": [],
+                "number": 1,
+                "title": "Outreach",
+                "path": "gst.1.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Long-term Housing Vision Module Questions",
+            "path": "gst.1.2",
+            "metadata": null
+          },
+          {
+            "id": 26,
+            "children": [
+              {
+                "id": 27,
+                "children": [],
+                "number": 0,
+                "title": "Map Hazards, Vulnerability, and Risk",
+                "path": "gst.1.3.0",
+                "metadata": null
+              },
+              {
+                "id": 28,
+                "children": [],
+                "number": 1,
+                "title": "Build Scenarios",
+                "path": "gst.1.3.1",
+                "metadata": null
+              },
+              {
+                "id": 29,
+                "children": [],
+                "number": 2,
+                "title": "Identify Partners and Plan Outreach",
+                "path": "gst.1.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Situational Mapping Module Questions",
+            "path": "gst.1.3",
+            "metadata": null
+          },
+          {
+            "id": 30,
+            "children": [
+              {
+                "id": 31,
+                "children": [],
+                "number": 0,
+                "title": "Recovery Goals",
+                "path": "gst.1.4.0",
+                "metadata": null
+              },
+              {
+                "id": 32,
+                "children": [],
+                "number": 1,
+                "title": "Federal, STT, and Local Role",
+                "path": "gst.1.4.1",
+                "metadata": null
+              },
+              {
+                "id": 33,
+                "children": [],
+                "number": 2,
+                "title": "Disaster Declarations and Damage Assessments",
+                "path": "gst.1.4.2",
+                "metadata": null
+              },
+              {
+                "id": 34,
+                "children": [],
+                "number": 3,
+                "title": "Sheltering and Temporary Housing",
+                "path": "gst.1.4.3",
+                "metadata": null
+              },
+              {
+                "id": 35,
+                "children": [],
+                "number": 4,
+                "title": "Local Ordinances and Regulations",
+                "path": "gst.1.4.4",
+                "metadata": null
+              },
+              {
+                "id": 36,
+                "children": [],
+                "number": 5,
+                "title": "Permitting and Inspections",
+                "path": "gst.1.4.5",
+                "metadata": null
+              },
+              {
+                "id": 37,
+                "children": [],
+                "number": 6,
+                "title": "Private Construction Capacity",
+                "path": "gst.1.4.6",
+                "metadata": null
+              },
+              {
+                "id": 38,
+                "children": [],
+                "number": 7,
+                "title": "Housing Equity",
+                "path": "gst.1.4.7",
+                "metadata": null
+              },
+              {
+                "id": 39,
+                "children": [],
+                "number": 8,
+                "title": "Post-Disaster Housing Synthesis",
+                "path": "gst.1.4.8",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Post-Disaster Housing Module Questions",
+            "path": "gst.1.4",
+            "metadata": null
+          },
+          {
+            "id": 40,
+            "children": [
+              {
+                "id": 41,
+                "children": [],
+                "number": 0,
+                "title": "Envisioning Resilience",
+                "path": "gst.1.5.0",
+                "metadata": null
+              },
+              {
+                "id": 42,
+                "children": [],
+                "number": 1,
+                "title": "Mitigation Strategy Planning",
+                "path": "gst.1.5.1",
+                "metadata": null
+              },
+              {
+                "id": 43,
+                "children": [],
+                "number": 2,
+                "title": "Funding Resources",
+                "path": "gst.1.5.2",
+                "metadata": null
+              }
+            ],
+            "number": 5,
+            "title": "Resilient Housing Module Questions",
+            "path": "gst.1.5",
+            "metadata": null
+          }
+        ],
+        "number": 1,
+        "title": "Preparedness Check-In [Groundtruth]",
+        "path": "gst.1",
+        "metadata": {
+          "blurb": "This check-in helps personalize your toolkit experience through questions about your team's previous work. You do not need to assemble your team to complete this Module.",
+          "splashImage": "gst_1_splash--wwjh.svg"
+        }
+      },
+      {
+        "id": 44,
+        "children": [
+          {
+            "id": 45,
+            "children": [
+              {
+                "id": 46,
+                "children": [
+                  {
+                    "id": 47,
+                    "children": [],
+                    "number": 0,
+                    "title": "What Is the Core Planning Team?",
+                    "path": "gst.2.1.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 48,
+                    "children": [],
+                    "number": 1,
+                    "title": "What Does the Core Planning Team Do?",
+                    "path": "gst.2.1.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "About the Core Planning Team",
+                "path": "gst.2.1.0",
+                "metadata": null
+              },
+              {
+                "id": 49,
+                "children": [
+                  {
+                    "id": 50,
+                    "children": [],
+                    "number": 0,
+                    "title": "Examples of Core Planning Team Members",
+                    "path": "gst.2.1.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 51,
+                    "children": [],
+                    "number": 1,
+                    "title": "Add Members to your Team",
+                    "path": "gst.2.1.1.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Add Members",
+                "path": "gst.2.1.1",
+                "metadata": null
+              },
+              {
+                "id": 52,
+                "children": [],
+                "number": 2,
+                "title": "Review and Engage",
+                "path": "gst.2.1.2",
+                "metadata": null
+              },
+              {
+                "id": 53,
+                "children": [],
+                "number": 3,
+                "title": "Ensure Representation",
+                "path": "gst.2.1.3",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Form Your Core Planning Team",
+            "path": "gst.2.1",
+            "metadata": null
+          },
+          {
+            "id": 54,
+            "children": [
+              {
+                "id": 55,
+                "children": [
+                  {
+                    "id": 56,
+                    "children": [],
+                    "number": 0,
+                    "title": "Blue Skies",
+                    "path": "gst.2.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 57,
+                    "children": [],
+                    "number": 1,
+                    "title": "Grey Skies",
+                    "path": "gst.2.2.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Roles and Responsibilities ",
+                "path": "gst.2.2.0",
+                "metadata": null
+              },
+              {
+                "id": 58,
+                "children": [],
+                "number": 1,
+                "title": "Meetings",
+                "path": "gst.2.2.1",
+                "metadata": null
+              },
+              {
+                "id": 59,
+                "children": [],
+                "number": 2,
+                "title": "Coordination",
+                "path": "gst.2.2.2",
+                "metadata": null
+              },
+              {
+                "id": 60,
+                "children": [],
+                "number": 3,
+                "title": "Disruptions",
+                "path": "gst.2.2.3",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Document Roles and Responsibilities for the Core Planning Team",
+            "path": "gst.2.2",
+            "metadata": null
+          }
+        ],
+        "number": 2,
+        "title": "Core Planning Team",
+        "path": "gst.2",
+        "metadata": {
+          "blurb": "The Core Planning Team is a small group (approximately 2-7 people) of primarily government workers, but also nonprofit and private sector stakeholders. These people will draft and implement the Disaster Housing Resilience and Recovery Plan. Deep knowledge of your community and public, nonprofit, and private sectors is the most important expertise here. Members work on disasters, manage housing and construction, serve vulnerable populations, plan communities, and direct mitigation efforts. You do not need to assemble your team to complete this Module, as this Module walks you through the creation of your team.",
+          "splashImage": "gst_2_splash--fquf.svg"
+        }
+      },
+      {
+        "id": 61,
+        "children": [
+          {
+            "id": 62,
+            "children": [
+              {
+                "id": 63,
+                "children": [
+                  {
+                    "id": 64,
+                    "children": [],
+                    "number": 0,
+                    "title": "What is the Collaborative Planning Team",
+                    "path": "gst.3.1.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 65,
+                    "children": [],
+                    "number": 1,
+                    "title": "Collaborative Planning Team Responsibilities",
+                    "path": "gst.3.1.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "About the Collaborative Planning Team",
+                "path": "gst.3.1.0",
+                "metadata": null
+              },
+              {
+                "id": 66,
+                "children": [
+                  {
+                    "id": 67,
+                    "children": [],
+                    "number": 0,
+                    "title": "State, Tribal, Territories (STT)",
+                    "path": "gst.3.1.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 68,
+                    "children": [],
+                    "number": 1,
+                    "title": "Federal Government",
+                    "path": "gst.3.1.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 69,
+                    "children": [],
+                    "number": 2,
+                    "title": "Local Government",
+                    "path": "gst.3.1.1.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 70,
+                    "children": [],
+                    "number": 3,
+                    "title": "Private Sector",
+                    "path": "gst.3.1.1.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 71,
+                    "children": [],
+                    "number": 4,
+                    "title": "Nonprofits",
+                    "path": "gst.3.1.1.4",
+                    "metadata": null
+                  },
+                  {
+                    "id": 72,
+                    "children": [],
+                    "number": 5,
+                    "title": "Ensure Representation in your Collaborative Planning Team ",
+                    "path": "gst.3.1.1.5",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Add Members",
+                "path": "gst.3.1.1",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Form Your Collaborative Planning Team",
+            "path": "gst.3.1",
+            "metadata": null
+          },
+          {
+            "id": 73,
+            "children": [
+              {
+                "id": 74,
+                "children": [
+                  {
+                    "id": 75,
+                    "children": [],
+                    "number": 0,
+                    "title": "State, Tribal, Territories (STT) Government",
+                    "path": "gst.3.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 76,
+                    "children": [],
+                    "number": 1,
+                    "title": "Federal Government",
+                    "path": "gst.3.2.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 77,
+                    "children": [],
+                    "number": 2,
+                    "title": "Local Government",
+                    "path": "gst.3.2.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 78,
+                    "children": [],
+                    "number": 3,
+                    "title": "Private Sector",
+                    "path": "gst.3.2.0.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 79,
+                    "children": [],
+                    "number": 4,
+                    "title": "Nonprofits",
+                    "path": "gst.3.2.0.4",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Set Responsibilities",
+                "path": "gst.3.2.0",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Document Roles and Responsibilities",
+            "path": "gst.3.2",
+            "metadata": null
+          },
+          {
+            "id": 80,
+            "children": [
+              {
+                "id": 81,
+                "children": [],
+                "number": 0,
+                "title": "Meetings",
+                "path": "gst.3.3.0",
+                "metadata": null
+              },
+              {
+                "id": 82,
+                "children": [],
+                "number": 1,
+                "title": "Understand Agreements",
+                "path": "gst.3.3.1",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Set Up Meetings and Agreements",
+            "path": "gst.3.3",
+            "metadata": null
+          },
+          {
+            "id": 83,
+            "children": [
+              {
+                "id": 84,
+                "children": [],
+                "number": 0,
+                "title": "Engagement Processes",
+                "path": "gst.3.4.0",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Review and Engage",
+            "path": "gst.3.4",
+            "metadata": null
+          }
+        ],
+        "number": 3,
+        "title": "Collaborative Planning Team",
+        "path": "gst.3",
+        "metadata": {
+          "blurb": "The Collaborative Planning Team is a large group of stakeholders (approximately 5-25 people). These people will inform and implement particular aspects of your plan, but will not drive this planning effort. It is beneficial to complete this Module with the help of your Core Planning Team, even if that is done remotely. Starting in the next Phase, \"Long-term Housing,\" the Modules are intended to be completed in person with your Core Planning Team.",
+          "splashImage": "gst_3_splash--8lwq.svg"
+        }
+      },
+      {
+        "id": 85,
+        "children": [
+          {
+            "id": 86,
+            "children": [],
+            "number": 1,
+            "title": "Plan Overview and Structure",
+            "path": "gst.4.1",
+            "metadata": null
+          },
+          {
+            "id": 87,
+            "children": [],
+            "number": 2,
+            "title": "Plan Feedback & Communication Strategy",
+            "path": "gst.4.2",
+            "metadata": null
+          },
+          {
+            "id": 88,
+            "children": [],
+            "number": 3,
+            "title": "Plan Adoption and Maintenance",
+            "path": "gst.4.3",
+            "metadata": null
+          }
+        ],
+        "number": 4,
+        "title": "Housing Recovery and Resilience Plan ",
+        "path": "gst.4",
+        "metadata": {
+          "blurb": "overview here",
+          "splashImage": null
+        }
+      },
+      {
+        "id": 89,
+        "children": [
+          {
+            "id": 90,
+            "children": [],
+            "number": 1,
+            "title": "DQ Version 1 (Spring 2024)",
+            "path": "gst.5.1",
+            "metadata": null
+          },
+          {
+            "id": 91,
+            "children": [],
+            "number": 2,
+            "title": "SmartWeave Demo",
+            "path": "gst.5.2",
+            "metadata": null
+          }
+        ],
+        "number": 5,
+        "title": "[FEATURE TESTBED]",
+        "path": "gst.5",
+        "metadata": {
+          "blurb": "Write intro to diagnostic questionnaire",
+          "splashImage": "gst_4_splash--eudc.svg"
+        }
+      },
+      {
+        "id": 92,
+        "children": [
+          {
+            "id": 93,
+            "children": [
+              {
+                "id": 94,
+                "children": [],
+                "number": 0,
+                "title": "Core Planning Team",
+                "path": "gst.6.1.0",
+                "metadata": null
+              },
+              {
+                "id": 95,
+                "children": [],
+                "number": 1,
+                "title": "Collaborative Planning Team",
+                "path": "gst.6.1.1",
+                "metadata": null
+              },
+              {
+                "id": 96,
+                "children": [],
+                "number": 2,
+                "title": "Housing Recovery and Resilience Plan",
+                "path": "gst.6.1.2",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Getting Started",
+            "path": "gst.6.1",
+            "metadata": {
+              "stepType": "prep"
+            }
+          },
+          {
+            "id": 97,
+            "children": [
+              {
+                "id": 98,
+                "children": [],
+                "number": 0,
+                "title": "Develop Long-Term Housing Vision",
+                "path": "gst.6.2.0",
+                "metadata": null
+              },
+              {
+                "id": 99,
+                "children": [],
+                "number": 1,
+                "title": "Outreach Methods",
+                "path": "gst.6.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Long-Term Housing Vision",
+            "path": "gst.6.2",
+            "metadata": null
+          },
+          {
+            "id": 100,
+            "children": [
+              {
+                "id": 101,
+                "children": [],
+                "number": 0,
+                "title": "Map Hazards, Vulnerability, and Risk",
+                "path": "gst.6.3.0",
+                "metadata": null
+              },
+              {
+                "id": 102,
+                "children": [],
+                "number": 1,
+                "title": "Build Scenarios",
+                "path": "gst.6.3.1",
+                "metadata": null
+              },
+              {
+                "id": 103,
+                "children": [],
+                "number": 2,
+                "title": "Identify Partners and Plan Outreach",
+                "path": "gst.6.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Situational Mapping",
+            "path": "gst.6.3",
+            "metadata": null
+          },
+          {
+            "id": 104,
+            "children": [
+              {
+                "id": 105,
+                "children": [],
+                "number": 0,
+                "title": "Recovery Goals",
+                "path": "gst.6.4.0",
+                "metadata": null
+              },
+              {
+                "id": 106,
+                "children": [],
+                "number": 1,
+                "title": "Federal, STT, and Local Role",
+                "path": "gst.6.4.1",
+                "metadata": null
+              },
+              {
+                "id": 107,
+                "children": [],
+                "number": 2,
+                "title": "Disaster Declarations and Damage Assessments",
+                "path": "gst.6.4.2",
+                "metadata": null
+              },
+              {
+                "id": 108,
+                "children": [],
+                "number": 3,
+                "title": "Sheltering and Temporary Housing",
+                "path": "gst.6.4.3",
+                "metadata": null
+              },
+              {
+                "id": 109,
+                "children": [],
+                "number": 4,
+                "title": "Local Ordinances and Regulations",
+                "path": "gst.6.4.4",
+                "metadata": null
+              },
+              {
+                "id": 110,
+                "children": [],
+                "number": 5,
+                "title": "Permitting and Inspections",
+                "path": "gst.6.4.5",
+                "metadata": null
+              },
+              {
+                "id": 111,
+                "children": [],
+                "number": 6,
+                "title": "Private Construction Capacity",
+                "path": "gst.6.4.6",
+                "metadata": null
+              },
+              {
+                "id": 112,
+                "children": [],
+                "number": 7,
+                "title": "Housing Equity",
+                "path": "gst.6.4.7",
+                "metadata": null
+              },
+              {
+                "id": 113,
+                "children": [],
+                "number": 8,
+                "title": "Post-Disaster Housing Synthesis",
+                "path": "gst.6.4.8",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Post-Disaster Housing",
+            "path": "gst.6.4",
+            "metadata": null
+          },
+          {
+            "id": 114,
+            "children": [
+              {
+                "id": 115,
+                "children": [],
+                "number": 0,
+                "title": "Envisioning Resilience",
+                "path": "gst.6.5.0",
+                "metadata": null
+              },
+              {
+                "id": 116,
+                "children": [],
+                "number": 1,
+                "title": "Mitigation Strategy Planning",
+                "path": "gst.6.5.1",
+                "metadata": null
+              },
+              {
+                "id": 117,
+                "children": [],
+                "number": 2,
+                "title": "Funding Resources",
+                "path": "gst.6.5.2",
+                "metadata": null
+              }
+            ],
+            "number": 5,
+            "title": "Resilient Housing",
+            "path": "gst.6.5",
+            "metadata": null
+          }
+        ],
+        "number": 6,
+        "title": "Prep Check-In [Working]",
+        "path": "gst.6",
+        "metadata": {
+          "blurb": "",
+          "splashImage": ""
+        }
+      }
+    ],
+    "number": 0,
+    "title": "Getting Started",
+    "path": "gst",
+    "metadata": {
+      "blurb": "This phase entails preparing materials before starting the toolkit process, including creating your Housing Planning Team, housing network and collecting plans and data. ",
+      "splashImage": "punta_santiago8--5mat.jpg"
+    }
+  },
+  {
+    "id": 118,
+    "children": [
+      {
+        "id": 131,
+        "children": [
+          {
+            "id": 132,
+            "children": [
+              {
+                "id": 133,
+                "children": [],
+                "number": 0,
+                "title": "Previous Outreach",
+                "path": "lhv.1.1.0",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Review Past Outreach Methods",
+            "path": "lhv.1.1",
+            "metadata": null
+          },
+          {
+            "id": 134,
+            "children": [
+              {
+                "id": 135,
+                "children": [],
+                "number": 0,
+                "title": "Previous Outreach Effectiveness",
+                "path": "lhv.1.2.0",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Assess Previous Outreach Effectiveness",
+            "path": "lhv.1.2",
+            "metadata": null
+          },
+          {
+            "id": 136,
+            "children": [
+              {
+                "id": 137,
+                "children": [],
+                "number": 0,
+                "title": "Determine Best Methods for Stakeholder Outreach",
+                "path": "lhv.1.3.0",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Match Outreach Methods to Stakeholders",
+            "path": "lhv.1.3",
+            "metadata": null
+          },
+          {
+            "id": 138,
+            "children": [
+              {
+                "id": 139,
+                "children": [],
+                "number": 0,
+                "title": "Prepare For Outreach",
+                "path": "lhv.1.4.0",
+                "metadata": null
+              },
+              {
+                "id": 140,
+                "children": [
+                  {
+                    "id": 141,
+                    "children": [],
+                    "number": 0,
+                    "title": "Outreach Method #1",
+                    "path": "lhv.1.4.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 142,
+                    "children": [],
+                    "number": 1,
+                    "title": "Outreach Method #2",
+                    "path": "lhv.1.4.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 143,
+                    "children": [],
+                    "number": 2,
+                    "title": "Outreach Method #3",
+                    "path": "lhv.1.4.1.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 144,
+                    "children": [],
+                    "number": 3,
+                    "title": "Outreach Method #4",
+                    "path": "lhv.1.4.1.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 145,
+                    "children": [],
+                    "number": 4,
+                    "title": "Outreach Method #5",
+                    "path": "lhv.1.4.1.4",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Draft Your Materials",
+                "path": "lhv.1.4.1",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Draft Outreach Materials",
+            "path": "lhv.1.4",
+            "metadata": null
+          },
+          {
+            "id": 146,
+            "children": [
+              {
+                "id": 147,
+                "children": [],
+                "number": 0,
+                "title": "Outreach Checklist",
+                "path": "lhv.1.5.0",
+                "metadata": null
+              }
+            ],
+            "number": 5,
+            "title": "Begin Outreach",
+            "path": "lhv.1.5",
+            "metadata": null
+          }
+        ],
+        "number": 1,
+        "title": "Outreach Methods",
+        "path": "lhv.1",
+        "metadata": {
+          "blurb": "This module begins to gather information about existing communication strategies for planning. ",
+          "splashImage": "lhv_1_splash--wli0.svg"
+        }
+      },
+      {
+        "id": 119,
+        "children": [
+          {
+            "id": 120,
+            "children": [
+              {
+                "id": 121,
+                "children": [],
+                "number": 0,
+                "title": "Gather Documents",
+                "path": "lhv.0.1.0",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Collect and Review Existing Plans",
+            "path": "lhv.0.1",
+            "metadata": null
+          },
+          {
+            "id": 122,
+            "children": [
+              {
+                "id": 123,
+                "children": [],
+                "number": 0,
+                "title": "Identify Long-Term Housing Priorities",
+                "path": "lhv.0.2.0",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Identify Housing Priorities",
+            "path": "lhv.0.2",
+            "metadata": null
+          },
+          {
+            "id": 124,
+            "children": [
+              {
+                "id": 125,
+                "children": [],
+                "number": 0,
+                "title": "Set Long-Term Housing Goals and Objectives",
+                "path": "lhv.0.3.0",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Identify Goals and Objectives",
+            "path": "lhv.0.3",
+            "metadata": null
+          },
+          {
+            "id": 126,
+            "children": [
+              {
+                "id": 127,
+                "children": [
+                  {
+                    "id": 128,
+                    "children": [],
+                    "number": 0,
+                    "title": "Housing and Vision Plan Integration",
+                    "path": "lhv.0.4.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 129,
+                    "children": [],
+                    "number": 1,
+                    "title": "Disaster- and Recovery-Related Plans",
+                    "path": "lhv.0.4.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 130,
+                    "children": [],
+                    "number": 2,
+                    "title": "Vision Plans and Resilience Plans",
+                    "path": "lhv.0.4.0.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Plan Integration",
+                "path": "lhv.0.4.0",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Integrate Objectives into Existing Plans",
+            "path": "lhv.0.4",
+            "metadata": null
+          }
+        ],
+        "number": 0,
+        "title": "Develop Long-Term Housing Vision",
+        "path": "lhv.0",
+        "metadata": {
+          "blurb": "This module focuses on establishing long-term housing priorities, goals, and objectives.",
+          "splashImage": "lhv_0_splash--99em.svg"
+        }
+      }
+    ],
+    "number": 1,
+    "title": "Long-term Housing Vision",
+    "path": "lhv",
+    "metadata": {
+      "blurb": "This phase entails setting long-term economic, community, and recovery objectives. It entails identifying existing visions for your community and examining how these visions relate to housing, recovery, and resilience.",
+      "splashImage": "img_0339--xtuj.jpg"
+    }
+  },
+  {
+    "id": 148,
+    "children": [
+      {
+        "id": 149,
+        "children": [
+          {
+            "id": 150,
+            "children": [
+              {
+                "id": 151,
+                "children": [],
+                "number": 0,
+                "title": "Disaster Risk Formula",
+                "path": "smp.0.1.0",
+                "metadata": null
+              },
+              {
+                "id": 152,
+                "children": [],
+                "number": 1,
+                "title": "Mapping tools",
+                "path": "smp.0.1.1",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Introduction to Mapping Disaster Risk ",
+            "path": "smp.0.1",
+            "metadata": null
+          },
+          {
+            "id": 153,
+            "children": [
+              {
+                "id": 154,
+                "children": [
+                  {
+                    "id": 155,
+                    "children": [],
+                    "number": 0,
+                    "title": "What is a Hazard?",
+                    "path": "smp.0.2.0.0",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Introduction to Hazards",
+                "path": "smp.0.2.0",
+                "metadata": null
+              },
+              {
+                "id": 156,
+                "children": [
+                  {
+                    "id": 157,
+                    "children": [],
+                    "number": 0,
+                    "title": "Existing plans regarding hazards",
+                    "path": "smp.0.2.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 158,
+                    "children": [],
+                    "number": 1,
+                    "title": "Federal Disaster Declarations",
+                    "path": "smp.0.2.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 159,
+                    "children": [],
+                    "number": 2,
+                    "title": "Future Hazards",
+                    "path": "smp.0.2.1.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 160,
+                    "children": [],
+                    "number": 3,
+                    "title": "Identify Hazards",
+                    "path": "smp.0.2.1.3",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Assess past and future hazards",
+                "path": "smp.0.2.1",
+                "metadata": null
+              },
+              {
+                "id": 161,
+                "children": [],
+                "number": 2,
+                "title": "Map hazards",
+                "path": "smp.0.2.2",
+                "metadata": null
+              },
+              {
+                "id": 162,
+                "children": [],
+                "number": 3,
+                "title": "Select Key Hazards of Concern",
+                "path": "smp.0.2.3",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Map Hazards",
+            "path": "smp.0.2",
+            "metadata": null
+          },
+          {
+            "id": 163,
+            "children": [
+              {
+                "id": 164,
+                "children": [],
+                "number": 0,
+                "title": "Intro to Disaster Risk and Vulnerability",
+                "path": "smp.0.3.0",
+                "metadata": null
+              },
+              {
+                "id": 165,
+                "children": [
+                  {
+                    "id": 166,
+                    "children": [],
+                    "number": 0,
+                    "title": "Household Composition and Disability",
+                    "path": "smp.0.3.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 167,
+                    "children": [],
+                    "number": 1,
+                    "title": "Socio-Economic Characteristics",
+                    "path": "smp.0.3.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 168,
+                    "children": [],
+                    "number": 2,
+                    "title": "Minority Status and Language",
+                    "path": "smp.0.3.1.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Map Social vulnerability",
+                "path": "smp.0.3.1",
+                "metadata": null
+              },
+              {
+                "id": 169,
+                "children": [
+                  {
+                    "id": 170,
+                    "children": [],
+                    "number": 0,
+                    "title": "Map Physical Vulnerability",
+                    "path": "smp.0.3.2.0",
+                    "metadata": null
+                  }
+                ],
+                "number": 2,
+                "title": "Physical Vulnerability",
+                "path": "smp.0.3.2",
+                "metadata": null
+              },
+              {
+                "id": 171,
+                "children": [],
+                "number": 3,
+                "title": "Future Social and Physical Vulnerability",
+                "path": "smp.0.3.3",
+                "metadata": null
+              },
+              {
+                "id": 172,
+                "children": [],
+                "number": 4,
+                "title": "Select Key Vulnerability Measures",
+                "path": "smp.0.3.4",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Map Vulnerability",
+            "path": "smp.0.3",
+            "metadata": null
+          },
+          {
+            "id": 173,
+            "children": [
+              {
+                "id": 174,
+                "children": [],
+                "number": 0,
+                "title": "Identify Risk",
+                "path": "smp.0.4.0",
+                "metadata": null
+              },
+              {
+                "id": 175,
+                "children": [],
+                "number": 1,
+                "title": "Mapping Risk",
+                "path": "smp.0.4.1",
+                "metadata": null
+              },
+              {
+                "id": 176,
+                "children": [],
+                "number": 2,
+                "title": "Anticipate challenges",
+                "path": "smp.0.4.2",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Map Risk",
+            "path": "smp.0.4",
+            "metadata": null
+          }
+        ],
+        "number": 0,
+        "title": "Mapping Hazards, Vulnerability and Risk",
+        "path": "smp.0",
+        "metadata": {
+          "blurb": "This module will focus on identifying and mapping the main components that contribute to Risk. \n\nUnderstanding how your community is vulnerable is necessary for how to approach planning.  People are sometimes surprised at the difference between hazards they've experienced and hazards to which they're vulnerable. \n\nThe main goal of this module is to learn about how housing resilience and recovery is impacted by local vulnerable housing and populations, and existing hazards and future impacts of climate change..\n",
+          "splashImage": "smp_0_splash--b8wn.svg"
+        }
+      },
+      {
+        "id": 177,
+        "children": [
+          {
+            "id": 178,
+            "children": [],
+            "number": 1,
+            "title": "Introduction to Scenario Planning",
+            "path": "smp.1.1",
+            "metadata": null
+          },
+          {
+            "id": 179,
+            "children": [
+              {
+                "id": 180,
+                "children": [],
+                "number": 0,
+                "title": "Identify Impact and Uncertainty",
+                "path": "smp.1.2.0",
+                "metadata": null
+              },
+              {
+                "id": 181,
+                "children": [],
+                "number": 1,
+                "title": "Rank Risk Combinations",
+                "path": "smp.1.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Rank Risks",
+            "path": "smp.1.2",
+            "metadata": null
+          },
+          {
+            "id": 182,
+            "children": [
+              {
+                "id": 183,
+                "children": [],
+                "number": 0,
+                "title": "Define Most Likely Scenarios",
+                "path": "smp.1.3.0",
+                "metadata": null
+              },
+              {
+                "id": 184,
+                "children": [
+                  {
+                    "id": 185,
+                    "children": [],
+                    "number": 0,
+                    "title": "Overall Extent of Need",
+                    "path": "smp.1.3.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 186,
+                    "children": [],
+                    "number": 1,
+                    "title": "Vulnerability Extent of Need",
+                    "path": "smp.1.3.1.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Set Scenario Parameters: Determine Extent of Need",
+                "path": "smp.1.3.1",
+                "metadata": null
+              },
+              {
+                "id": 187,
+                "children": [],
+                "number": 2,
+                "title": "Set Scenario Planning Assumptions",
+                "path": "smp.1.3.2",
+                "metadata": null
+              },
+              {
+                "id": 188,
+                "children": [],
+                "number": 3,
+                "title": "Finalize Scenario",
+                "path": "smp.1.3.3",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Create your Most Likely Scenario",
+            "path": "smp.1.3",
+            "metadata": null
+          },
+          {
+            "id": 189,
+            "children": [
+              {
+                "id": 190,
+                "children": [],
+                "number": 0,
+                "title": "Define Most Extreme Scenario",
+                "path": "smp.1.4.0",
+                "metadata": null
+              },
+              {
+                "id": 191,
+                "children": [
+                  {
+                    "id": 192,
+                    "children": [],
+                    "number": 0,
+                    "title": "Overall Extent of Need",
+                    "path": "smp.1.4.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 193,
+                    "children": [],
+                    "number": 1,
+                    "title": "Vulnerability Extent of Need",
+                    "path": "smp.1.4.1.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Set Scenario Parameters: Determine Extent of Need",
+                "path": "smp.1.4.1",
+                "metadata": null
+              },
+              {
+                "id": 194,
+                "children": [],
+                "number": 2,
+                "title": "Set Scenario Planning Assumptions",
+                "path": "smp.1.4.2",
+                "metadata": null
+              },
+              {
+                "id": 195,
+                "children": [],
+                "number": 3,
+                "title": "Finalize Scenario",
+                "path": "smp.1.4.3",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Create your Most Extreme Scenario",
+            "path": "smp.1.4",
+            "metadata": null
+          }
+        ],
+        "number": 1,
+        "title": "Build Planning Scenarios",
+        "path": "smp.1",
+        "metadata": {
+          "blurb": "This module sets scenarios rooted in social and physical vulnerability to plan on.",
+          "splashImage": "smp_1_splash--63fi.svg"
+        }
+      },
+      {
+        "id": 196,
+        "children": [
+          {
+            "id": 197,
+            "children": [
+              {
+                "id": 198,
+                "children": [],
+                "number": 0,
+                "title": "Vulnerable Communities",
+                "path": "smp.2.1.0",
+                "metadata": null
+              },
+              {
+                "id": 199,
+                "children": [],
+                "number": 1,
+                "title": "Mapping Resources",
+                "path": "smp.2.1.1",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Identify Partners",
+            "path": "smp.2.1",
+            "metadata": null
+          },
+          {
+            "id": 200,
+            "children": [],
+            "number": 2,
+            "title": "Contact Partners",
+            "path": "smp.2.2",
+            "metadata": null
+          }
+        ],
+        "number": 2,
+        "title": "Identify Partners and Plan Outreach",
+        "path": "smp.2",
+        "metadata": {
+          "blurb": "Consider who else in your collaborative planning team would be interested by these maps. ",
+          "splashImage": "smp_2_splash--ceie.svg"
+        }
+      }
+    ],
+    "number": 2,
+    "title": "Situational Mapping",
+    "path": "smp",
+    "metadata": {
+      "blurb": "This phase entails understanding the risks your community faces, where and in what way it is vulnerable. It presents a web-map of hazards and vulnerabilities to help you begin to identify neighborhoods for planning for and recovering from disasters.",
+      "splashImage": "aerial_blue_roof5--asuw.jpg"
+    }
+  },
+  {
+    "id": 201,
+    "children": [
+      {
+        "id": 202,
+        "children": [
+          {
+            "id": 203,
+            "children": [
+              {
+                "id": 204,
+                "children": [
+                  {
+                    "id": 205,
+                    "children": [],
+                    "number": 0,
+                    "title": "Before Disaster",
+                    "path": "pdh.0.1.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 206,
+                    "children": [],
+                    "number": 1,
+                    "title": "Immediate (0-2 months)",
+                    "path": "pdh.0.1.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 207,
+                    "children": [],
+                    "number": 2,
+                    "title": "Short Term (0-6 months)",
+                    "path": "pdh.0.1.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 208,
+                    "children": [],
+                    "number": 3,
+                    "title": "Mid Term (6-48 months)",
+                    "path": "pdh.0.1.0.3",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Identify Housing Recovery Goals and Objectives ",
+                "path": "pdh.0.1.0",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Set Recovery Goals and Objectives",
+            "path": "pdh.0.1",
+            "metadata": null
+          },
+          {
+            "id": 209,
+            "children": [
+              {
+                "id": 210,
+                "children": [],
+                "number": 0,
+                "title": "The Most Likely Scenario",
+                "path": "pdh.0.2.0",
+                "metadata": null
+              },
+              {
+                "id": 211,
+                "children": [],
+                "number": 1,
+                "title": "The Most Extreme Scenario",
+                "path": "pdh.0.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Recovery Scenarios",
+            "path": "pdh.0.2",
+            "metadata": null
+          },
+          {
+            "id": 212,
+            "children": [
+              {
+                "id": 213,
+                "children": [],
+                "number": 0,
+                "title": "Review Your Goals and Objectives",
+                "path": "pdh.0.3.0",
+                "metadata": null
+              },
+              {
+                "id": 214,
+                "children": [
+                  {
+                    "id": 215,
+                    "children": [],
+                    "number": 0,
+                    "title": "Months 0-2",
+                    "path": "pdh.0.3.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 216,
+                    "children": [],
+                    "number": 1,
+                    "title": "Months 0-6",
+                    "path": "pdh.0.3.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 217,
+                    "children": [],
+                    "number": 2,
+                    "title": "Months 6-48",
+                    "path": "pdh.0.3.1.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Sequence of Delivery for Recovery Operations",
+                "path": "pdh.0.3.1",
+                "metadata": null
+              },
+              {
+                "id": 218,
+                "children": [],
+                "number": 2,
+                "title": "Begin the Ratification Process",
+                "path": "pdh.0.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Ratify Your Goals and Objectives",
+            "path": "pdh.0.3",
+            "metadata": null
+          }
+        ],
+        "number": 0,
+        "title": "Recovery Goals",
+        "path": "pdh.0",
+        "metadata": {
+          "blurb": "Recovery, in the context of housing, is the effort to stabilize and then return people's housing situations to normal.",
+          "splashImage": "pdh_0_splash--8527.svg"
+        }
+      },
+      {
+        "id": 219,
+        "children": [
+          {
+            "id": 220,
+            "children": [
+              {
+                "id": 221,
+                "children": [],
+                "number": 0,
+                "title": "Introduction to Government Disaster Assistance",
+                "path": "pdh.1.1.0",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Overview",
+            "path": "pdh.1.1",
+            "metadata": null
+          },
+          {
+            "id": 222,
+            "children": [
+              {
+                "id": 223,
+                "children": [],
+                "number": 0,
+                "title": "Federal Role",
+                "path": "pdh.1.2.0",
+                "metadata": null
+              },
+              {
+                "id": 224,
+                "children": [
+                  {
+                    "id": 225,
+                    "children": [],
+                    "number": 0,
+                    "title": "Sheltering Programs",
+                    "path": "pdh.1.2.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 226,
+                    "children": [],
+                    "number": 1,
+                    "title": "Transitional Sheltering Housing Programs",
+                    "path": "pdh.1.2.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 227,
+                    "children": [],
+                    "number": 2,
+                    "title": "Temporary Housing Programs",
+                    "path": "pdh.1.2.1.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 228,
+                    "children": [],
+                    "number": 3,
+                    "title": "Permanent Housing Programs",
+                    "path": "pdh.1.2.1.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 229,
+                    "children": [],
+                    "number": 4,
+                    "title": "Other Major Permanent Housing Programs",
+                    "path": "pdh.1.2.1.4",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Federal Disaster Housing Programs (Grey-Skies)",
+                "path": "pdh.1.2.1",
+                "metadata": null
+              },
+              {
+                "id": 230,
+                "children": [],
+                "number": 2,
+                "title": "Federal Non-Disaster Housing Programs (Blue-Skies)",
+                "path": "pdh.1.2.2",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Federal Assistance",
+            "path": "pdh.1.2",
+            "metadata": null
+          },
+          {
+            "id": 231,
+            "children": [
+              {
+                "id": 232,
+                "children": [
+                  {
+                    "id": 233,
+                    "children": [],
+                    "number": 0,
+                    "title": "STT Disaster Housing Planning Teams",
+                    "path": "pdh.1.3.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 234,
+                    "children": [],
+                    "number": 1,
+                    "title": "STT Disaster Housing Plan",
+                    "path": "pdh.1.3.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "State, Tribe, Territory (STT) Role",
+                "path": "pdh.1.3.0",
+                "metadata": null
+              },
+              {
+                "id": 235,
+                "children": [],
+                "number": 1,
+                "title": "STT Disaster (Grey-Skies) Housing Programs ",
+                "path": "pdh.1.3.1",
+                "metadata": null
+              },
+              {
+                "id": 236,
+                "children": [],
+                "number": 2,
+                "title": "STT Non-Disaster (Blue-Skies) Housing Recovery Programs",
+                "path": "pdh.1.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "STT Assistance",
+            "path": "pdh.1.3",
+            "metadata": {
+              "blurb": "TODO"
+            }
+          },
+          {
+            "id": 237,
+            "children": [
+              {
+                "id": 238,
+                "children": [],
+                "number": 0,
+                "title": "Local Role",
+                "path": "pdh.1.4.0",
+                "metadata": null
+              },
+              {
+                "id": 239,
+                "children": [],
+                "number": 1,
+                "title": "Local Plan for Federal Programs",
+                "path": "pdh.1.4.1",
+                "metadata": null
+              },
+              {
+                "id": 240,
+                "children": [],
+                "number": 2,
+                "title": "Local Plan for STT Programs",
+                "path": "pdh.1.4.2",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Local Assistance",
+            "path": "pdh.1.4",
+            "metadata": null
+          },
+          {
+            "id": 241,
+            "children": [
+              {
+                "id": 242,
+                "children": [
+                  {
+                    "id": 243,
+                    "children": [],
+                    "number": 0,
+                    "title": "Federal Programs",
+                    "path": "pdh.1.5.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 244,
+                    "children": [],
+                    "number": 1,
+                    "title": "STT Programs",
+                    "path": "pdh.1.5.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Finalizing Program Participation",
+                "path": "pdh.1.5.0",
+                "metadata": null
+              }
+            ],
+            "number": 5,
+            "title": "Disaster Housing Program Plan",
+            "path": "pdh.1.5",
+            "metadata": null
+          }
+        ],
+        "number": 1,
+        "title": "Federal, STT, and Local Role",
+        "path": "pdh.1",
+        "metadata": {
+          "blurb": "This module provides an overview of disaster-housing assistance by breaking down the roles of groups at a federal, STT, and local level. Laying a \"big picture\" foundation will help your Core Planning Team understand how aspects of disaster planning fit into the disaster timeline.",
+          "splashImage": "pdh_1_splash--l7d4.svg"
+        }
+      },
+      {
+        "id": 245,
+        "children": [
+          {
+            "id": 246,
+            "children": [
+              {
+                "id": 247,
+                "children": [
+                  {
+                    "id": 248,
+                    "children": [],
+                    "number": 0,
+                    "title": "Damage Assessment Process",
+                    "path": "pdh.2.1.0.0",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Disaster Declarations and Damage Assessment ",
+                "path": "pdh.2.1.0",
+                "metadata": null
+              },
+              {
+                "id": 249,
+                "children": [
+                  {
+                    "id": 250,
+                    "children": [],
+                    "number": 0,
+                    "title": "Information to Collect for an Individual Assistance (IA) Declaration",
+                    "path": "pdh.2.1.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 251,
+                    "children": [],
+                    "number": 1,
+                    "title": "Types of Damage",
+                    "path": "pdh.2.1.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 252,
+                    "children": [],
+                    "number": 2,
+                    "title": "Methods to Use in an Initial Damage Assessment",
+                    "path": "pdh.2.1.1.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Mechanics of an Initial Damage Assessment",
+                "path": "pdh.2.1.1",
+                "metadata": null
+              },
+              {
+                "id": 253,
+                "children": [
+                  {
+                    "id": 254,
+                    "children": [],
+                    "number": 0,
+                    "title": "Overview of Other Federal Declarations",
+                    "path": "pdh.2.1.2.0",
+                    "metadata": null
+                  }
+                ],
+                "number": 2,
+                "title": "Other Federal Declarations",
+                "path": "pdh.2.1.2",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Understanding Damage Assessments",
+            "path": "pdh.2.1",
+            "metadata": null
+          },
+          {
+            "id": 255,
+            "children": [
+              {
+                "id": 256,
+                "children": [
+                  {
+                    "id": 257,
+                    "children": [],
+                    "number": 0,
+                    "title": "Declarations and Assistance",
+                    "path": "pdh.2.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 258,
+                    "children": [],
+                    "number": 1,
+                    "title": "Local Experience with Assessment",
+                    "path": "pdh.2.2.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Past Declaration Experience",
+                "path": "pdh.2.2.0",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Assessing Past Experience",
+            "path": "pdh.2.2",
+            "metadata": null
+          },
+          {
+            "id": 259,
+            "children": [
+              {
+                "id": 260,
+                "children": [],
+                "number": 0,
+                "title": "Disaster Assessment Team Leadership and Members",
+                "path": "pdh.2.3.0",
+                "metadata": null
+              },
+              {
+                "id": 261,
+                "children": [],
+                "number": 1,
+                "title": "Federal Direct Housing Assessment Team (DHAT)",
+                "path": "pdh.2.3.1",
+                "metadata": null
+              },
+              {
+                "id": 262,
+                "children": [],
+                "number": 2,
+                "title": "Team Liaisons",
+                "path": "pdh.2.3.2",
+                "metadata": null
+              },
+              {
+                "id": 263,
+                "children": [],
+                "number": 3,
+                "title": "Confirming Your Team",
+                "path": "pdh.2.3.3",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Assemble a Damage Assessment Team",
+            "path": "pdh.2.3",
+            "metadata": null
+          },
+          {
+            "id": 264,
+            "children": [
+              {
+                "id": 265,
+                "children": [],
+                "number": 0,
+                "title": "Training",
+                "path": "pdh.2.4.0",
+                "metadata": null
+              },
+              {
+                "id": 266,
+                "children": [],
+                "number": 1,
+                "title": "Scheduling",
+                "path": "pdh.2.4.1",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Training and Implementation",
+            "path": "pdh.2.4",
+            "metadata": null
+          }
+        ],
+        "number": 2,
+        "title": "Disaster Declarations and Damage Assessments",
+        "path": "pdh.2",
+        "metadata": {
+          "blurb": "This chapter covers damage assessments as a crucial first step in the disaster declaration process.  Damage assessments begin at a local level, so your Core Planning Team will most likely be involved.",
+          "splashImage": "pdh_2_splash--5vnv.svg"
+        }
+      },
+      {
+        "id": 267,
+        "children": [
+          {
+            "id": 268,
+            "children": [
+              {
+                "id": 269,
+                "children": [],
+                "number": 0,
+                "title": "Existing Housing Stock Summary",
+                "path": "pdh.3.1.0",
+                "metadata": null
+              },
+              {
+                "id": 270,
+                "children": [
+                  {
+                    "id": 271,
+                    "children": [],
+                    "number": 0,
+                    "title": "Sheltering Experience",
+                    "path": "pdh.3.1.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 272,
+                    "children": [],
+                    "number": 1,
+                    "title": "Temporary Housing Experience - Existing Buildings",
+                    "path": "pdh.3.1.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 273,
+                    "children": [],
+                    "number": 2,
+                    "title": "Temporary Housing Units Experience",
+                    "path": "pdh.3.1.1.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Sheltering and Temporary Housing History",
+                "path": "pdh.3.1.1",
+                "metadata": null
+              },
+              {
+                "id": 274,
+                "children": [],
+                "number": 2,
+                "title": "Document Previous Post-Disaster Housing Experience",
+                "path": "pdh.3.1.2",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Assess Existing Housing Stock and Past Experience",
+            "path": "pdh.3.1",
+            "metadata": null
+          },
+          {
+            "id": 275,
+            "children": [
+              {
+                "id": 276,
+                "children": [],
+                "number": 0,
+                "title": "Identify Databases for Sheltering",
+                "path": "pdh.3.2.0",
+                "metadata": null
+              },
+              {
+                "id": 277,
+                "children": [
+                  {
+                    "id": 278,
+                    "children": [],
+                    "number": 0,
+                    "title": "Identify Internal Databases for Temporary Housing - Existing Units",
+                    "path": "pdh.3.2.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 279,
+                    "children": [],
+                    "number": 1,
+                    "title": "Identify Databases for Temporary Housing Units ",
+                    "path": "pdh.3.2.1.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Identify Internal Databases for Temporary Housing",
+                "path": "pdh.3.2.1",
+                "metadata": null
+              },
+              {
+                "id": 280,
+                "children": [],
+                "number": 2,
+                "title": "Identify External Databases for Temporary Housing",
+                "path": "pdh.3.2.2",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Collect Databases for Temporary Housing",
+            "path": "pdh.3.2",
+            "metadata": null
+          },
+          {
+            "id": 281,
+            "children": [
+              {
+                "id": 282,
+                "children": [],
+                "number": 0,
+                "title": "Map Sheltering Options",
+                "path": "pdh.3.3.0",
+                "metadata": null
+              },
+              {
+                "id": 283,
+                "children": [],
+                "number": 1,
+                "title": "Map Temporary Housing - Existing Units",
+                "path": "pdh.3.3.1",
+                "metadata": null
+              },
+              {
+                "id": 284,
+                "children": [],
+                "number": 2,
+                "title": "Map Temporary Housing Units Requiring Install or Construction",
+                "path": "pdh.3.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Map Sheltering and Temporary Housing",
+            "path": "pdh.3.3",
+            "metadata": null
+          },
+          {
+            "id": 285,
+            "children": [
+              {
+                "id": 286,
+                "children": [
+                  {
+                    "id": 287,
+                    "children": [],
+                    "number": 0,
+                    "title": "Types of Temporary Direct Housing Units",
+                    "path": "pdh.3.4.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 288,
+                    "children": [],
+                    "number": 1,
+                    "title": "Temporary Housing Planning Objectives",
+                    "path": "pdh.3.4.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 289,
+                    "children": [],
+                    "number": 2,
+                    "title": "Authorizations and Funds for Direct Temporary Housing",
+                    "path": "pdh.3.4.0.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Overview",
+                "path": "pdh.3.4.0",
+                "metadata": null
+              },
+              {
+                "id": 290,
+                "children": [],
+                "number": 1,
+                "title": "Identifying Site Criteria for Temporary Housing Units",
+                "path": "pdh.3.4.1",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Identify Direct Temporary Housing Options",
+            "path": "pdh.3.4",
+            "metadata": null
+          },
+          {
+            "id": 291,
+            "children": [
+              {
+                "id": 292,
+                "children": [
+                  {
+                    "id": 293,
+                    "children": [],
+                    "number": 0,
+                    "title": "Most Likely Disaster Scenario",
+                    "path": "pdh.3.5.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 294,
+                    "children": [],
+                    "number": 1,
+                    "title": "Most Extreme Disaster Scenario",
+                    "path": "pdh.3.5.0.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Identify Gaps in Resources and Needs",
+                "path": "pdh.3.5.0",
+                "metadata": null
+              }
+            ],
+            "number": 5,
+            "title": "Scenario Planning",
+            "path": "pdh.3.5",
+            "metadata": null
+          },
+          {
+            "id": 295,
+            "children": [
+              {
+                "id": 296,
+                "children": [
+                  {
+                    "id": 297,
+                    "children": [],
+                    "number": 0,
+                    "title": "Emergency Mutual Aid Compacts (EMAC)",
+                    "path": "pdh.3.6.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 298,
+                    "children": [],
+                    "number": 1,
+                    "title": "Request For Information (RFI)",
+                    "path": "pdh.3.6.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 299,
+                    "children": [],
+                    "number": 2,
+                    "title": "Letters",
+                    "path": "pdh.3.6.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 300,
+                    "children": [],
+                    "number": 3,
+                    "title": "Memorandum of Understanding (MOU)",
+                    "path": "pdh.3.6.0.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 301,
+                    "children": [],
+                    "number": 4,
+                    "title": "Contracts",
+                    "path": "pdh.3.6.0.4",
+                    "metadata": null
+                  },
+                  {
+                    "id": 302,
+                    "children": [],
+                    "number": 5,
+                    "title": "Other Agreement Formats",
+                    "path": "pdh.3.6.0.5",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Types of Agreements and Contracts",
+                "path": "pdh.3.6.0",
+                "metadata": null
+              },
+              {
+                "id": 303,
+                "children": [
+                  {
+                    "id": 304,
+                    "children": [],
+                    "number": 0,
+                    "title": "List of Partners and Prior Agreements",
+                    "path": "pdh.3.6.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 305,
+                    "children": [],
+                    "number": 1,
+                    "title": "Template/Reference",
+                    "path": "pdh.3.6.1.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Neighboring Localities",
+                "path": "pdh.3.6.1",
+                "metadata": null
+              },
+              {
+                "id": 306,
+                "children": [
+                  {
+                    "id": 307,
+                    "children": [],
+                    "number": 0,
+                    "title": "List of Partners and Prior Agreements",
+                    "path": "pdh.3.6.2.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 308,
+                    "children": [],
+                    "number": 1,
+                    "title": "Template/Reference",
+                    "path": "pdh.3.6.2.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 2,
+                "title": "Contractors and Utility Providers",
+                "path": "pdh.3.6.2",
+                "metadata": null
+              },
+              {
+                "id": 309,
+                "children": [
+                  {
+                    "id": 310,
+                    "children": [],
+                    "number": 0,
+                    "title": "List of Partners and Prior Agreements",
+                    "path": "pdh.3.6.3.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 311,
+                    "children": [],
+                    "number": 1,
+                    "title": "Template/Reference",
+                    "path": "pdh.3.6.3.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 3,
+                "title": "Shelter and Temporary Housing Providers",
+                "path": "pdh.3.6.3",
+                "metadata": null
+              },
+              {
+                "id": 312,
+                "children": [
+                  {
+                    "id": 313,
+                    "children": [],
+                    "number": 0,
+                    "title": "List of Partners and Prior Agreements",
+                    "path": "pdh.3.6.4.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 314,
+                    "children": [],
+                    "number": 1,
+                    "title": "Template/Reference",
+                    "path": "pdh.3.6.4.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 4,
+                "title": "Homeowners' Associations",
+                "path": "pdh.3.6.4",
+                "metadata": null
+              }
+            ],
+            "number": 6,
+            "title": "Connecting with Partners: Agreements and Contracts",
+            "path": "pdh.3.6",
+            "metadata": null
+          }
+        ],
+        "number": 3,
+        "title": "Sheltering and Temporary Housing",
+        "path": "pdh.3",
+        "metadata": {
+          "blurb": "This module reviews your existing disaster housing resources and housing availability to evaluate how easily a sheltering and temporary housing program may be implemented.\n\nIt is important to understand current housing stock and identify temporary housing options before an event. A disaster housing plan should include a list of identified housing facilities and units (e.g. list of motels and hotels are and their capacity, list of vacant units and rental units, list of commercial parks, etc.)",
+          "splashImage": "pdh_3_splash--lgw8.svg"
+        }
+      },
+      {
+        "id": 315,
+        "children": [
+          {
+            "id": 316,
+            "children": [
+              {
+                "id": 317,
+                "children": [
+                  {
+                    "id": 318,
+                    "children": [],
+                    "number": 0,
+                    "title": "Types of Ordinances",
+                    "path": "pdh.4.1.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 319,
+                    "children": [],
+                    "number": 1,
+                    "title": "Ordinance Specificity",
+                    "path": "pdh.4.1.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 320,
+                    "children": [],
+                    "number": 2,
+                    "title": "Ordinance Jurisdiction",
+                    "path": "pdh.4.1.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 321,
+                    "children": [],
+                    "number": 3,
+                    "title": "Ordinance Scope",
+                    "path": "pdh.4.1.0.3",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Emergency Ordinances and Policies",
+                "path": "pdh.4.1.0",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Generating and Modifying Ordinances",
+            "path": "pdh.4.1",
+            "metadata": null
+          },
+          {
+            "id": 322,
+            "children": [
+              {
+                "id": 334,
+                "children": [
+                  {
+                    "id": 335,
+                    "children": [],
+                    "number": 0,
+                    "title": "Repairs to Create Temporary Housing",
+                    "path": "pdh.4.2.3.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 336,
+                    "children": [],
+                    "number": 1,
+                    "title": "Installation of Temporary Mobile Homes on Public Land or Leased Lots",
+                    "path": "pdh.4.2.3.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 337,
+                    "children": [],
+                    "number": 2,
+                    "title": "Installation of Temporary Mobile Homes on Homeowners' Private Lots",
+                    "path": "pdh.4.2.3.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 3,
+                "title": "Construction for Temporary Housing",
+                "path": "pdh.4.2.3",
+                "metadata": null
+              },
+              {
+                "id": 323,
+                "children": [
+                  {
+                    "id": 324,
+                    "children": [],
+                    "number": 0,
+                    "title": "Demolition of Damaged Homes ",
+                    "path": "pdh.4.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 325,
+                    "children": [],
+                    "number": 1,
+                    "title": "Demolition of Historic Homes",
+                    "path": "pdh.4.2.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 326,
+                    "children": [],
+                    "number": 2,
+                    "title": "Demolition of Vacant Homes",
+                    "path": "pdh.4.2.0.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Demolition Ordinances and Policies ",
+                "path": "pdh.4.2.0",
+                "metadata": null
+              },
+              {
+                "id": 327,
+                "children": [],
+                "number": 1,
+                "title": "Debris Management Ordinances and Policies",
+                "path": "pdh.4.2.1",
+                "metadata": null
+              },
+              {
+                "id": 328,
+                "children": [
+                  {
+                    "id": 332,
+                    "children": [],
+                    "number": 3,
+                    "title": "Repairs and Rebuilding of Historic Structures",
+                    "path": "pdh.4.2.2.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 333,
+                    "children": [],
+                    "number": 4,
+                    "title": "Installation of Temporary Mobile Homes",
+                    "path": "pdh.4.2.2.4",
+                    "metadata": null
+                  },
+                  {
+                    "id": 329,
+                    "children": [],
+                    "number": 0,
+                    "title": "Repairs and Rebuilding",
+                    "path": "pdh.4.2.2.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 330,
+                    "children": [],
+                    "number": 1,
+                    "title": "Construction Standards for Repairs and Rebuilding",
+                    "path": "pdh.4.2.2.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 331,
+                    "children": [],
+                    "number": 2,
+                    "title": "Prohibitions on Rebuilding",
+                    "path": "pdh.4.2.2.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 2,
+                "title": "Construction for Repairs and Rebuilding",
+                "path": "pdh.4.2.2",
+                "metadata": null
+              },
+              {
+                "id": 338,
+                "children": [
+                  {
+                    "id": 339,
+                    "children": [],
+                    "number": 0,
+                    "title": "Zoning Use of Mobile Homes for Temporary Housing",
+                    "path": "pdh.4.2.4.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 340,
+                    "children": [],
+                    "number": 1,
+                    "title": "Zoning Residential Use for Temporary Housing",
+                    "path": "pdh.4.2.4.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 341,
+                    "children": [],
+                    "number": 2,
+                    "title": "Zoning Occupancy Allowances for Temporary Housing",
+                    "path": "pdh.4.2.4.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 4,
+                "title": "Land-Use for Temporary Housing",
+                "path": "pdh.4.2.4",
+                "metadata": null
+              },
+              {
+                "id": 342,
+                "children": [],
+                "number": 5,
+                "title": "Land-Use for Repairs and Rebuilding",
+                "path": "pdh.4.2.5",
+                "metadata": null
+              },
+              {
+                "id": 343,
+                "children": [],
+                "number": 6,
+                "title": "Rental Market Controls for Permanent and Temporary Housing",
+                "path": "pdh.4.2.6",
+                "metadata": null
+              },
+              {
+                "id": 344,
+                "children": [
+                  {
+                    "id": 345,
+                    "children": [],
+                    "number": 0,
+                    "title": "Environmental Management for Repair and Rebuilding",
+                    "path": "pdh.4.2.7.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 346,
+                    "children": [],
+                    "number": 1,
+                    "title": "Environmental Management for Temporary Housing",
+                    "path": "pdh.4.2.7.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 7,
+                "title": "Environment Management Ordinances and Policies",
+                "path": "pdh.4.2.7",
+                "metadata": null
+              },
+              {
+                "id": 347,
+                "children": [],
+                "number": 8,
+                "title": "Homeowner Association or Condo Rules ",
+                "path": "pdh.4.2.8",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Ordinances and Policies for Disaster Housing",
+            "path": "pdh.4.2",
+            "metadata": null
+          },
+          {
+            "id": 348,
+            "children": [
+              {
+                "id": 349,
+                "children": [
+                  {
+                    "id": 350,
+                    "children": [],
+                    "number": 0,
+                    "title": "Demolition Ordinances and Policies ",
+                    "path": "pdh.4.3.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 351,
+                    "children": [],
+                    "number": 1,
+                    "title": "Debris Management Ordinances and Policies",
+                    "path": "pdh.4.3.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 352,
+                    "children": [],
+                    "number": 2,
+                    "title": "Land-Use Regulations for Repairs and Rebuilding",
+                    "path": "pdh.4.3.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 353,
+                    "children": [],
+                    "number": 3,
+                    "title": "Construction for Repairs and Rebuilding",
+                    "path": "pdh.4.3.0.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 354,
+                    "children": [],
+                    "number": 4,
+                    "title": "Rental Market Controls for Permanent and Temporary Housing",
+                    "path": "pdh.4.3.0.4",
+                    "metadata": null
+                  },
+                  {
+                    "id": 355,
+                    "children": [],
+                    "number": 5,
+                    "title": "Environment Management Ordinances and Policies",
+                    "path": "pdh.4.3.0.5",
+                    "metadata": null
+                  },
+                  {
+                    "id": 356,
+                    "children": [],
+                    "number": 6,
+                    "title": "Land-Use Regulations for Temporary Housing",
+                    "path": "pdh.4.3.0.6",
+                    "metadata": null
+                  },
+                  {
+                    "id": 357,
+                    "children": [],
+                    "number": 7,
+                    "title": "Construction for Temporary Housing Ordinances and Policies",
+                    "path": "pdh.4.3.0.7",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Ordinances Applied to Scenarios",
+                "path": "pdh.4.3.0",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Ordinance Scenario Planning ",
+            "path": "pdh.4.3",
+            "metadata": null
+          }
+        ],
+        "number": 4,
+        "title": "Local Ordinances and Regulations",
+        "path": "pdh.4",
+        "metadata": {
+          "blurb": "Establishing and modifying local ordinances and regulations for post-disaster housing should balance the need of increasing efficiency to facilitate short-term recovery, while protecting the public safely and being consistent with the community's long-term vision.",
+          "splashImage": "pdh_4_splash--0ej8.svg"
+        }
+      },
+      {
+        "id": 358,
+        "children": [
+          {
+            "id": 359,
+            "children": [
+              {
+                "id": 360,
+                "children": [],
+                "number": 0,
+                "title": "Why Permitting and Inspections Processes Matter",
+                "path": "pdh.5.1.0",
+                "metadata": null
+              },
+              {
+                "id": 361,
+                "children": [],
+                "number": 1,
+                "title": "Documenting and Assessing Your Permitting and Inspections Processes",
+                "path": "pdh.5.1.1",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Understanding Permitting and Inspection Processes",
+            "path": "pdh.5.1",
+            "metadata": null
+          },
+          {
+            "id": 362,
+            "children": [
+              {
+                "id": 363,
+                "children": [
+                  {
+                    "id": 364,
+                    "children": [],
+                    "number": 0,
+                    "title": "Add Resources",
+                    "path": "pdh.5.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 365,
+                    "children": [],
+                    "number": 1,
+                    "title": "Waivers & Suspensions",
+                    "path": "pdh.5.2.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 366,
+                    "children": [],
+                    "number": 2,
+                    "title": "Standardize & Consolidate Process",
+                    "path": "pdh.5.2.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 367,
+                    "children": [],
+                    "number": 3,
+                    "title": "Communication",
+                    "path": "pdh.5.2.0.3",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Strategies for Streamlining Your Permitting and Inspections Process",
+                "path": "pdh.5.2.0",
+                "metadata": null
+              },
+              {
+                "id": 368,
+                "children": [],
+                "number": 1,
+                "title": "Streamline Through a Scenario",
+                "path": "pdh.5.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Streamlining Your Permitting and Inspections Processes",
+            "path": "pdh.5.2",
+            "metadata": null
+          },
+          {
+            "id": 369,
+            "children": [
+              {
+                "id": 370,
+                "children": [
+                  {
+                    "id": 371,
+                    "children": [],
+                    "number": 0,
+                    "title": "Extra Staff and Third-Party Consultants",
+                    "path": "pdh.5.3.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 372,
+                    "children": [],
+                    "number": 1,
+                    "title": "Increase Training",
+                    "path": "pdh.5.3.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 373,
+                    "children": [],
+                    "number": 2,
+                    "title": "Electronic Permit-Tracking System",
+                    "path": "pdh.5.3.0.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Add Resources",
+                "path": "pdh.5.3.0",
+                "metadata": null
+              },
+              {
+                "id": 374,
+                "children": [],
+                "number": 1,
+                "title": "Waivers & Suspensions",
+                "path": "pdh.5.3.1",
+                "metadata": null
+              },
+              {
+                "id": 375,
+                "children": [],
+                "number": 2,
+                "title": "Standardize & Consolidate Processes",
+                "path": "pdh.5.3.2",
+                "metadata": null
+              },
+              {
+                "id": 376,
+                "children": [],
+                "number": 3,
+                "title": "Communication",
+                "path": "pdh.5.3.3",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Implementing Streamlining Strategies",
+            "path": "pdh.5.3",
+            "metadata": null
+          }
+        ],
+        "number": 5,
+        "title": "Permitting and Inspections",
+        "path": "pdh.5",
+        "metadata": {
+          "blurb": "This chapter starts setting down details about permitting and inspections. An efficient local permitting and inspection process will expedite repairs in areas with moderate damage and allow for new construction, while giving local inspectional services time to assess the situation in more severely damaged areas.",
+          "splashImage": "pdh_5_splash--7i43.svg"
+        }
+      },
+      {
+        "id": 377,
+        "children": [
+          {
+            "id": 378,
+            "children": [
+              {
+                "id": 379,
+                "children": [],
+                "number": 0,
+                "title": "Overview of Construction Capacity",
+                "path": "pdh.6.1.0",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Overview of Private Construction Capacity",
+            "path": "pdh.6.1",
+            "metadata": null
+          },
+          {
+            "id": 380,
+            "children": [
+              {
+                "id": 381,
+                "children": [],
+                "number": 0,
+                "title": "Labor, Materials, and Transportation",
+                "path": "pdh.6.2.0",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Assessing Existing Construction Capacity",
+            "path": "pdh.6.2",
+            "metadata": null
+          },
+          {
+            "id": 382,
+            "children": [
+              {
+                "id": 383,
+                "children": [],
+                "number": 0,
+                "title": "Construction",
+                "path": "pdh.6.3.0",
+                "metadata": null
+              },
+              {
+                "id": 384,
+                "children": [],
+                "number": 1,
+                "title": "Utilities",
+                "path": "pdh.6.3.1",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Construction Ordinances and Policies",
+            "path": "pdh.6.3",
+            "metadata": null
+          },
+          {
+            "id": 385,
+            "children": [
+              {
+                "id": 386,
+                "children": [],
+                "number": 0,
+                "title": "Local Contractors and Material Suppliers",
+                "path": "pdh.6.4.0",
+                "metadata": null
+              },
+              {
+                "id": 387,
+                "children": [],
+                "number": 1,
+                "title": "Local and Regional Utility Providers",
+                "path": "pdh.6.4.1",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Identify and Connect with Partners",
+            "path": "pdh.6.4",
+            "metadata": null
+          }
+        ],
+        "number": 6,
+        "title": "Private Construction Capacity",
+        "path": "pdh.6",
+        "metadata": {
+          "blurb": "This module documents what existing private sector construction capacity exists in your jurisdiction. In considering your capacity, you can plan for obstacles and other factors that will impact your locality after a disaster.",
+          "splashImage": "pdh_6_splash--sk3y.svg"
+        }
+      },
+      {
+        "id": 388,
+        "children": [
+          {
+            "id": 389,
+            "children": [
+              {
+                "id": 390,
+                "children": [],
+                "number": 0,
+                "title": "Overview",
+                "path": "pdh.7.1.0",
+                "metadata": null
+              },
+              {
+                "id": 391,
+                "children": [],
+                "number": 1,
+                "title": "Tribal cooperative lands",
+                "path": "pdh.7.1.1",
+                "metadata": null
+              },
+              {
+                "id": 392,
+                "children": [],
+                "number": 2,
+                "title": "Unclear titles",
+                "path": "pdh.7.1.2",
+                "metadata": null
+              },
+              {
+                "id": 393,
+                "children": [],
+                "number": 3,
+                "title": "Informal leases",
+                "path": "pdh.7.1.3",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Tailor Plan to All Residents",
+            "path": "pdh.7.1",
+            "metadata": null
+          },
+          {
+            "id": 394,
+            "children": [
+              {
+                "id": 395,
+                "children": [],
+                "number": 0,
+                "title": "*Monitor Program Delivery for Discrimination",
+                "path": "pdh.7.2.0",
+                "metadata": null
+              },
+              {
+                "id": 396,
+                "children": [],
+                "number": 1,
+                "title": "Civil Rights and Fair Housing after Disasters",
+                "path": "pdh.7.2.1",
+                "metadata": null
+              },
+              {
+                "id": 397,
+                "children": [],
+                "number": 2,
+                "title": "Discrimination in Housing",
+                "path": "pdh.7.2.2",
+                "metadata": null
+              },
+              {
+                "id": 398,
+                "children": [],
+                "number": 3,
+                "title": "Post-Disaster Housing Market Discrimination",
+                "path": "pdh.7.2.3",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Monitor Program Delivery for Discrimination",
+            "path": "pdh.7.2",
+            "metadata": null
+          },
+          {
+            "id": 399,
+            "children": [
+              {
+                "id": 400,
+                "children": [],
+                "number": 0,
+                "title": "Local Organizations",
+                "path": "pdh.7.3.0",
+                "metadata": null
+              },
+              {
+                "id": 401,
+                "children": [],
+                "number": 1,
+                "title": "Inter-Agency Partners",
+                "path": "pdh.7.3.1",
+                "metadata": null
+              },
+              {
+                "id": 402,
+                "children": [],
+                "number": 2,
+                "title": "Resident Outreach",
+                "path": "pdh.7.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Identify and Connect with Partners",
+            "path": "pdh.7.3",
+            "metadata": null
+          }
+        ],
+        "number": 7,
+        "title": "Housing Equity",
+        "path": "pdh.7",
+        "metadata": {
+          "blurb": "This module discusses the steps you can take to ensure recovery remains equitable. The most vulnerable people in your community will get left behind in recovery without strong local plans. A first and massive step you can take to make sure nobody is left behind in recovery, and especially not your most vulnerable residents, is to be completing this Toolkit. ",
+          "splashImage": "pdh_7_splash--nx8v.svg"
+        }
+      },
+      {
+        "id": 403,
+        "children": [
+          {
+            "id": 404,
+            "children": [],
+            "number": 1,
+            "title": "Overview of Post-Disaster Housing Synthesis",
+            "path": "pdh.8.1",
+            "metadata": null
+          },
+          {
+            "id": 405,
+            "children": [
+              {
+                "id": 406,
+                "children": [],
+                "number": 0,
+                "title": "Understanding Gaps",
+                "path": "pdh.8.2.0",
+                "metadata": null
+              },
+              {
+                "id": 407,
+                "children": [],
+                "number": 1,
+                "title": "Ranking Housing Type/Program Priority",
+                "path": "pdh.8.2.1",
+                "metadata": null
+              },
+              {
+                "id": 408,
+                "children": [],
+                "number": 2,
+                "title": "Steps to Implementation",
+                "path": "pdh.8.2.2",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Sheltering & Transitional Housing",
+            "path": "pdh.8.2",
+            "metadata": null
+          },
+          {
+            "id": 409,
+            "children": [
+              {
+                "id": 410,
+                "children": [],
+                "number": 0,
+                "title": "Understanding Gaps",
+                "path": "pdh.8.3.0",
+                "metadata": null
+              },
+              {
+                "id": 411,
+                "children": [],
+                "number": 1,
+                "title": "Ranking Housing Type/Program Priority",
+                "path": "pdh.8.3.1",
+                "metadata": null
+              },
+              {
+                "id": 412,
+                "children": [],
+                "number": 2,
+                "title": "Steps to Implementation",
+                "path": "pdh.8.3.2",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Temporary Housing",
+            "path": "pdh.8.3",
+            "metadata": null
+          },
+          {
+            "id": 413,
+            "children": [
+              {
+                "id": 414,
+                "children": [],
+                "number": 0,
+                "title": "Understanding Gaps",
+                "path": "pdh.8.4.0",
+                "metadata": null
+              },
+              {
+                "id": 415,
+                "children": [],
+                "number": 1,
+                "title": "Ranking Housing Type/Program Priority",
+                "path": "pdh.8.4.1",
+                "metadata": null
+              },
+              {
+                "id": 416,
+                "children": [],
+                "number": 2,
+                "title": "Steps to Implementation",
+                "path": "pdh.8.4.2",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Permanent Housing",
+            "path": "pdh.8.4",
+            "metadata": null
+          }
+        ],
+        "number": 8,
+        "title": "Post-Disaster Housing Synthesis",
+        "path": "pdh.8",
+        "metadata": {
+          "blurb": "In this Module, you will synthesize the work you have done so far, create rankings for which post-disaster housing types you want to prioritize, and determine a list of prioritized next steps to implement your chosen housing options.",
+          "splashImage": "pdh_8_splash--fpvu.svg"
+        }
+      }
+    ],
+    "number": 3,
+    "title": "Post-disaster Housing",
+    "path": "pdh",
+    "metadata": {
+      "blurb": "This phase lays out the responsibilities of local governments after disasters, such as conducting damage assessments and suggesting to STT and federal partners how residents' needs could be met with federal and STT programs. Next, this level presents the laws, and public and private sector functions, that together determine how effective assistance can be delivered. ",
+      "splashImage": "salinas_roof--j09t.jpg"
+    }
+  },
+  {
+    "id": 417,
+    "children": [
+      {
+        "id": 418,
+        "children": [
+          {
+            "id": 419,
+            "children": [],
+            "number": 1,
+            "title": "What is Resilience?",
+            "path": "rsh.0.1",
+            "metadata": null
+          },
+          {
+            "id": 420,
+            "children": [
+              {
+                "id": 421,
+                "children": [],
+                "number": 0,
+                "title": "Identify Long-Term Housing Resilience Goals and Objectives",
+                "path": "rsh.0.2.0",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Set Resilience Goals and Objectives",
+            "path": "rsh.0.2",
+            "metadata": null
+          },
+          {
+            "id": 422,
+            "children": [
+              {
+                "id": 423,
+                "children": [],
+                "number": 0,
+                "title": "Most Likely Scenario",
+                "path": "rsh.0.3.0",
+                "metadata": null
+              },
+              {
+                "id": 424,
+                "children": [],
+                "number": 1,
+                "title": "Extreme Scenario",
+                "path": "rsh.0.3.1",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Resilience Objectives: Scenario Planning",
+            "path": "rsh.0.3",
+            "metadata": null
+          }
+        ],
+        "number": 0,
+        "title": "Envisioning Resilience",
+        "path": "rsh.0",
+        "metadata": {
+          "blurb": "This module defines big-picture ideas around resilience. Establishing objectives in advance helps keep resilience efforts focused. Later modules will prepare you to develop strategies for reaching these objectives.",
+          "splashImage": "rsh_0_splash--uc4t.svg"
+        }
+      },
+      {
+        "id": 425,
+        "children": [
+          {
+            "id": 426,
+            "children": [
+              {
+                "id": 427,
+                "children": [],
+                "number": 0,
+                "title": "Circumstances for Mitigation",
+                "path": "rsh.1.1.0",
+                "metadata": null
+              },
+              {
+                "id": 428,
+                "children": [],
+                "number": 1,
+                "title": "Local Tools for Managing Resilient Housing",
+                "path": "rsh.1.1.1",
+                "metadata": null
+              },
+              {
+                "id": 429,
+                "children": [
+                  {
+                    "id": 430,
+                    "children": [],
+                    "number": 0,
+                    "title": "Location",
+                    "path": "rsh.1.1.2.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 431,
+                    "children": [],
+                    "number": 1,
+                    "title": "Building Standards",
+                    "path": "rsh.1.1.2.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 432,
+                    "children": [],
+                    "number": 2,
+                    "title": "Set Rebuilding Strategy",
+                    "path": "rsh.1.1.2.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 2,
+                "title": "Four Cases for Rebuilding",
+                "path": "rsh.1.1.2",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Assess Four Cases for Rebuilding: Standards vs. Location",
+            "path": "rsh.1.1",
+            "metadata": null
+          },
+          {
+            "id": 433,
+            "children": [
+              {
+                "id": 434,
+                "children": [
+                  {
+                    "id": 435,
+                    "children": [],
+                    "number": 0,
+                    "title": "Ensure Setback from Certain Hazards",
+                    "path": "rsh.1.2.0.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 436,
+                    "children": [],
+                    "number": 1,
+                    "title": "Require Stormwater Retention in Developments",
+                    "path": "rsh.1.2.0.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 437,
+                    "children": [],
+                    "number": 2,
+                    "title": "Induce Clustered Development (Especially in Subdivisions)",
+                    "path": "rsh.1.2.0.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 438,
+                    "children": [],
+                    "number": 3,
+                    "title": "Prohibit Building in Floodplains",
+                    "path": "rsh.1.2.0.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 439,
+                    "children": [],
+                    "number": 4,
+                    "title": "Overlay Zoning",
+                    "path": "rsh.1.2.0.4",
+                    "metadata": null
+                  }
+                ],
+                "number": 0,
+                "title": "Zoning and Urban Design Requirements",
+                "path": "rsh.1.2.0",
+                "metadata": null
+              },
+              {
+                "id": 440,
+                "children": [
+                  {
+                    "id": 441,
+                    "children": [],
+                    "number": 0,
+                    "title": "Lower Tax Rates",
+                    "path": "rsh.1.2.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 442,
+                    "children": [],
+                    "number": 1,
+                    "title": "Transfer of development rights (TDR)",
+                    "path": "rsh.1.2.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 443,
+                    "children": [],
+                    "number": 2,
+                    "title": "Density Bonuses (Location of Building)",
+                    "path": "rsh.1.2.1.2",
+                    "metadata": null
+                  },
+                  {
+                    "id": 444,
+                    "children": [],
+                    "number": 3,
+                    "title": "Participation in National Flood Insurance Program",
+                    "path": "rsh.1.2.1.3",
+                    "metadata": null
+                  },
+                  {
+                    "id": 445,
+                    "children": [],
+                    "number": 4,
+                    "title": "Participation in Community Rating System Program",
+                    "path": "rsh.1.2.1.4",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Incentives and Taxes",
+                "path": "rsh.1.2.1",
+                "metadata": null
+              },
+              {
+                "id": 446,
+                "children": [
+                  {
+                    "id": 447,
+                    "children": [],
+                    "number": 0,
+                    "title": "Conditional Rebuilding in Flood Plains ",
+                    "path": "rsh.1.2.2.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 448,
+                    "children": [],
+                    "number": 1,
+                    "title": "Building Codes",
+                    "path": "rsh.1.2.2.1",
+                    "metadata": null
+                  }
+                ],
+                "number": 2,
+                "title": "Construction Standards and Building Codes",
+                "path": "rsh.1.2.2",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Identify Local Ordinances for Resilient Housing",
+            "path": "rsh.1.2",
+            "metadata": null
+          },
+          {
+            "id": 449,
+            "children": [
+              {
+                "id": 450,
+                "children": [],
+                "number": 0,
+                "title": "Linking Tools to Vulnerable Areas",
+                "path": "rsh.1.3.0",
+                "metadata": null
+              },
+              {
+                "id": 451,
+                "children": [
+                  {
+                    "id": 452,
+                    "children": [],
+                    "number": 0,
+                    "title": "The Most Likely Scenario",
+                    "path": "rsh.1.3.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 453,
+                    "children": [],
+                    "number": 1,
+                    "title": "The Most Extreme Scenario",
+                    "path": "rsh.1.3.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 454,
+                    "children": [],
+                    "number": 2,
+                    "title": "Linking Tools to the Two Scenarios",
+                    "path": "rsh.1.3.1.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Linking Tools to \"Most Likely\" vs. \"Most Extreme\" Scenarios",
+                "path": "rsh.1.3.1",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Test Mitigation Strategies",
+            "path": "rsh.1.3",
+            "metadata": null
+          }
+        ],
+        "number": 1,
+        "title": "Mitigation Strategy Planning",
+        "path": "rsh.1",
+        "metadata": {
+          "blurb": "This module presents the use for and difficulties of housing resilience work. Reviewing the challenges of resilience work equips you to improve resilience more effectively. The module also covers the various mitigations strategies and funding mechanisms for resilience work. Mitigation strategies are policy tools, such as bans on construction in hazard-prone areas, to reduce and insure against risk. ",
+          "splashImage": "rsh_1_splash--691h.svg"
+        }
+      },
+      {
+        "id": 455,
+        "children": [
+          {
+            "id": 456,
+            "children": [
+              {
+                "id": 457,
+                "children": [],
+                "number": 0,
+                "title": "FEMA Mitigation Assistance",
+                "path": "rsh.2.1.0",
+                "metadata": null
+              },
+              {
+                "id": 458,
+                "children": [],
+                "number": 1,
+                "title": "FEMA Mitigation Insurance",
+                "path": "rsh.2.1.1",
+                "metadata": null
+              },
+              {
+                "id": 459,
+                "children": [],
+                "number": 2,
+                "title": "Other Federal Mitigation Programs",
+                "path": "rsh.2.1.2",
+                "metadata": null
+              },
+              {
+                "id": 460,
+                "children": [],
+                "number": 3,
+                "title": "Local Plan for Federal Programs ",
+                "path": "rsh.2.1.3",
+                "metadata": null
+              }
+            ],
+            "number": 1,
+            "title": "Identify Federal Funding Mechanisms",
+            "path": "rsh.2.1",
+            "metadata": null
+          },
+          {
+            "id": 461,
+            "children": [
+              {
+                "id": 462,
+                "children": [],
+                "number": 0,
+                "title": "STT Recovery Programs",
+                "path": "rsh.2.2.0",
+                "metadata": null
+              },
+              {
+                "id": 463,
+                "children": [],
+                "number": 1,
+                "title": "Local Plan for State Programs ",
+                "path": "rsh.2.2.1",
+                "metadata": null
+              }
+            ],
+            "number": 2,
+            "title": "Identify STT Funding Mechanisms",
+            "path": "rsh.2.2",
+            "metadata": null
+          },
+          {
+            "id": 464,
+            "children": [
+              {
+                "id": 465,
+                "children": [],
+                "number": 0,
+                "title": "Tailor Plan to Account for All Residents",
+                "path": "rsh.2.3.0",
+                "metadata": null
+              },
+              {
+                "id": 466,
+                "children": [
+                  {
+                    "id": 467,
+                    "children": [],
+                    "number": 0,
+                    "title": "Discrimination",
+                    "path": "rsh.2.3.1.0",
+                    "metadata": null
+                  },
+                  {
+                    "id": 468,
+                    "children": [],
+                    "number": 1,
+                    "title": "Coercion",
+                    "path": "rsh.2.3.1.1",
+                    "metadata": null
+                  },
+                  {
+                    "id": 469,
+                    "children": [],
+                    "number": 2,
+                    "title": "Bias",
+                    "path": "rsh.2.3.1.2",
+                    "metadata": null
+                  }
+                ],
+                "number": 1,
+                "title": "Monitor Program Delivery for Discrimination, Coercion, and Bias",
+                "path": "rsh.2.3.1",
+                "metadata": null
+              }
+            ],
+            "number": 3,
+            "title": "Ensure Equity in Mitigation Resilience",
+            "path": "rsh.2.3",
+            "metadata": null
+          },
+          {
+            "id": 470,
+            "children": [
+              {
+                "id": 471,
+                "children": [],
+                "number": 0,
+                "title": "Review Communication",
+                "path": "rsh.2.4.0",
+                "metadata": null
+              },
+              {
+                "id": 472,
+                "children": [],
+                "number": 1,
+                "title": "Inter-Agency Partners",
+                "path": "rsh.2.4.1",
+                "metadata": null
+              },
+              {
+                "id": 473,
+                "children": [],
+                "number": 2,
+                "title": "Residents",
+                "path": "rsh.2.4.2",
+                "metadata": null
+              },
+              {
+                "id": 474,
+                "children": [],
+                "number": 3,
+                "title": "Connect With Partners",
+                "path": "rsh.2.4.3",
+                "metadata": null
+              }
+            ],
+            "number": 4,
+            "title": "Identify Potential Planning Network Partners",
+            "path": "rsh.2.4",
+            "metadata": null
+          },
+          {
+            "id": 475,
+            "children": [
+              {
+                "id": 476,
+                "children": [],
+                "number": 0,
+                "title": "Recovery Outreach",
+                "path": "rsh.2.5.0",
+                "metadata": null
+              },
+              {
+                "id": 477,
+                "children": [],
+                "number": 1,
+                "title": "Resilience and Mitigation Outreach",
+                "path": "rsh.2.5.1",
+                "metadata": null
+              }
+            ],
+            "number": 5,
+            "title": "Evaluate and Implement Methods of Community Outreach",
+            "path": "rsh.2.5",
+            "metadata": null
+          }
+        ],
+        "number": 2,
+        "title": "Funding Resources",
+        "path": "rsh.2",
+        "metadata": {
+          "blurb": "This module will go through federal, state and other housing programs that provide mitigation assistance and establishes baseline feasibility for these programs in your locality. ",
+          "splashImage": "rsh_2_splash--hlw8.svg"
+        }
+      }
+    ],
+    "number": 4,
+    "title": "Resilient Housing",
+    "path": "rsh",
+    "metadata": {
+      "blurb": "This phase presents the strategies to achieve resilient homes and communities.",
+      "splashImage": "punta_santiago_raised_wood_home--29n7.jpg"
+    }
+  }
+]

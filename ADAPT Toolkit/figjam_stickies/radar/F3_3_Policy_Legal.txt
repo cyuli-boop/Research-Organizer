@@ -1,0 +1,12 @@
+FRAMEWORK 3 (CDRI Hybrid) | Dim 3 — Policy & Legal Framework
+
+✅ Have you analyzed how well your current local housing plan reflects your community's long-term housing vision?  [lhv.0.2 | Long-term Housing Vision > Identify Housing Priorities]
+❌ Have you identified concrete, tangible objectives to be completed that will accomplish each long-term housing goal?  [lhv.0.3 | Long-term Housing Vision > Identify Goals and Objectives]
+❌ Have you integrated your long-term housing goals and objectives into your community's current/active housing plans?  [lhv.0.4 | Long-term Housing Vision > Integrate Objectives into Existing Plans]
+❓ Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?  [pdh.4.1 | Post-disaster Housing > Generating and Modifying Ordinances]
+✅ Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?  [pdh.4.2 | Post-disaster Housing > Ordinances and Policies for Disaster Housing]
+✅ Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?  [pdh.4.3 | Post-disaster Housing > Ordinance Scenario Planning ]
+✅ Have you tested your permitting and inspections streamlining methods in scenario planning exercises?  [pdh.5.2 | Post-disaster Housing > Streamlining Your Permitting and Inspections Processes]
+✅ Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?  [pdh.5.3 | Post-disaster Housing > Implementing Streamlining Strategies]
+✅ Have you set a post-disaster rebuilding strategy for your community that considers both the relocation of development to safer areas and the implementation of new, disaster-resilient building standards?  [rsh.1.1 | Resilient Housing > Assess Four Cases for Rebuilding: Standards vs. Location]
+✅ To encourage safer rebuilding, has your community implemented incentives that include updated zoning requirements, tax rate adjustments, and construction standards?  [rsh.1.2 | Resilient Housing > Identify Local Ordinances for Resilient Housing]

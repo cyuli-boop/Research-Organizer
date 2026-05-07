@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADAPT Score Explorer — MIT Urban Risk Lab</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root {
+  --bg: #f2f3f5;
+  --surface: #ffffff;
+  --border: #d1d5db;
+  --border-light: #e5e7eb;
+  --primary: #1a3a5c;
+  --primary-light: #e8f0f7;
+  --primary-hover: #15304d;
+  --accent: #c41230;
+  --text: #111827;
+  --text-muted: #6b7280;
+  --text-light: #9ca3af;
+  --yes-bg: #1a3a5c;
+  --yes-text: #fff;
+  --no-bg: #c41230;
+  --no-text: #fff;
+  --warn-bg: #fef3c7;
+  --warn-border: #f59e0b;
+  --warn-text: #92400e;
+  --success-bg: #d1fae5;
+  --success-border: #10b981;
+  --success-text: #065f46;
+  --nascent: #ef4444;
+  --developing: #f59e0b;
+  --established: #22c55e;
+  --advanced: #1a3a5c;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; font-size: 14px; }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { cursor: pointer; font: inherit; }
+input, textarea { font: inherit; }
+
+/* ── Global header ── */
+#global-header {
+  background: var(--primary);
+  color: #fff;
+  padding: 12px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+#global-header .logo { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; }
+#global-header .tagline { font-size: 12px; opacity: 0.7; margin-top: 1px; }
+#global-header .hdr-right { display: flex; align-items: center; gap: 10px; font-size: 12px; }
+#config-badge { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); border-radius: 4px; padding: 3px 8px; display: none; }
+#config-badge.visible { display: block; }
+
+/* ── Screens ── */
+.screen { display: none; }
+.screen.active { display: block; }
+
+/* ── Warning banner ── */
+.default-banner {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-text);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.default-banner.hidden { display: none; }
+.default-banner svg { flex-shrink: 0; margin-top: 1px; }
+
+/* ── Container ── */
+.container { max-width: 960px; margin: 0 auto; padding: 28px 24px; }
+.container-wide { max-width: 1160px; margin: 0 auto; padding: 28px 24px; }
+
+/* ── Landing screen ── */
+.landing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 24px; }
+.landing-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; }
+.landing-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+.landing-card p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+.landing-start { grid-column: 1/-1; background: var(--primary); color: #fff; border-radius: var(--radius-lg); padding: 28px 32px; display: flex; align-items: center; justify-content: space-between; }
+.landing-start h2 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+.landing-start p { font-size: 13px; opacity: 0.8; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: var(--radius); border: none; font-size: 13px; font-weight: 500; transition: background 0.15s, opacity 0.15s; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-white { background: #fff; color: var(--primary); }
+.btn-white:hover { background: #f0f4f8; }
+.btn-outline { background: transparent; color: var(--primary); border: 1px solid var(--border); }
+.btn-outline:hover { background: var(--primary-light); }
+.btn-ghost { background: transparent; color: var(--text-muted); border: 1px solid var(--border); }
+.btn-ghost:hover { background: var(--bg); }
+.btn-danger { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+.btn-danger:hover { background: #fecaca; }
+.btn-sm { padding: 6px 12px; font-size: 12px; }
+.btn-lg { padding: 12px 24px; font-size: 15px; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn-group { display: flex; gap: 8px; }
+
+/* ── Progress bar ── */
+.progress-wrap { background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 32px; }
+.progress-info { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-muted); margin-bottom: 7px; }
+.progress-track { height: 5px; background: var(--border-light); border-radius: 99px; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--primary); border-radius: 99px; transition: width 0.4s ease; }
+
+/* ── Quiz ── */
+.quiz-inner { max-width: 720px; margin: 0 auto; padding: 28px 24px; }
+.quiz-section-header { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); padding: 6px 0 14px; border-bottom: 1px solid var(--border-light); margin-bottom: 0; }
+.quiz-section-header span { display: inline-block; background: var(--primary); color: #fff; border-radius: 3px; padding: 2px 7px; font-size: 10px; margin-right: 6px; }
+.question-row { display: flex; align-items: flex-start; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--border-light); }
+.question-row:last-child { border-bottom: none; }
+.question-num { font-size: 11px; color: var(--text-light); min-width: 24px; margin-top: 3px; }
+.question-body { flex: 1; }
+.question-text { font-size: 14px; line-height: 1.6; color: var(--text); margin-bottom: 10px; }
+.question-step { font-size: 11px; color: var(--text-muted); }
+.toggle-wrap { display: flex; gap: 6px; }
+.toggle-btn { padding: 7px 20px; border-radius: 20px; border: 1.5px solid var(--border); background: transparent; font-size: 13px; font-weight: 500; color: var(--text-muted); transition: all 0.13s; }
+.toggle-btn:hover { border-color: var(--primary); color: var(--primary); }
+.toggle-btn.yes.active { background: var(--yes-bg); border-color: var(--yes-bg); color: var(--yes-text); }
+.toggle-btn.no.active { background: var(--no-bg); border-color: var(--no-bg); color: var(--no-text); }
+.quiz-nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0 0; }
+.quiz-section-label { font-weight: 600; font-size: 16px; }
+.quiz-section-sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+/* Completion screen */
+.completion-card { max-width: 520px; margin: 60px auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 40px; text-align: center; }
+.completion-card .check-icon { font-size: 40px; margin-bottom: 16px; }
+.completion-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+.completion-card p { font-size: 14px; color: var(--text-muted); line-height: 1.7; margin-bottom: 24px; }
+.answer-summary { display: flex; gap: 20px; justify-content: center; margin-bottom: 28px; }
+.answer-pill { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 18px; font-size: 13px; }
+.answer-pill strong { font-size: 22px; display: block; }
+.answer-pill.yes-pill strong { color: var(--yes-bg); }
+.answer-pill.no-pill strong { color: var(--no-bg); }
+.answer-pill.skip-pill strong { color: var(--text-muted); }
+
+/* ── Configurator ── */
+.config-inner { max-width: 820px; margin: 0 auto; padding: 28px 24px; }
+.combo-header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.combo-name-field { font-size: 20px; font-weight: 700; border: none; background: transparent; padding: 4px 8px; border-radius: 4px; outline: none; cursor: pointer; transition: background 0.1s; min-width: 120px; }
+.combo-name-field:hover, .combo-name-field:focus { background: var(--primary-light); }
+.layer-section { margin-bottom: 28px; }
+.layer-title { font-size: 12px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px; }
+.layer-desc { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+.option-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.option-cards.two-col { grid-template-columns: 1fr 1fr; }
+.option-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius-lg); padding: 14px 16px; cursor: pointer; transition: border-color 0.13s, background 0.13s; position: relative; }
+.option-card:hover { border-color: var(--primary); background: var(--primary-light); }
+.option-card.selected { border-color: var(--primary); background: var(--primary-light); }
+.option-card.selected::after { content: '✓'; position: absolute; top: 10px; right: 12px; color: var(--primary); font-weight: 700; font-size: 14px; }
+.option-card h4 { font-size: 13px; font-weight: 600; margin-bottom: 4px; padding-right: 18px; }
+.option-card .card-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; margin-bottom: 6px; }
+.option-card .card-dims { font-size: 11px; color: var(--primary); font-weight: 500; margin-bottom: 4px; }
+.option-card .card-cite { font-size: 10px; color: var(--text-light); font-style: italic; }
+
+/* AHP modal */
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 200; align-items: center; justify-content: center; }
+.modal-overlay.open { display: flex; }
+.modal-box { background: var(--surface); border-radius: var(--radius-lg); padding: 28px; max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; box-shadow: var(--shadow-md); }
+.modal-box h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+.modal-box p { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; line-height: 1.6; }
+.ahp-table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 12px; }
+.ahp-table th, .ahp-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
+.ahp-table th { background: var(--bg); font-weight: 600; }
+.ahp-table td.diag { background: var(--border-light); color: var(--text-muted); font-weight: 600; }
+.ahp-table input { width: 52px; border: none; background: transparent; text-align: center; font: inherit; outline: none; }
+.ahp-table input:focus { background: var(--primary-light); border-radius: 3px; }
+.cr-result { font-size: 12px; padding: 8px 12px; border-radius: var(--radius); margin-bottom: 12px; }
+.cr-ok { background: var(--success-bg); color: var(--success-text); border: 1px solid var(--success-border); }
+.cr-bad { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+.cr-neutral { background: var(--bg); color: var(--text-muted); border: 1px solid var(--border); }
+
+/* SVI input */
+.svi-input-wrap { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.svi-input-wrap input[type=number] { width: 90px; border: 1.5px solid var(--border); border-radius: var(--radius); padding: 8px 10px; font-size: 14px; }
+.svi-input-wrap input[type=range] { flex: 1; }
+.svi-val { font-size: 14px; font-weight: 600; color: var(--primary); min-width: 32px; }
+
+/* Assumptions panel */
+.assumptions-panel { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-top: 20px; }
+.assumptions-panel summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--text-muted); }
+.assumptions-panel summary:hover { color: var(--text); }
+.assumptions-content { margin-top: 12px; font-size: 12px; line-height: 1.7; color: var(--text-muted); }
+.assumptions-content table { width: 100%; border-collapse: collapse; }
+.assumptions-content th, .assumptions-content td { border: 1px solid var(--border); padding: 5px 8px; text-align: left; }
+.assumptions-content th { background: var(--surface); font-weight: 600; }
+
+/* Calculate button area */
+.calc-area { border-top: 1px solid var(--border); padding-top: 20px; margin-top: 4px; display: flex; align-items: center; gap: 12px; }
+.calc-area .hint { font-size: 12px; color: var(--text-muted); }
+
+/* ── Comparison ── */
+.comparison-topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.comparison-topbar h2 { font-size: 18px; font-weight: 700; }
+.combo-grid { display: grid; gap: 16px; }
+.combo-grid.one { grid-template-columns: 1fr; max-width: 600px; }
+.combo-grid.two { grid-template-columns: 1fr 1fr; }
+.combo-grid.three { grid-template-columns: 1fr 1fr 1fr; }
+.combo-grid.four { grid-template-columns: 1fr 1fr; }
+.combo-grid.five { grid-template-columns: 1fr 1fr; }
+.combo-panel { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.combo-panel-header { padding: 14px 16px; border-bottom: 1px solid var(--border-light); display: flex; align-items: center; justify-content: space-between; }
+.combo-panel-header h3 { font-size: 14px; font-weight: 700; }
+.combo-panel-header .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.tag { font-size: 10px; padding: 2px 7px; border-radius: 99px; background: var(--bg); border: 1px solid var(--border); color: var(--text-muted); white-space: nowrap; }
+.combo-panel-body { padding: 16px; }
+.combo-panel-actions { display: flex; gap: 6px; }
+
+/* Index display */
+.index-display { text-align: center; padding: 16px 0; }
+.index-value { font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.index-band { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 10px; border-radius: 99px; margin-top: 8px; }
+.band-nascent { background: #fee2e2; color: #991b1b; }
+.band-developing { background: #fef3c7; color: #92400e; }
+.band-established { background: #d1fae5; color: #065f46; }
+.band-advanced { background: var(--primary-light); color: var(--primary); }
+
+/* Dimension bars */
+.dim-bars { margin-top: 14px; }
+.dim-bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
+.dim-bar-label { font-size: 11px; color: var(--text-muted); min-width: 120px; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dim-bar-track { flex: 1; height: 8px; background: var(--border-light); border-radius: 99px; overflow: hidden; }
+.dim-bar-fill { height: 100%; border-radius: 99px; transition: width 0.5s ease; }
+.dim-bar-pct { font-size: 11px; color: var(--text-muted); min-width: 34px; }
+
+/* Radar chart */
+.radar-wrap { position: relative; }
+
+/* Overlay comparison */
+.comparison-overlay-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; margin-top: 20px; }
+.comparison-overlay-panel h3 { font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+.overlay-legend { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.legend-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+
+/* Add combo button */
+.add-combo-wrap { margin-top: 16px; }
+
+/* Excluded questions note */
+.excluded-note { font-size: 12px; color: var(--warn-text); background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: var(--radius); padding: 8px 12px; margin-top: 10px; }
+
+/* ── Misc ── */
+.divider { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+.label { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+.text-muted { color: var(--text-muted); }
+.text-sm { font-size: 12px; }
+.gap-8 { gap: 8px; }
+.flex { display: flex; }
+.flex-col { display: flex; flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.mt-4 { margin-top: 4px; }
+.mt-8 { margin-top: 8px; }
+.mt-12 { margin-top: 12px; }
+.mt-20 { margin-top: 20px; }
+.mb-8 { margin-bottom: 8px; }
+
+/* ── Print ── */
+@media print {
+  #global-header, .comparison-topbar .btn-group, .add-combo-wrap, .combo-panel-actions, #screen-comparison > .container-wide > .comparison-topbar .btn-group { display: none !important; }
+  body { background: white; }
+  .combo-grid { grid-template-columns: 1fr 1fr !important; }
+  .combo-panel { break-inside: avoid; border: 1px solid #ccc; }
+  .comparison-overlay-panel { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- ─── Global header ─────────────────────────────────────────────────────── -->
+<div id="global-header">
+  <div>
+    <div class="logo">ADAPT Score Explorer</div>
+    <div class="tagline">MIT Urban Risk Lab — Preparedness Scoring Research Tool</div>
+  </div>
+  <div class="hdr-right">
+    <div id="config-badge">📂 <span id="config-badge-text"></span></div>
+    <button class="btn btn-white btn-sm" id="hdr-load-session-btn" onclick="triggerLoadSession()" style="display:none">Load session</button>
+  </div>
+</div>
+
+<!-- ─── Landing screen ─────────────────────────────────────────────────────── -->
+<div id="screen-landing" class="screen active">
+  <div class="container">
+    <div style="margin-top:16px; margin-bottom:4px;">
+      <p class="text-muted text-sm">This tool lets you apply different scoring frameworks to the 58 ADAPT preparedness check-in questions and compare the results side by side. Answer the questions once, then build multiple scoring combinations to explore how methodology choices affect the measured outcome.</p>
+    </div>
+
+    <div id="landing-default-banner" class="default-banner" style="margin-top:16px;">
+      <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 5zm0 9a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"/></svg>
+      Using default assumptions — load a Research Organizer snapshot to use your lab's custom dimension mappings, tier assignments, and SVI tags.
+    </div>
+
+    <div class="landing-grid">
+      <div class="landing-start">
+        <div>
+          <h2>Start a new assessment</h2>
+          <p>Answer all 58 check-in questions, then build scoring combinations to explore different methodological choices.</p>
+        </div>
+        <button class="btn btn-white btn-lg" onclick="startNewQuiz()">Begin →</button>
+      </div>
+
+      <div class="landing-card">
+        <h3>📂 Load previous session</h3>
+        <p>Pick up where a colleague left off. Load a session JSON exported from this tool to restore all answers and scoring combinations.</p>
+        <div style="margin-top:14px;">
+          <label class="btn btn-outline btn-sm" style="cursor:pointer">
+            Choose file <input type="file" accept=".json" style="display:none" onchange="handleLoadSession(event)">
+          </label>
+        </div>
+      </div>
+
+      <div class="landing-card">
+        <h3>⚙️ Load Research Organizer config</h3>
+        <p>Load a snapshot from the ADAPT Research Organizer to use your lab's custom dimension mappings and flagged questions. Dimension mappings will replace built-in defaults.</p>
+        <div style="margin-top:14px;">
+          <label class="btn btn-outline btn-sm" style="cursor:pointer">
+            Choose snapshot <input type="file" accept=".json" style="display:none" onchange="handleLoadConfig(event)">
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── Quiz screen ────────────────────────────────────────────────────────── -->
+<div id="screen-quiz" class="screen">
+  <div class="progress-wrap">
+    <div class="progress-info">
+      <span id="quiz-progress-label">Question 1 of 58</span>
+      <span id="quiz-answered-label">0 answered</span>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="quiz-progress-fill" style="width:0%"></div></div>
+  </div>
+  <div class="quiz-inner" id="quiz-body"></div>
+</div>
+
+<!-- ─── Configurator screen ───────────────────────────────────────────────── -->
+<div id="screen-configurator" class="screen">
+  <div class="config-inner" id="config-body"></div>
+</div>
+
+<!-- ─── Comparison screen ─────────────────────────────────────────────────── -->
+<div id="screen-comparison" class="screen">
+  <div class="container-wide" id="comparison-body"></div>
+</div>
+
+<!-- ─── AHP Modal ─────────────────────────────────────────────────────────── -->
+<div class="modal-overlay" id="modal-ahp">
+  <div class="modal-box">
+    <h3>AHP Pairwise Comparison</h3>
+    <p>Rate each row dimension relative to each column dimension using Saaty's 1–9 scale: <strong>1</strong> = equally important, <strong>3</strong> = moderately more, <strong>5</strong> = strongly more, <strong>7</strong> = very strongly more, <strong>9</strong> = extremely more important. Reciprocals are filled automatically. Aim for a Consistency Ratio (CR) below 0.10.</p>
+    <p class="text-sm text-muted" style="margin-bottom:12px;">Cite: Saaty 1980 — <em>The Analytic Hierarchy Process</em></p>
+    <div id="ahp-matrix-container"></div>
+    <div id="ahp-cr-result" class="cr-result cr-neutral" style="display:none"></div>
+    <div id="ahp-weights-display" style="display:none; margin-bottom:14px; font-size:12px; color:var(--text-muted);"></div>
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="applyAHP()">Apply weights</button>
+      <button class="btn btn-ghost" onclick="closeAHP()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SVI Modal ─────────────────────────────────────────────────────────── -->
+<div class="modal-overlay" id="modal-svi">
+  <div class="modal-box">
+    <h3>Social Vulnerability Index (SVI)</h3>
+    <p>Enter the CDC SVI composite score for your municipality (0 = least vulnerable, 1 = most vulnerable). Questions tagged as SVI-sensitive will receive an upweighted multiplier of <code>1 + 0.5 × SVI</code>, reflecting their outsized importance in high-vulnerability contexts.</p>
+    <p class="text-sm text-muted" style="margin-bottom:14px;">Cite: Flanagan et al. 2011 — <em>A Social Vulnerability Index for Disaster Management</em></p>
+    <div class="svi-input-wrap">
+      <input type="number" id="svi-number-input" min="0" max="1" step="0.01" value="0.5" oninput="syncSVI('number')">
+      <input type="range" id="svi-range-input" min="0" max="1" step="0.01" value="0.5" oninput="syncSVI('range')">
+      <span class="svi-val" id="svi-display">0.50</span>
+    </div>
+    <p class="text-sm text-muted" style="margin-bottom:16px;">SVI-sensitive questions in this tool: outreach, equity, discrimination prevention, vulnerability mapping. (<span id="svi-count">—</span> questions)</p>
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="applySVI()">Apply</button>
+      <button class="btn btn-ghost" onclick="closeSVI()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+
+// ─────────────────────────────────────────────────────────────────────────────
+// DATA — 58 questions, exact text from source files
+// ─────────────────────────────────────────────────────────────────────────────
+const QUESTIONS = [
+  // Getting Started (5)
+  {id:'gst.2.1', num:1,  module:'Getting Started',          step:'Form Your Core Planning Team',                                  text:'Do you have a core planning team that handles housing preparation and response for disasters?'},
+  {id:'gst.2.2', num:2,  module:'Getting Started',          step:'Document Roles and Responsibilities for the Core Planning Team', text:'Does each member of your core disaster housing planning team have clear roles and responsibilities?'},
+  {id:'gst.3.1', num:3,  module:'Getting Started',          step:'Form Your Collaborative Planning Team',                         text:'Have you ensured that your broader committee that informs the disaster housing planning process is representative of your entire community, including STT, local government, private, and nonprofit partners?'},
+  {id:'gst.3.2', num:4,  module:'Getting Started',          step:'Document Roles and Responsibilities',                           text:'Does each member of your broader committee have clear roles and responsibilities that pertain to disaster housing planning and recovery?'},
+  {id:'gst.3.3', num:5,  module:'Getting Started',          step:'Set Up Meetings and Agreements',                                text:'Have you established formal agreements to clarify each member\'s roles, capabilities, and gaps in supporting recovery and mitigation efforts?'},
+  // Long-term Housing Vision (7)
+  {id:'lhv.1.2', num:6,  module:'Long-term Housing Vision', step:'Assess Previous Outreach Effectiveness',                        text:'Have you assessed the effectiveness of previous community outreach?'},
+  {id:'lhv.1.3', num:7,  module:'Long-term Housing Vision', step:'Match Outreach Methods to Stakeholders',                        text:'Have you assessed which outreach methods work best for each stakeholder in your community?'},
+  {id:'lhv.0.2', num:8,  module:'Long-term Housing Vision', step:'Identify Housing Priorities',                                   text:'Have you analyzed how well your current local housing plan reflects your community\'s long-term housing vision?'},
+  {id:'lhv.0.3', num:9,  module:'Long-term Housing Vision', step:'Identify Goals and Objectives',                                 text:'Have you identified concrete, tangible objectives to be completed that will accomplish each long-term housing goal?'},
+  {id:'lhv.0.4', num:10, module:'Long-term Housing Vision', step:'Integrate Objectives into Existing Plans',                      text:'Have you integrated your long-term housing goals and objectives into your community\'s current/active housing plans?'},
+  {id:'lhv.1.4', num:11, module:'Long-term Housing Vision', step:'Draft Outreach Materials',                                      text:'Have you drafted community outreach materials regarding your long-term housing vision and goals?'},
+  {id:'lhv.1.5', num:12, module:'Long-term Housing Vision', step:'Begin Outreach',                                                text:'Have you already begun community outreach regarding your long-term housing vision and goals?'},
+  // Situational Mapping (5)
+  {id:'smp.0.1', num:13, module:'Situational Mapping',      step:'Introduction to Mapping Disaster Risk',                         text:'Have you used mapping tools (e.g., GIS, HAZUS, RAPT, etc.) before?'},
+  {id:'smp.0.2', num:14, module:'Situational Mapping',      step:'Map Hazards',                                                   text:'Have you mapped the hazards in your community?'},
+  {id:'smp.0.3', num:15, module:'Situational Mapping',      step:'Map Vulnerability',                                             text:'Have you mapped the vulnerabilities in your community?'},
+  {id:'smp.0.4', num:16, module:'Situational Mapping',      step:'Map Risk',                                                      text:'Have you mapped the risks in your community?'},
+  {id:'smp.2',   num:17, module:'Situational Mapping',      step:'Identify Partners and Plan Outreach',                           text:'Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?'},
+  // Post-disaster Housing (31)
+  {id:'pdh.0.1', num:18, module:'Post-disaster Housing',    step:'Set Recovery Goals and Objectives',                             text:'Have you set housing recovery objectives for each part of the recovery timeline?'},
+  {id:'pdh.0.2', num:19, module:'Post-disaster Housing',    step:'Recovery Scenarios',                                            text:'Have you tested your housing priorities in the context of the most likely and most extreme scenario?'},
+  {id:'pdh.0.3', num:20, module:'Post-disaster Housing',    step:'Ratify Your Goals and Objectives',                              text:'Have you created and formalized a recovery sequence of delivery?'},
+  {id:'pdh.1.2', num:21, module:'Post-disaster Housing',    step:'Federal Assistance',                                            text:'Have you assessed existing federal grey-skies and blue skies housing programs?'},
+  {id:'pdh.1.3', num:22, module:'Post-disaster Housing',    step:'STT Assistance',                                                text:'Have you assessed the existing state, tribe, and territory roles in housing programs?'},
+  {id:'pdh.1.4', num:23, module:'Post-disaster Housing',    step:'Local Assistance',                                              text:'Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?'},
+  {id:'pdh.1.5', num:24, module:'Post-disaster Housing',    step:'Disaster Housing Program Plan',                                 text:'Have you determined which members of your team are responsible for each program?'},
+  {id:'pdh.2.2', num:25, module:'Post-disaster Housing',    step:'Assessing Past Experience',                                     text:'Have you assessed previous instances of disaster declarations in your community with the goal of improving the process?'},
+  {id:'pdh.2.3', num:26, module:'Post-disaster Housing',    step:'Assemble a Damage Assessment Team',                             text:'Do you have a damage assessment team?'},
+  {id:'pdh.2.4', num:27, module:'Post-disaster Housing',    step:'Training and Implementation',                                   text:'Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?'},
+  {id:'pdh.3.1', num:28, module:'Post-disaster Housing',    step:'Assess Existing Housing Stock and Past Experience',             text:'Have you assessed previous experience with sheltering and temporary housing in your community with the goal of improving the process?'},
+  {id:'pdh.3.2', num:29, module:'Post-disaster Housing',    step:'Collect Databases for Temporary Housing',                       text:'Do you have internal and/or external databases for sheltering and temporary housing?'},
+  {id:'pdh.3.3', num:30, module:'Post-disaster Housing',    step:'Map Sheltering and Temporary Housing',                          text:'Have you mapped your sheltering and temporary housing options?'},
+  {id:'pdh.3.4', num:31, module:'Post-disaster Housing',    step:'Identify Direct Temporary Housing Options',                     text:'Has your team assessed the temporary direct housing options?'},
+  {id:'pdh.3.5', num:32, module:'Post-disaster Housing',    step:'Scenario Planning',                                             text:'Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?'},
+  {id:'pdh.3.6', num:33, module:'Post-disaster Housing',    step:'Connecting with Partners: Agreements and Contracts',            text:'Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?'},
+  {id:'pdh.4.1', num:34, module:'Post-disaster Housing',    step:'Generating and Modifying Ordinances',                           text:'Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?'},
+  {id:'pdh.4.2', num:35, module:'Post-disaster Housing',    step:'Ordinances and Policies for Disaster Housing',                  text:'Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?'},
+  {id:'pdh.4.3', num:36, module:'Post-disaster Housing',    step:'Ordinance Scenario Planning',                                   text:'Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?'},
+  {id:'pdh.5.1', num:37, module:'Post-disaster Housing',    step:'Understanding Permitting and Inspection Processes',              text:'Is your community\'s permitting and inspections process laid out such that it is clear and comprehensible to your planning team(s)?'},
+  {id:'pdh.5.2', num:38, module:'Post-disaster Housing',    step:'Streamlining Your Permitting and Inspections Processes',         text:'Have you tested your permitting and inspections streamlining methods in scenario planning exercises?'},
+  {id:'pdh.5.3', num:39, module:'Post-disaster Housing',    step:'Implementing Streamlining Strategies',                          text:'Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?'},
+  {id:'pdh.6.2', num:40, module:'Post-disaster Housing',    step:'Assessing Existing Construction Capacity',                      text:'Have you assessed your community\'s existing construction capacity with the goal of determining efficacy in a disaster scenario?'},
+  {id:'pdh.6.3', num:41, module:'Post-disaster Housing',    step:'Construction Ordinances and Policies',                          text:'Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?'},
+  {id:'pdh.6.4', num:42, module:'Post-disaster Housing',    step:'Identify and Connect with Partners',                            text:'Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community\'s construction capacity?'},
+  {id:'pdh.7.1', num:43, module:'Post-disaster Housing',    step:'Tailor Plan to All Residents',                                  text:'Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?'},
+  {id:'pdh.7.2', num:44, module:'Post-disaster Housing',    step:'Monitor Program Delivery for Discrimination',                   text:'Does your plan have specific measures to prevent housing discrimination?'},
+  {id:'pdh.7.3', num:45, module:'Post-disaster Housing',    step:'Identify and Connect with Partners',                            text:'Have you connected with community partners for feedback on the inclusivity and equity of your plan?'},
+  {id:'pdh.8.2', num:46, module:'Post-disaster Housing',    step:'Sheltering & Transitional Housing',                             text:'Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community\'s housing recovery process?'},
+  {id:'pdh.8.3', num:47, module:'Post-disaster Housing',    step:'Temporary Housing',                                             text:'Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community\'s housing recovery process?'},
+  {id:'pdh.8.4', num:48, module:'Post-disaster Housing',    step:'Permanent Housing',                                             text:'Have you compared and prioritized state and federal programs for permanent housing based on how difficult they would be to implement and how much impact they would have in your community\'s housing recovery process?'},
+  // Resilient Housing (10)
+  {id:'rsh.0.2', num:49, module:'Resilient Housing',        step:'Set Resilience Goals and Objectives',                           text:'Have you identified housing resilience goals and objectives for your community?'},
+  {id:'rsh.0.3', num:50, module:'Resilient Housing',        step:'Resilience Objectives: Scenario Planning',                      text:'Have you tested your resilience goals and objectives in scenario planning exercises?'},
+  {id:'rsh.1.1', num:51, module:'Resilient Housing',        step:'Assess Four Cases for Rebuilding: Standards vs. Location',      text:'Have you set a post-disaster rebuilding strategy for your community that considers both the relocation of development to safer areas and the implementation of new, disaster-resilient building standards?'},
+  {id:'rsh.1.2', num:52, module:'Resilient Housing',        step:'Identify Local Ordinances for Resilient Housing',               text:'To encourage safer rebuilding, has your community implemented incentives that include updated zoning requirements, tax rate adjustments, and construction standards?'},
+  {id:'rsh.1.3', num:53, module:'Resilient Housing',        step:'Test Mitigation Strategies',                                    text:'Have you tested your housing resilience measures using both likely and extreme disaster scenarios?'},
+  {id:'rsh.2.1', num:54, module:'Resilient Housing',        step:'Identify Federal Funding Mechanisms',                           text:'Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?'},
+  {id:'rsh.2.2', num:55, module:'Resilient Housing',        step:'Identify STT Funding Mechanisms',                               text:'Have you identified, assessed, and planned for STT funding opportunities aimed at building housing resilience in your community?'},
+  {id:'rsh.2.3', num:56, module:'Resilient Housing',        step:'Ensure Equity in Mitigation Resilience',                        text:'Have you reviewed the equity of your housing resilience plans, specifically addressing potential sources of discrimination, coercion, and bias?'},
+  {id:'rsh.2.4', num:57, module:'Resilient Housing',        step:'Identify Potential Planning Network Partners',                  text:'Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?'},
+  {id:'rsh.2.5', num:58, module:'Resilient Housing',        step:'Evaluate and Implement Methods of Community Outreach',          text:'Have you begun outreach to engage the public around your community\'s progress towards its resilient housing goals?'},
+];
+
+const Q_BY_ID = {};
+QUESTIONS.forEach(q => { Q_BY_ID[q.id] = q; });
+
+const SECTIONS = [
+  {name:'Getting Started',          count:5},
+  {name:'Long-term Housing Vision', count:7},
+  {name:'Situational Mapping',      count:5},
+  {name:'Post-disaster Housing',    count:31},
+  {name:'Resilient Housing',        count:10},
+];
+
+// Build section start indices
+let _s = 0;
+SECTIONS.forEach(sec => { sec.startIdx = _s; _s += sec.count; });
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FRAMEWORK DEFINITIONS
+// ─────────────────────────────────────────────────────────────────────────────
+const FRAMEWORK_DEFS = {
+  sendai: {
+    id: 'sendai', label: 'Sendai Framework',
+    sub: '4 priorities · UNDRR 2015–2030',
+    desc: 'Maps questions to the four Sendai Framework priorities for DRR. Internationally validated and used for cross-country comparison.',
+    cite: 'UNDRR Sendai Framework for Disaster Risk Reduction 2015–2030',
+    dims: [
+      {id:'P1', name:'Understand Risk'},
+      {id:'P2', name:'Strengthen Governance'},
+      {id:'P3', name:'Invest in DRR'},
+      {id:'P4', name:'Preparedness & Recovery'},
+    ]
+  },
+  berke: {
+    id: 'berke', label: 'Berke et al.',
+    sub: '5 dimensions · Plan quality lens',
+    desc: 'Evaluates plan quality along five canonical dimensions from Berke & Godschalk\'s framework for assessing local hazard mitigation plans.',
+    cite: 'Berke & Godschalk 2009; Berke et al. 2015/2019',
+    dims: [
+      {id:'B1', name:'Goals'},
+      {id:'B2', name:'Fact Base'},
+      {id:'B3', name:'Policies'},
+      {id:'B4', name:'Implementation'},
+      {id:'B5', name:'Monitoring & Coordination'},
+    ]
+  },
+  cdri: {
+    id: 'cdri', label: 'CDRI Hybrid',
+    sub: '5 dimensions · Cross-sectoral',
+    desc: 'Cross-sectoral resilience framework covering physical, social, economic, institutional, and natural capital dimensions.',
+    cite: 'Coalition for Disaster Resilient Infrastructure (CDRI) 2014',
+    dims: [
+      {id:'C1', name:'Physical'},
+      {id:'C2', name:'Social'},
+      {id:'C3', name:'Economic'},
+      {id:'C4', name:'Institutional'},
+      {id:'C5', name:'Natural'},
+    ]
+  },
+  fema: {
+    id: 'fema', label: 'FEMA THIRA',
+    sub: '5 dimensions · Disaster-cycle',
+    desc: 'Organizes questions along the five mission areas of the disaster cycle: Prevention, Protection, Mitigation, Response, and Recovery.',
+    cite: 'FEMA Threat and Hazard Identification and Risk Assessment (THIRA/STRA) methodology',
+    dims: [
+      {id:'F1', name:'Prevention'},
+      {id:'F2', name:'Protection'},
+      {id:'F3', name:'Mitigation'},
+      {id:'F4', name:'Response'},
+      {id:'F5', name:'Recovery'},
+    ]
+  },
+  bric: {
+    id: 'bric', label: 'BRIC',
+    sub: '6 dimensions · Empirically validated',
+    desc: 'The Baseline Resilience Indicators for Communities framework, the most empirically validated resilience index tied to actual disaster outcomes.',
+    cite: 'Cutter et al. 2010 — Baseline Resilience Indicators for Communities',
+    dims: [
+      {id:'R1', name:'Social'},
+      {id:'R2', name:'Economic'},
+      {id:'R3', name:'Community Capital'},
+      {id:'R4', name:'Institutional'},
+      {id:'R5', name:'Infrastructure'},
+      {id:'R6', name:'Environmental'},
+    ]
+  }
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// DEFAULT DIMENSION MAPPINGS (from source files for Sendai; canonical for others)
+// ─────────────────────────────────────────────────────────────────────────────
+const DEFAULT_MAPPINGS = {
+  sendai: {
+    P1: ['smp.0.1','smp.0.2','smp.0.3','smp.0.4','smp.2','pdh.2.2','pdh.3.1','pdh.6.2'],
+    P2: ['gst.2.1','gst.2.2','gst.3.1','gst.3.2','gst.3.3','pdh.1.5','pdh.5.1'],
+    P3: ['lhv.0.2','lhv.0.3','lhv.0.4','rsh.0.2','rsh.0.3','rsh.1.1','rsh.1.2','rsh.1.3','rsh.2.1','rsh.2.2','rsh.2.3','rsh.2.4'],
+    P4: ['lhv.1.2','lhv.1.3','lhv.1.4','lhv.1.5','pdh.0.1','pdh.0.2','pdh.0.3','pdh.1.2','pdh.1.3','pdh.1.4','pdh.2.3','pdh.2.4','pdh.3.2','pdh.3.3','pdh.3.4','pdh.3.5','pdh.3.6','pdh.4.1','pdh.4.2','pdh.4.3','pdh.5.2','pdh.5.3','pdh.6.3','pdh.6.4','pdh.7.1','pdh.7.2','pdh.7.3','pdh.8.2','pdh.8.3','pdh.8.4','rsh.2.5'],
+  },
+  berke: {
+    B1: ['lhv.0.2','lhv.0.3','lhv.0.4','pdh.0.1','pdh.0.3','rsh.0.2'],
+    B2: ['smp.0.1','smp.0.2','smp.0.3','smp.0.4','smp.2','pdh.2.2','pdh.3.1','pdh.6.2','pdh.0.2'],
+    B3: ['pdh.4.1','pdh.4.2','pdh.4.3','pdh.6.3','rsh.1.1','rsh.1.2','pdh.5.1'],
+    B4: ['gst.2.1','gst.2.2','gst.3.1','gst.3.2','gst.3.3','pdh.1.2','pdh.1.3','pdh.1.4','pdh.1.5','pdh.2.3','pdh.2.4','pdh.3.2','pdh.3.3','pdh.3.4','pdh.3.5','pdh.3.6','pdh.5.2','pdh.5.3','pdh.6.4','pdh.8.2','pdh.8.3','pdh.8.4','rsh.2.1','rsh.2.2'],
+    B5: ['lhv.1.2','lhv.1.3','lhv.1.4','lhv.1.5','pdh.7.1','pdh.7.2','pdh.7.3','rsh.0.3','rsh.1.3','rsh.2.3','rsh.2.4','rsh.2.5'],
+  },
+  cdri: {
+    C1: ['pdh.3.1','pdh.3.2','pdh.3.3','pdh.3.4','pdh.3.5','pdh.5.1','pdh.5.2','pdh.5.3','pdh.6.2','pdh.6.4'],
+    C2: ['lhv.1.2','lhv.1.3','lhv.1.4','lhv.1.5','pdh.7.1','pdh.7.2','pdh.7.3','rsh.2.3','rsh.2.5','smp.2'],
+    C3: ['pdh.1.2','pdh.1.3','pdh.1.4','pdh.8.2','pdh.8.3','pdh.8.4','rsh.2.1','rsh.2.2','pdh.6.3'],
+    C4: ['gst.2.1','gst.2.2','gst.3.1','gst.3.2','gst.3.3','pdh.0.1','pdh.0.2','pdh.0.3','pdh.1.5','pdh.2.2','pdh.2.3','pdh.2.4','pdh.4.1','pdh.4.2','pdh.4.3','pdh.3.6','rsh.2.4'],
+    C5: ['smp.0.1','smp.0.2','smp.0.3','smp.0.4','lhv.0.2','lhv.0.3','lhv.0.4','rsh.0.2','rsh.0.3','rsh.1.1','rsh.1.2','rsh.1.3'],
+  },
+  fema: {
+    F1: ['smp.0.1','smp.0.2','smp.0.3','smp.0.4','lhv.0.2','lhv.0.3','lhv.0.4','smp.2'],
+    F2: ['gst.2.1','gst.2.2','gst.3.1','gst.3.2','gst.3.3','pdh.2.2','pdh.2.3','pdh.2.4','pdh.1.5'],
+    F3: ['rsh.0.2','rsh.0.3','rsh.1.1','rsh.1.2','rsh.1.3','rsh.2.1','rsh.2.2','pdh.4.1','pdh.4.2','pdh.4.3','pdh.6.3','lhv.1.2','lhv.1.3'],
+    F4: ['pdh.0.1','pdh.0.2','pdh.0.3','pdh.1.2','pdh.1.3','pdh.1.4','pdh.3.1','pdh.3.2','pdh.3.3','pdh.3.4','pdh.3.5','pdh.3.6'],
+    F5: ['pdh.5.1','pdh.5.2','pdh.5.3','pdh.6.2','pdh.6.4','pdh.7.1','pdh.7.2','pdh.7.3','pdh.8.2','pdh.8.3','pdh.8.4','rsh.2.3','rsh.2.4','rsh.2.5','lhv.1.4','lhv.1.5'],
+  },
+  bric: {
+    R1: ['lhv.1.2','lhv.1.3','lhv.1.4','lhv.1.5','pdh.7.1','pdh.7.2','rsh.2.3'],
+    R2: ['pdh.1.2','pdh.1.3','pdh.1.4','pdh.8.2','pdh.8.3','pdh.8.4','rsh.2.1','rsh.2.2','pdh.6.3'],
+    R3: ['gst.3.1','gst.3.3','smp.2','pdh.3.6','pdh.6.4','pdh.7.3','rsh.2.4','rsh.2.5'],
+    R4: ['gst.2.1','gst.2.2','gst.3.2','pdh.0.1','pdh.0.2','pdh.0.3','pdh.1.5','pdh.2.2','pdh.2.3','pdh.2.4','lhv.0.2','lhv.0.3','lhv.0.4','rsh.0.2'],
+    R5: ['pdh.3.1','pdh.3.2','pdh.3.3','pdh.3.4','pdh.3.5','pdh.5.1','pdh.5.2','pdh.5.3','pdh.6.2'],
+    R6: ['smp.0.1','smp.0.2','smp.0.3','smp.0.4','pdh.4.1','pdh.4.2','pdh.4.3','rsh.0.3','rsh.1.1','rsh.1.2','rsh.1.3'],
+  },
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// DEFAULT QUESTION-LEVEL ATTRIBUTES
+// ─────────────────────────────────────────────────────────────────────────────
+// Criticality tier 1–3 (permanence and institutional weight — Berke & Godschalk 2009)
+const DEFAULT_TIERS = {
+  'gst.2.1':2,'gst.2.2':2,'gst.3.1':2,'gst.3.2':2,'gst.3.3':3,
+  'lhv.1.2':1,'lhv.1.3':1,'lhv.0.2':2,'lhv.0.3':2,'lhv.0.4':3,'lhv.1.4':1,'lhv.1.5':1,
+  'smp.0.1':1,'smp.0.2':2,'smp.0.3':2,'smp.0.4':2,'smp.2':1,
+  'pdh.0.1':2,'pdh.0.2':2,'pdh.0.3':3,'pdh.1.2':2,'pdh.1.3':2,'pdh.1.4':2,'pdh.1.5':2,
+  'pdh.2.2':1,'pdh.2.3':2,'pdh.2.4':2,'pdh.3.1':1,'pdh.3.2':2,'pdh.3.3':2,'pdh.3.4':2,
+  'pdh.3.5':2,'pdh.3.6':3,'pdh.4.1':2,'pdh.4.2':3,'pdh.4.3':2,'pdh.5.1':3,'pdh.5.2':2,
+  'pdh.5.3':3,'pdh.6.2':2,'pdh.6.3':3,'pdh.6.4':3,'pdh.7.1':2,'pdh.7.2':3,'pdh.7.3':2,
+  'pdh.8.2':2,'pdh.8.3':2,'pdh.8.4':2,
+  'rsh.0.2':2,'rsh.0.3':2,'rsh.1.1':3,'rsh.1.2':3,'rsh.1.3':2,'rsh.2.1':2,'rsh.2.2':2,
+  'rsh.2.3':3,'rsh.2.4':2,'rsh.2.5':1,
+};
+
+// Coverage/depth scope score 1–3 (breadth of action required — OECD 2008)
+const DEFAULT_SCOPES = {
+  'gst.2.1':2,'gst.2.2':1,'gst.3.1':3,'gst.3.2':2,'gst.3.3':3,
+  'lhv.1.2':1,'lhv.1.3':2,'lhv.0.2':3,'lhv.0.3':2,'lhv.0.4':3,'lhv.1.4':1,'lhv.1.5':2,
+  'smp.0.1':1,'smp.0.2':2,'smp.0.3':3,'smp.0.4':3,'smp.2':2,
+  'pdh.0.1':3,'pdh.0.2':3,'pdh.0.3':3,'pdh.1.2':2,'pdh.1.3':2,'pdh.1.4':3,'pdh.1.5':2,
+  'pdh.2.2':1,'pdh.2.3':2,'pdh.2.4':2,'pdh.3.1':1,'pdh.3.2':2,'pdh.3.3':2,'pdh.3.4':2,
+  'pdh.3.5':3,'pdh.3.6':3,'pdh.4.1':3,'pdh.4.2':3,'pdh.4.3':3,'pdh.5.1':2,'pdh.5.2':2,
+  'pdh.5.3':3,'pdh.6.2':2,'pdh.6.3':2,'pdh.6.4':3,'pdh.7.1':3,'pdh.7.2':2,'pdh.7.3':2,
+  'pdh.8.2':3,'pdh.8.3':3,'pdh.8.4':3,
+  'rsh.0.2':2,'rsh.0.3':2,'rsh.1.1':3,'rsh.1.2':3,'rsh.1.3':3,'rsh.2.1':2,'rsh.2.2':2,
+  'rsh.2.3':3,'rsh.2.4':3,'rsh.2.5':3,
+};
+
+// SVI-sensitive questions (Flanagan et al. 2011)
+const SVI_SENSITIVE = new Set([
+  'lhv.1.2','lhv.1.3','lhv.1.4','lhv.1.5',
+  'smp.0.3','smp.2',
+  'pdh.7.1','pdh.7.2','pdh.7.3',
+  'rsh.2.3','rsh.2.5',
+]);
+
+const COMBO_COLORS = ['#1a3a5c','#c41230','#166534','#7c3aed','#c2410c'];
+
+// ─────────────────────────────────────────────────────────────────────────────
+// APP STATE
+// ─────────────────────────────────────────────────────────────────────────────
+let STATE = {
+  screen: 'landing',
+  answers: {},          // {qId: true|false|null}
+  quizSectionIdx: 0,
+  combos: [],
+  editingComboIdx: null, // null = new combo
+  configSource: null,    // loaded Research Organizer snapshot
+  configFilename: null,
+  configDate: null,
+  // Resolved per-combo config (live mappings, tiers, scopes, svi)
+  pendingCombo: null,    // combo being configured
+};
+
+// Ephemeral AHP/SVI state (during modal)
+let _ahpDims = [];
+let _ahpMatrix = [];
+let _sviTarget = null;
+
+// Chart instances keyed by canvas id
+const CHARTS = {};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CONFIG RESOLUTION — returns mappings/tiers/scopes/svi for a given framework
+// ─────────────────────────────────────────────────────────────────────────────
+function resolveMappings(fwId) {
+  if (STATE.configSource) {
+    const snap = STATE.configSource;
+    const dimNames = (snap.dimensions || {})[fwId];
+    const placements = snap.placements || {};
+    if (dimNames) {
+      // Build mapping from snapshot
+      const mapping = {};
+      dimNames.forEach((_, idx) => { mapping[idx] = []; });
+      QUESTIONS.forEach((q, i) => {
+        const snapId = String(i + 1); // organizer uses 1-indexed numeric IDs
+        const pl = placements[snapId];
+        if (pl && pl[fwId] !== null && pl[fwId] !== undefined && pl[fwId] !== 'unsure') {
+          const idx = pl[fwId];
+          if (!mapping[idx]) mapping[idx] = [];
+          mapping[idx].push(q.id);
+        }
+      });
+      // Build dim defs from snapshot names
+      const dims = dimNames.map((name, idx) => ({id: String(idx), name}));
+      return {dims, mapping};
+    }
+  }
+  // Fall back to defaults
+  const fw = FRAMEWORK_DEFS[fwId];
+  return {
+    dims: fw.dims,
+    mapping: DEFAULT_MAPPINGS[fwId],
+  };
+}
+
+function resolveFlaggedIds(fwId) {
+  // Returns set of question IDs flagged as 'unsure' in the loaded snapshot
+  if (!STATE.configSource) return new Set();
+  const placements = STATE.configSource.placements || {};
+  const flagged = new Set();
+  QUESTIONS.forEach((q, i) => {
+    const snapId = String(i + 1);
+    const pl = placements[snapId];
+    if (pl && (pl[fwId] === 'unsure' || q.flagged)) flagged.add(q.id);
+  });
+  // Also include questions flagged on the question itself
+  (STATE.configSource.questions || []).forEach((sq, i) => {
+    if (sq.flagged && QUESTIONS[i]) flagged.add(QUESTIONS[i].id);
+  });
+  return flagged;
+}
+
+function getTier(qId) {
+  return DEFAULT_TIERS[qId] || 2;
+}
+function getScope(qId) {
+  return DEFAULT_SCOPES[qId] || 2;
+}
+function isSVISensitive(qId) {
+  return SVI_SENSITIVE.has(qId);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SCORING
+// ─────────────────────────────────────────────────────────────────────────────
+function computeQuestionWeight(qId, weighting, sviScore) {
+  // Question-level weight (used for Tier, Scope, SVI)
+  if (weighting === 'tier') return getTier(qId);
+  if (weighting === 'scope') return getScope(qId);
+  if (weighting === 'svi') {
+    const svi = sviScore || 0;
+    return isSVISensitive(qId) ? 1 + 0.5 * svi : 1;
+  }
+  return 1; // equal (for AHP, weighting applied at dimension level)
+}
+
+function scoreCombo(combo) {
+  const {fwId, method, weighting, ahpWeights, sviScore} = combo;
+  const {dims, mapping} = resolveMappings(fwId);
+  const flagged = resolveFlaggedIds(fwId);
+
+  const dimScores = {};
+  const dimCounts = {};
+  const dimDetails = {};
+
+  dims.forEach(dim => {
+    const qIds = (mapping[dim.id] || []).filter(qId => !flagged.has(qId));
+    let totalWeight = 0, yesWeight = 0;
+    qIds.forEach(qId => {
+      const w = computeQuestionWeight(qId, weighting, sviScore);
+      const ans = STATE.answers[qId];
+      totalWeight += w;
+      if (ans === true) yesWeight += w;
+    });
+    const score = totalWeight > 0 ? yesWeight / totalWeight : 0;
+    dimScores[dim.id] = score;
+    dimCounts[dim.id] = qIds.length;
+    dimDetails[dim.id] = {totalWeight, yesWeight, qCount: qIds.length};
+  });
+
+  let composite = null;
+  if (method === 'geometric') {
+    if (weighting === 'ahp' && ahpWeights) {
+      // Weighted geometric mean with AHP dimension weights
+      let logSum = 0, wSum = 0;
+      dims.forEach((dim, i) => {
+        const w = ahpWeights[i] || (1 / dims.length);
+        const s = Math.max(dimScores[dim.id], 0.001);
+        logSum += w * Math.log(s);
+        wSum += w;
+      });
+      composite = Math.exp(logSum / (wSum || 1));
+    } else {
+      // Simple geometric mean
+      let logSum = 0;
+      const n = dims.length;
+      dims.forEach(dim => {
+        logSum += Math.log(Math.max(dimScores[dim.id], 0.001));
+      });
+      composite = Math.exp(logSum / n);
+    }
+  }
+
+  return {dims, dimScores, dimCounts, dimDetails, composite, flaggedCount: flagged.size};
+}
+
+function getBand(score) {
+  if (score < 0.25) return {label:'Nascent',   cls:'band-nascent'};
+  if (score < 0.50) return {label:'Developing', cls:'band-developing'};
+  if (score < 0.75) return {label:'Established',cls:'band-established'};
+  return {label:'Advanced', cls:'band-advanced'};
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// AHP MATH
+// ─────────────────────────────────────────────────────────────────────────────
+const RI = [0,0,0.58,0.90,1.12,1.24,1.32,1.41,1.45]; // Saaty random index
+
+function computeAHPWeights(matrix) {
+  const n = matrix.length;
+  // Normalize columns
+  const colSums = Array(n).fill(0);
+  for (let j = 0; j < n; j++)
+    for (let i = 0; i < n; i++)
+      colSums[j] += matrix[i][j];
+  const norm = matrix.map(row => row.map((v,j) => v / colSums[j]));
+  // Row averages = priority vector
+  const weights = norm.map(row => row.reduce((a,b)=>a+b,0)/n);
+  // Consistency
+  const lambdaMax = weights.reduce((sum,w,i) => {
+    const Aw = matrix[i].reduce((s,v,j) => s + v*weights[j], 0);
+    return sum + Aw/w;
+  }, 0) / n;
+  const CI = (lambdaMax - n) / (n - 1);
+  const ri = RI[n-1] || 1;
+  const CR = ri > 0 ? CI/ri : 0;
+  return {weights, lambdaMax, CI, CR};
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SCREEN MANAGEMENT
+// ─────────────────────────────────────────────────────────────────────────────
+function showScreen(name) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById('screen-' + name).classList.add('active');
+  STATE.screen = name;
+  document.getElementById('hdr-load-session-btn').style.display = name === 'landing' ? 'none' : 'block';
+  window.scrollTo(0,0);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// LANDING
+// ─────────────────────────────────────────────────────────────────────────────
+function startNewQuiz() {
+  STATE.answers = {};
+  STATE.quizSectionIdx = 0;
+  STATE.combos = [];
+  STATE.editingComboIdx = null;
+  STATE.pendingCombo = null;
+  showScreen('quiz');
+  renderQuizSection();
+}
+
+function updateConfigBadge() {
+  const badge = document.getElementById('config-badge');
+  const banner = document.getElementById('landing-default-banner');
+  if (STATE.configSource) {
+    badge.classList.add('visible');
+    document.getElementById('config-badge-text').textContent = STATE.configFilename + ' · ' + (STATE.configDate || '');
+    banner.classList.add('hidden');
+  } else {
+    badge.classList.remove('visible');
+    banner.classList.remove('hidden');
+  }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// QUIZ
+// ─────────────────────────────────────────────────────────────────────────────
+function getQuizAnsweredCount() {
+  return QUESTIONS.filter(q => STATE.answers[q.id] !== undefined && STATE.answers[q.id] !== null).length;
+}
+
+function updateQuizProgress() {
+  const answered = getQuizAnsweredCount();
+  const total = QUESTIONS.length;
+  const pct = Math.round(answered / total * 100);
+  document.getElementById('quiz-progress-fill').style.width = pct + '%';
+  document.getElementById('quiz-progress-label').textContent = `Section ${STATE.quizSectionIdx+1} of ${SECTIONS.length}`;
+  document.getElementById('quiz-answered-label').textContent = `${answered} of ${total} answered`;
+}
+
+function setAnswer(qId, val) {
+  // Toggle: if already set to val, unset it
+  if (STATE.answers[qId] === val) {
+    STATE.answers[qId] = null;
+  } else {
+    STATE.answers[qId] = val;
+  }
+  // Re-render just the toggle for this question
+  const yesBtn = document.querySelector(`[data-q="${qId}"][data-val="yes"]`);
+  const noBtn  = document.querySelector(`[data-q="${qId}"][data-val="no"]`);
+  if (yesBtn) yesBtn.classList.toggle('active', STATE.answers[qId] === true);
+  if (noBtn)  noBtn.classList.toggle('active', STATE.answers[qId] === false);
+  updateQuizProgress();
+}
+
+function renderQuizSection() {
+  const idx = STATE.quizSectionIdx;
+  // Completion screen
+  if (idx >= SECTIONS.length) {
+    renderQuizCompletion();
+    return;
+  }
+  const sec = SECTIONS[idx];
+  const secQs = QUESTIONS.slice(sec.startIdx, sec.startIdx + sec.count);
+  let html = `<div class="quiz-section-header"><span>${idx+1}/${SECTIONS.length}</span>${sec.name}</div>`;
+  secQs.forEach((q, i) => {
+    const globalNum = sec.startIdx + i + 1;
+    const ans = STATE.answers[q.id];
+    html += `
+    <div class="question-row">
+      <div class="question-num">${globalNum}</div>
+      <div class="question-body">
+        <div class="question-text">${escHtml(q.text)}</div>
+        <div class="question-step text-muted text-sm">${escHtml(q.step)}</div>
+        <div class="toggle-wrap" style="margin-top:10px">
+          <button class="toggle-btn yes${ans === true ? ' active':''}" data-q="${q.id}" data-val="yes" onclick="setAnswer('${q.id}',true)">Yes</button>
+          <button class="toggle-btn no${ans === false ? ' active':''}" data-q="${q.id}" data-val="no" onclick="setAnswer('${q.id}',false)">No</button>
+        </div>
+      </div>
+    </div>`;
+  });
+
+  const isLast = idx === SECTIONS.length - 1;
+  html += `
+  <div class="quiz-nav">
+    <button class="btn btn-ghost" onclick="quizNavPrev()" ${idx===0?'disabled':''}>← Previous</button>
+    <div>
+      <div class="quiz-section-label">${sec.name}</div>
+      <div class="quiz-section-sub">${secQs.length} questions in this section</div>
+    </div>
+    <button class="btn btn-primary" onclick="quizNavNext()">${isLast ? 'Finish ✓' : 'Next →'}</button>
+  </div>`;
+
+  document.getElementById('quiz-body').innerHTML = html;
+  updateQuizProgress();
+}
+
+function quizNavNext() {
+  STATE.quizSectionIdx++;
+  renderQuizSection();
+  window.scrollTo(0,0);
+}
+
+function quizNavPrev() {
+  if (STATE.quizSectionIdx > 0) {
+    STATE.quizSectionIdx--;
+    renderQuizSection();
+    window.scrollTo(0,0);
+  }
+}
+
+function renderQuizCompletion() {
+  const answered = getQuizAnsweredCount();
+  const yes = QUESTIONS.filter(q => STATE.answers[q.id] === true).length;
+  const no  = QUESTIONS.filter(q => STATE.answers[q.id] === false).length;
+  const skip = QUESTIONS.filter(q => !STATE.answers[q.id] && STATE.answers[q.id] !== false).length;
+  document.getElementById('quiz-body').innerHTML = `
+  <div class="completion-card">
+    <div class="check-icon">✅</div>
+    <h2>Responses recorded</h2>
+    <p>Your answers have been saved. Now configure your scoring framework to see how different methodological choices shape the results.</p>
+    <div class="answer-summary">
+      <div class="answer-pill yes-pill"><strong>${yes}</strong> Yes</div>
+      <div class="answer-pill no-pill"><strong>${no}</strong> No</div>
+      ${skip>0?`<div class="answer-pill skip-pill"><strong>${skip}</strong> Skipped</div>`:''}
+    </div>
+    <button class="btn btn-primary btn-lg" onclick="goToConfigurator()">Configure scoring →</button>
+    ${STATE.combos.length > 0 ? `
+    <div style="margin-top:10px">
+      <button class="btn btn-outline" onclick="recalculateAndReturn()">↩ Back to comparison (recalculate scores)</button>
+    </div>` : ''}
+    <div style="margin-top:12px">
+      <button class="btn btn-ghost btn-sm" onclick="STATE.quizSectionIdx=0;renderQuizSection()">← Review answers</button>
+    </div>
+  </div>`;
+  updateQuizProgress();
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// CONFIGURATOR
+// ─────────────────────────────────────────────────────────────────────────────
+function goToConfigurator() {
+  // Start a new pending combo
+  const idx = STATE.combos.length;
+  STATE.pendingCombo = {
+    idx,
+    name: `Combo ${idx + 1}`,
+    fwId: null,
+    method: null,
+    weighting: null,
+    ahpWeights: null,
+    ahpMatrix: null,
+    sviScore: null,
+    color: COMBO_COLORS[idx % COMBO_COLORS.length],
+    scores: null,
+  };
+  STATE.editingComboIdx = null;
+  showScreen('configurator');
+  renderConfigurator();
+}
+
+function editCombo(comboIdx) {
+  const c = STATE.combos[comboIdx];
+  STATE.pendingCombo = {...c, idx: comboIdx};
+  STATE.editingComboIdx = comboIdx;
+  showScreen('configurator');
+  renderConfigurator();
+}
+
+function renderConfigurator() {
+  const pc = STATE.pendingCombo;
+  const fwKeys = Object.keys(FRAMEWORK_DEFS);
+
+  // Framework cards
+  let fwCards = fwKeys.map(fwId => {
+    const fw = FRAMEWORK_DEFS[fwId];
+    const sel = pc.fwId === fwId;
+    return `
+    <div class="option-card${sel?' selected':''}" onclick="selectLayer('fw','${fwId}')">
+      <h4>${fw.label}</h4>
+      <div class="card-dims">${fw.dims.map(d=>d.name).join(' · ')}</div>
+      <div class="card-desc">${fw.desc}</div>
+      <div class="card-cite">${fw.cite}</div>
+    </div>`;
+  }).join('');
+
+  // Method cards
+  const methods = [
+    {id:'geometric', label:'Geometric Composite Index', desc:'Computes a single score using geometric mean across dimensions — penalizes imbalance. A weak dimension drags the whole score down.', cite:'Vernaccini et al. — Disaster Prevention and Management (DPM)'},
+    {id:'profile',   label:'Multi-Dimensional Profile',  desc:'Shows each dimension\'s score separately with no aggregation. Produces a radar chart revealing the shape of preparedness.', cite:'Coalition for Disaster Resilient Infrastructure (CDRI) radar approach'},
+  ];
+  let methodCards = methods.map(m => {
+    const sel = pc.method === m.id;
+    return `
+    <div class="option-card${sel?' selected':''}" onclick="selectLayer('method','${m.id}')">
+      <h4>${m.label}</h4>
+      <div class="card-desc">${m.desc}</div>
+      <div class="card-cite">${m.cite}</div>
+    </div>`;
+  }).join('');
+
+  // Weighting cards
+  const weights = [
+    {id:'tier',  label:'Criticality Tier',             desc:'Questions pre-assigned tiers 1–3 by permanence and institutional weight. Tier 3 = formal agreements and legal frameworks; Tier 1 = soft, preliminary steps.', cite:'Berke & Godschalk 2009'},
+    {id:'scope', label:'Coverage / Depth',             desc:'Questions pre-assigned scope scores 1–3 by breadth of action required. Scope 3 = community-wide, cross-sector; Scope 1 = single-team or preliminary.', cite:'OECD Handbook on Composite Indicators 2008'},
+    {id:'ahp',   label:'AHP-Derived',                  desc:'You complete a pairwise comparison matrix for the selected framework\'s dimensions using Saaty\'s 1–9 scale. Consistency Ratio (CR) check included. Weights derived live.', cite:'Saaty 1980 — The Analytic Hierarchy Process'},
+    {id:'svi',   label:'Social Vulnerability Adjusted',desc:'You input a CDC SVI score 0–1 for your municipality. Questions tagged as SVI-sensitive receive an upweighted multiplier of 1 + 0.5 × SVI.', cite:'Flanagan et al. 2011 — A Social Vulnerability Index for Disaster Management'},
+  ];
+  let weightCards = weights.map(w => {
+    const sel = pc.weighting === w.id;
+    let extra = '';
+    if (sel && w.id === 'ahp' && pc.ahpWeights) {
+      const fwDims = pc.fwId ? resolveMappings(pc.fwId).dims : [];
+      extra = `<div style="margin-top:8px;font-size:11px;color:var(--success-text);background:var(--success-bg);border-radius:3px;padding:3px 6px;">Weights set · ${fwDims.map((d,i)=>d.name+': '+(pc.ahpWeights[i]*100).toFixed(0)+'%').join(', ')}</div>`;
+    }
+    if (sel && w.id === 'svi' && pc.sviScore !== null) {
+      extra = `<div style="margin-top:8px;font-size:11px;color:var(--success-text);background:var(--success-bg);border-radius:3px;padding:3px 6px;">SVI = ${pc.sviScore.toFixed(2)}</div>`;
+    }
+    return `
+    <div class="option-card${sel?' selected':''}" onclick="selectLayer('weight','${w.id}')">
+      <h4>${w.label}</h4>
+      <div class="card-desc">${w.desc}</div>
+      <div class="card-cite">${w.cite}</div>
+      ${extra}
+    </div>`;
+  }).join('');
+
+  // Assumptions panel
+  const fwId = pc.fwId;
+  let assumptionsContent = '';
+  if (fwId) {
+    const flagged = resolveFlaggedIds(fwId);
+    const {dims, mapping} = resolveMappings(fwId);
+    const source = STATE.configSource ? 'Research Organizer snapshot' : 'built-in defaults';
+    assumptionsContent = `
+    <div class="assumptions-content">
+      <p style="margin-bottom:8px;">Dimension mappings sourced from: <strong>${source}</strong>${STATE.configFilename ? ' ('+STATE.configFilename+')' : ''}</p>
+      <table>
+        <tr><th>Dimension</th><th>Questions</th><th>Mapped</th></tr>
+        ${dims.map(d => {
+          const qIds = (mapping[d.id] || []);
+          const excl = qIds.filter(id => flagged.has(id));
+          const incl = qIds.filter(id => !flagged.has(id));
+          return `<tr><td>${d.name}</td><td>${qIds.length}</td><td>${incl.length}${excl.length>0?' <span style="color:var(--warn-text);">('+excl.length+' excluded — flagged in organizer)</span>':''}</td></tr>`;
+        }).join('')}
+      </table>
+      ${flagged.size > 0 ? `<p style="margin-top:8px;color:var(--warn-text);">${flagged.size} question(s) marked as unsure/flagged in the Research Organizer snapshot are excluded from all scoring calculations.</p>` : ''}
+      ${!STATE.configSource ? `<p style="margin-top:8px;font-size:11px;">Tier assignments: Berke & Godschalk 2009. Scope scores: OECD 2008. SVI tags: Flanagan et al. 2011. Load a Research Organizer snapshot to override.</p>` : ''}
+    </div>`;
+  }
+
+  const canCalc = pc.fwId && pc.method && pc.weighting &&
+    (pc.weighting !== 'ahp' || pc.ahpWeights) &&
+    (pc.weighting !== 'svi' || pc.sviScore !== null);
+
+  const hasOtherCombos = STATE.combos.length > 0;
+
+  document.getElementById('config-body').innerHTML = `
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+    <div class="combo-header">
+      <div style="font-size:12px;color:var(--text-muted);">Configuring</div>
+      <input class="combo-name-field" type="text" value="${escHtml(pc.name)}" onchange="STATE.pendingCombo.name=this.value" title="Click to rename">
+      <div style="width:12px;height:12px;border-radius:50%;background:${pc.color};border:2px solid ${pc.color};flex-shrink:0;"></div>
+    </div>
+    ${hasOtherCombos ? `<button class="btn btn-ghost btn-sm" onclick="cancelConfigurator()">← Back to comparison</button>` : ''}
+  </div>
+
+  ${STATE.configSource ? '' : `
+  <div class="default-banner" style="margin-bottom:20px;">
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 5zm0 9a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"/></svg>
+    Using default assumptions — load a Research Organizer snapshot to use your lab's custom mappings.
+  </div>`}
+
+  <div class="layer-section">
+    <div class="layer-title">Layer 1 — Dimension Framework</div>
+    <div class="layer-desc">Select how the 58 questions are grouped into dimensions for scoring.</div>
+    <div class="option-cards">${fwCards}</div>
+  </div>
+
+  <div class="layer-section">
+    <div class="layer-title">Layer 2 — Calculation Method</div>
+    <div class="layer-desc">Select how dimension scores are combined (or not) into an output.</div>
+    <div class="option-cards two-col">${methodCards}</div>
+  </div>
+
+  <div class="layer-section">
+    <div class="layer-title">Layer 3 — Weighting Scheme</div>
+    <div class="layer-desc">Select how individual questions are weighted within each dimension.</div>
+    <div class="option-cards">${weightCards}</div>
+  </div>
+
+  ${fwId ? `
+  <details class="assumptions-panel">
+    <summary>View dimension mapping assumptions</summary>
+    ${assumptionsContent}
+  </details>` : ''}
+
+  <div class="calc-area">
+    <button class="btn btn-primary btn-lg" onclick="calculateCombo()" ${canCalc?'':'disabled'}>Calculate score</button>
+    ${!canCalc ? `<span class="hint">Select a framework, method, and weighting scheme to continue.</span>` : ''}
+  </div>
+  `;
+}
+
+function selectLayer(layer, val) {
+  const pc = STATE.pendingCombo;
+  if (layer === 'fw') {
+    if (pc.fwId !== val) {
+      pc.fwId = val;
+      pc.ahpWeights = null; // reset AHP if framework changes
+      pc.ahpMatrix = null;
+    }
+  } else if (layer === 'method') {
+    pc.method = val;
+  } else if (layer === 'weight') {
+    if (val === 'ahp') {
+      if (!pc.fwId) { alert('Please select a framework first.'); return; }
+      openAHP();
+      return;
+    }
+    if (val === 'svi') {
+      openSVI();
+      return;
+    }
+    pc.weighting = val;
+  }
+  renderConfigurator();
+}
+
+function cancelConfigurator() {
+  showScreen('comparison');
+  renderComparison();
+}
+
+function calculateCombo() {
+  const pc = STATE.pendingCombo;
+  if (!pc.fwId || !pc.method || !pc.weighting) return;
+  pc.scores = scoreCombo(pc);
+  const combo = {...pc};
+  if (STATE.editingComboIdx !== null) {
+    STATE.combos[STATE.editingComboIdx] = combo;
+  } else {
+    STATE.combos.push(combo);
+  }
+  STATE.editingComboIdx = null;
+  STATE.pendingCombo = null;
+  showScreen('comparison');
+  renderComparison();
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// AHP MODAL
+// ─────────────────────────────────────────────────────────────────────────────
+function openAHP() {
+  const fwId = STATE.pendingCombo.fwId;
+  const {dims} = resolveMappings(fwId);
+  _ahpDims = dims;
+  const n = dims.length;
+  // Init matrix from existing or identity
+  if (STATE.pendingCombo.ahpMatrix && STATE.pendingCombo.ahpMatrix.length === n) {
+    _ahpMatrix = STATE.pendingCombo.ahpMatrix.map(r => [...r]);
+  } else {
+    _ahpMatrix = Array.from({length:n}, (_,i) => Array.from({length:n}, (_,j) => i===j?1:1));
+  }
+  renderAHPMatrix();
+  document.getElementById('modal-ahp').classList.add('open');
+}
+
+function closeAHP() {
+  document.getElementById('modal-ahp').classList.remove('open');
+}
+
+function renderAHPMatrix() {
+  const n = _ahpDims.length;
+  let th = '<th></th>' + _ahpDims.map(d=>`<th>${escHtml(d.name)}</th>`).join('');
+  let rows = _ahpDims.map((rowDim, i) => {
+    let cells = `<td style="text-align:left;font-weight:600;font-size:11px;">${escHtml(rowDim.name)}</td>`;
+    for (let j = 0; j < n; j++) {
+      if (i === j) {
+        cells += `<td class="diag">1</td>`;
+      } else if (i > j) {
+        // Lower triangle = reciprocal, shown computed
+        const recip = _ahpMatrix[j][i];
+        cells += `<td style="background:var(--bg);color:var(--text-muted);">${recip>0?(1/recip).toFixed(3):''}</td>`;
+      } else {
+        cells += `<td><input type="number" min="0.111" max="9" step="0.5" value="${_ahpMatrix[i][j]}" onchange="ahpCellChange(${i},${j},this.value)" /></td>`;
+      }
+    }
+    return `<tr>${cells}</tr>`;
+  }).join('');
+
+  document.getElementById('ahp-matrix-container').innerHTML = `
+    <table class="ahp-table"><thead><tr>${th}</tr></thead><tbody>${rows}</tbody></table>`;
+  checkAHPConsistency();
+}
+
+function ahpCellChange(i, j, val) {
+  const v = parseFloat(val);
+  if (isNaN(v) || v <= 0) return;
+  _ahpMatrix[i][j] = v;
+  _ahpMatrix[j][i] = 1/v;
+  renderAHPMatrix();
+}
+
+function checkAHPConsistency() {
+  const n = _ahpDims.length;
+  const {weights, CR} = computeAHPWeights(_ahpMatrix);
+  const crEl = document.getElementById('ahp-cr-result');
+  const wEl = document.getElementById('ahp-weights-display');
+  crEl.style.display = 'block';
+  wEl.style.display = 'block';
+  if (CR < 0.10) {
+    crEl.className = 'cr-result cr-ok';
+    crEl.textContent = `CR = ${CR.toFixed(3)} — Acceptable (< 0.10). Matrix is consistent.`;
+  } else {
+    crEl.className = 'cr-result cr-bad';
+    crEl.textContent = `CR = ${CR.toFixed(3)} — Not acceptable (should be < 0.10). Revise your comparisons.`;
+  }
+  wEl.textContent = 'Derived weights: ' + _ahpDims.map((d,i)=>d.name+': '+(weights[i]*100).toFixed(1)+'%').join(' | ');
+}
+
+function applyAHP() {
+  const {weights, CR} = computeAHPWeights(_ahpMatrix);
+  if (CR >= 0.10) {
+    if (!confirm(`Consistency Ratio (CR = ${CR.toFixed(3)}) exceeds the acceptable threshold of 0.10. Apply these weights anyway?`)) return;
+  }
+  STATE.pendingCombo.ahpWeights = weights;
+  STATE.pendingCombo.ahpMatrix = _ahpMatrix.map(r=>[...r]);
+  STATE.pendingCombo.weighting = 'ahp';
+  closeAHP();
+  renderConfigurator();
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SVI MODAL
+// ─────────────────────────────────────────────────────────────────────────────
+function openSVI() {
+  const v = STATE.pendingCombo.sviScore !== null ? STATE.pendingCombo.sviScore : 0.5;
+  document.getElementById('svi-number-input').value = v;
+  document.getElementById('svi-range-input').value = v;
+  document.getElementById('svi-display').textContent = v.toFixed(2);
+  document.getElementById('svi-count').textContent = SVI_SENSITIVE.size;
+  document.getElementById('modal-svi').classList.add('open');
+}
+
+function closeSVI() {
+  document.getElementById('modal-svi').classList.remove('open');
+}
+
+function syncSVI(source) {
+  const nEl = document.getElementById('svi-number-input');
+  const rEl = document.getElementById('svi-range-input');
+  const v = parseFloat(source === 'number' ? nEl.value : rEl.value);
+  const clamped = Math.max(0, Math.min(1, isNaN(v)?0.5:v));
+  nEl.value = clamped;
+  rEl.value = clamped;
+  document.getElementById('svi-display').textContent = clamped.toFixed(2);
+}
+
+function applySVI() {
+  const v = parseFloat(document.getElementById('svi-number-input').value);
+  STATE.pendingCombo.sviScore = Math.max(0, Math.min(1, isNaN(v)?0.5:v));
+  STATE.pendingCombo.weighting = 'svi';
+  closeSVI();
+  renderConfigurator();
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// COMPARISON VIEW
+// ─────────────────────────────────────────────────────────────────────────────
+function renderComparison() {
+  const combos = STATE.combos;
+  const n = combos.length;
+
+  // Destroy stale charts
+  Object.keys(CHARTS).forEach(k => { try { CHARTS[k].destroy(); } catch(e){} delete CHARTS[k]; });
+
+  const gridClass = ['','one','two','three','four','five'][Math.min(n,5)];
+
+  // Build combo panels
+  const comboHTML = combos.map((c, i) => buildComboPanel(c, i)).join('');
+
+  // Overlay comparison section
+  let overlayHTML = '';
+  if (n >= 2) overlayHTML = buildOverlay(combos);
+
+  const canAddMore = n < 5;
+
+  document.getElementById('comparison-body').innerHTML = `
+  <div class="comparison-topbar">
+    <h2>Score Comparison</h2>
+    <div class="btn-group">
+      <button class="btn btn-outline btn-sm" onclick="triggerExportSession()">↓ Share session</button>
+      <button class="btn btn-outline btn-sm" onclick="window.print()">🖨 Export as PDF</button>
+      <button class="btn btn-ghost btn-sm" onclick="goBackToQuiz()">← Edit answers</button>
+    </div>
+  </div>
+  ${STATE.configSource ? '' : `
+  <div class="default-banner" style="margin-bottom:16px;">
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 5zm0 9a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"/></svg>
+    Using default assumptions — load a Research Organizer snapshot to use your lab's custom mappings.
+  </div>`}
+  <div class="combo-grid ${gridClass}">${comboHTML}</div>
+  ${overlayHTML}
+  ${canAddMore ? `
+  <div class="add-combo-wrap">
+    <button class="btn btn-outline" onclick="addAnotherCombo()">+ Add another combo ${n>0?'('+(5-n)+' remaining)':''}</button>
+  </div>` : `<div class="add-combo-wrap"><p class="text-sm text-muted">Maximum of 5 combinations reached.</p></div>`}
+  `;
+
+  // Now render charts (must happen after DOM is built)
+  combos.forEach((c, i) => {
+    if (c.scores && c.method === 'profile') {
+      renderRadar(`radar-${i}`, [c], i);
+    }
+  });
+  if (n >= 2) {
+    renderOverlayCharts(combos);
+  }
+}
+
+function buildComboPanel(combo, i) {
+  const fw = FRAMEWORK_DEFS[combo.fwId];
+  const sc = combo.scores;
+  const weightLabel = {tier:'Criticality Tier',scope:'Coverage/Depth',ahp:'AHP-Derived',svi:'SVI-Adjusted'}[combo.weighting] || '';
+  const methodLabel = combo.method === 'geometric' ? 'Geometric Index' : 'Radar Profile';
+
+  let scoreHTML = '';
+  if (sc) {
+    if (combo.method === 'geometric') {
+      const pct = (sc.composite * 100).toFixed(1);
+      const band = getBand(sc.composite);
+      const dimBars = sc.dims.map(d => {
+        const pct = (sc.dimScores[d.id] * 100).toFixed(0);
+        return `
+        <div class="dim-bar-row">
+          <div class="dim-bar-label" title="${escHtml(d.name)}">${escHtml(d.name)}</div>
+          <div class="dim-bar-track"><div class="dim-bar-fill" style="width:${pct}%;background:${combo.color};"></div></div>
+          <div class="dim-bar-pct">${pct}%</div>
+        </div>`;
+      }).join('');
+      scoreHTML = `
+      <div class="index-display">
+        <div class="index-value" style="color:${combo.color};">${pct}<span style="font-size:24px;font-weight:400;">%</span></div>
+        <div><span class="index-band ${band.cls}">${band.label}</span></div>
+      </div>
+      <div class="dim-bars">${dimBars}</div>`;
+    } else {
+      scoreHTML = `<div class="radar-wrap" style="position:relative;height:260px;"><canvas id="radar-${i}"></canvas></div>`;
+    }
+    if (sc.flaggedCount > 0) {
+      scoreHTML += `<div class="excluded-note" style="margin-top:10px;">⚠ ${sc.flaggedCount} question(s) excluded — flagged as unsure in Research Organizer snapshot.</div>`;
+    }
+  }
+
+  return `
+  <div class="combo-panel" style="border-color:${combo.color}20;">
+    <div class="combo-panel-header">
+      <div>
+        <h3 style="color:${combo.color};">${escHtml(combo.name)}</h3>
+        <div class="tags" style="margin-top:4px;">
+          <span class="tag">${escHtml(fw.label)}</span>
+          <span class="tag">${methodLabel}</span>
+          <span class="tag">${weightLabel}</span>
+        </div>
+      </div>
+      <div class="combo-panel-actions">
+        <button class="btn btn-outline btn-sm" onclick="editCombo(${i})">Edit</button>
+        <button class="btn btn-danger btn-sm" onclick="deleteCombo(${i})">×</button>
+      </div>
+    </div>
+    <div class="combo-panel-body">${scoreHTML || '<p class="text-muted text-sm">Score not calculated.</p>'}</div>
+  </div>`;
+}
+
+function buildOverlay(combos) {
+  // Check types
+  const geoIdx = combos.map((c,i)=>c.method==='geometric'?i:-1).filter(x=>x>=0);
+  const radIdx = combos.map((c,i)=>c.method==='profile'?i:-1).filter(x=>x>=0);
+
+  let html = '<div class="comparison-overlay-panel"><h3>Side-by-side Comparison</h3>';
+
+  // Legend
+  const legend = combos.map((c,i) => `<div class="legend-item"><div class="legend-dot" style="background:${c.color}"></div><span>${escHtml(c.name)}</span></div>`).join('');
+  html += `<div class="overlay-legend">${legend}</div>`;
+
+  if (geoIdx.length >= 2) {
+    // Overlaid dimension bars for geometric combos
+    html += `<div id="overlay-bars-wrap">` + buildOverlayBars(combos, geoIdx) + `</div>`;
+  }
+
+  if (radIdx.length >= 2) {
+    html += `<div style="max-width:480px;height:320px;margin:0 auto;"><canvas id="overlay-radar"></canvas></div>`;
+  }
+
+  if (geoIdx.length === 1 && radIdx.length === 1) {
+    html += `<p class="text-sm text-muted" style="margin-top:8px;">Mixed methods (geometric + radar) — panels shown side by side above.</p>`;
+  }
+
+  html += '</div>';
+  return html;
+}
+
+function buildOverlayBars(combos, geoIdx) {
+  // Get union of dimensions from all geo combos
+  let html = '';
+  geoIdx.forEach(ci => {
+    const c = combos[ci];
+    const sc = c.scores;
+    if (!sc) return;
+    html += `<div style="margin-bottom:10px;"><div style="font-size:11px;font-weight:700;color:${c.color};margin-bottom:4px;">${escHtml(c.name)}</div>`;
+    html += sc.dims.map(d => {
+      const pct = (sc.dimScores[d.id]*100).toFixed(0);
+      return `<div class="dim-bar-row">
+        <div class="dim-bar-label" title="${escHtml(d.name)}">${escHtml(d.name)}</div>
+        <div class="dim-bar-track"><div class="dim-bar-fill" style="width:${pct}%;background:${c.color};"></div></div>
+        <div class="dim-bar-pct">${pct}%</div>
+      </div>`;
+    }).join('');
+    html += '</div>';
+  });
+  return html;
+}
+
+function renderOverlayCharts(combos) {
+  const radCombos = combos.filter(c => c.method === 'profile' && c.scores);
+  if (radCombos.length < 2) return;
+  const canvas = document.getElementById('overlay-radar');
+  if (!canvas) return;
+  // Use dims from first radar combo; if different frameworks, show each separately
+  renderRadar('overlay-radar', radCombos, null);
+}
+
+function renderRadar(canvasId, combos, singleIdx) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  if (CHARTS[canvasId]) { try { CHARTS[canvasId].destroy(); } catch(e){} }
+
+  // Use first combo's dims as labels
+  const refCombo = combos[0];
+  const sc = refCombo.scores;
+  if (!sc) return;
+  const labels = sc.dims.map(d => d.name);
+
+  const datasets = combos.map(c => {
+    const cSc = c.scores;
+    if (!cSc) return null;
+    const data = cSc.dims.map(d => parseFloat((cSc.dimScores[d.id]*100).toFixed(1)));
+    return {
+      label: c.name,
+      data,
+      backgroundColor: hexToRGBA(c.color, 0.12),
+      borderColor: c.color,
+      borderWidth: 2,
+      pointBackgroundColor: c.color,
+      pointRadius: 4,
+    };
+  }).filter(Boolean);
+
+  CHARTS[canvasId] = new Chart(canvas, {
+    type: 'radar',
+    data: {labels, datasets},
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        r: {
+          min: 0, max: 100,
+          ticks: { stepSize: 25, font: {size: 10} },
+          pointLabels: { font: {size: 11}, color: '#374151' },
+          grid: { color: '#e5e7eb' },
+        }
+      },
+      plugins: {
+        legend: { display: combos.length > 1, position: 'bottom', labels: {font:{size:11}} },
+      }
+    }
+  });
+}
+
+function hexToRGBA(hex, alpha) {
+  const r = parseInt(hex.slice(1,3),16);
+  const g = parseInt(hex.slice(3,5),16);
+  const b = parseInt(hex.slice(5,7),16);
+  return `rgba(${r},${g},${b},${alpha})`;
+}
+
+function deleteCombo(i) {
+  if (!confirm(`Delete "${STATE.combos[i].name}"?`)) return;
+  STATE.combos.splice(i, 1);
+  renderComparison();
+}
+
+function addAnotherCombo() {
+  const idx = STATE.combos.length;
+  STATE.pendingCombo = {
+    idx,
+    name: `Combo ${idx+1}`,
+    fwId: null,
+    method: null,
+    weighting: null,
+    ahpWeights: null,
+    ahpMatrix: null,
+    sviScore: null,
+    color: COMBO_COLORS[idx % COMBO_COLORS.length],
+    scores: null,
+  };
+  STATE.editingComboIdx = null;
+  showScreen('configurator');
+  renderConfigurator();
+}
+
+function goBackToQuiz() {
+  STATE.quizSectionIdx = 0;
+  showScreen('quiz');
+  renderQuizSection();
+}
+
+function recalculateAndReturn() {
+  STATE.combos.forEach(c => { c.scores = scoreCombo(c); });
+  showScreen('comparison');
+  renderComparison();
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// IMPORT / EXPORT
+// ─────────────────────────────────────────────────────────────────────────────
+function triggerExportSession() {
+  const snap = {
+    version: 1,
+    tool: 'ADAPT Score Explorer',
+    exportedAt: new Date().toISOString(),
+    answers: STATE.answers,
+    combos: STATE.combos,
+    configFilename: STATE.configFilename,
+    configDate: STATE.configDate,
+    // Note: configSource (the full snapshot) is not included to keep file size manageable
+  };
+  dlFile('adapt_score_session_' + new Date().toISOString().slice(0,10) + '.json',
+    JSON.stringify(snap, null, 2), 'application/json');
+}
+
+function triggerLoadSession() {
+  // Create a hidden file input and click it
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.json';
+  input.onchange = handleLoadSession;
+  input.click();
+}
+
+function handleLoadSession(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const snap = JSON.parse(e.target.result);
+      if (snap.tool !== 'ADAPT Score Explorer') throw new Error('Not an ADAPT Score Explorer session file.');
+      if (!snap.answers) throw new Error('Missing answers field.');
+      STATE.answers = snap.answers;
+      STATE.combos = snap.combos || [];
+      STATE.configFilename = snap.configFilename || null;
+      STATE.configDate = snap.configDate || null;
+      // Config source isn't stored — user would need to reload it
+      if (STATE.combos.length > 0) {
+        showScreen('comparison');
+        renderComparison();
+      } else {
+        STATE.quizSectionIdx = SECTIONS.length;
+        showScreen('quiz');
+        renderQuizSection();
+      }
+      updateConfigBadge();
+    } catch(err) {
+      alert('Could not load session:\n' + err.message);
+    }
+  };
+  reader.readAsText(file);
+  event.target.value = '';
+}
+
+function handleLoadConfig(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const snap = JSON.parse(e.target.result);
+      if (!snap.questions && !snap.placements && !snap.dimensions) throw new Error('Invalid Research Organizer snapshot — missing expected fields.');
+      STATE.configSource = snap;
+      STATE.configFilename = file.name;
+      STATE.configDate = snap.exportedAt ? snap.exportedAt.slice(0,10) : '(unknown date)';
+      updateConfigBadge();
+      alert('Research Organizer snapshot loaded: ' + file.name + '\nDimension mappings will use your lab\'s custom placements.');
+    } catch(err) {
+      alert('Could not load Research Organizer snapshot:\n' + err.message);
+    }
+  };
+  reader.readAsText(file);
+  event.target.value = '';
+}
+
+function dlFile(name, content, mime) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([content], {type: mime}));
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// UTILITIES
+// ─────────────────────────────────────────────────────────────────────────────
+function escHtml(s) {
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// INIT
+// ─────────────────────────────────────────────────────────────────────────────
+function init() {
+  updateConfigBadge();
+}
+
+init();
+</script>
+</body>
+</html>

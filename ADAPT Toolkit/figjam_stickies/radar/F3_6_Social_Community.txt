@@ -1,0 +1,11 @@
+FRAMEWORK 3 (CDRI Hybrid) | Dim 6 — Social & Community
+
+❌ Have you assessed the effectiveness of previous community outreach?  [lhv.1.2 | Long-term Housing Vision > Assess Previous Outreach Effectiveness]
+❌ Have you assessed which outreach methods work best for each stakeholder in your community?  [lhv.1.3 | Long-term Housing Vision > Match Outreach Methods to Stakeholders]
+❌ Have you drafted community outreach materials regarding your long-term housing vision and goals?  [lhv.1.4 | Long-term Housing Vision > Draft Outreach Materials]
+❌ Have you already begun community outreach regarding your long-term housing vision and goals?  [lhv.1.5 | Long-term Housing Vision > Begin Outreach]
+✅ Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?  [pdh.7.1 | Post-disaster Housing > Tailor Plan to All Residents]
+✅ Does your plan have specific measures to prevent housing discrimination?  [pdh.7.2 | Post-disaster Housing > Monitor Program Delivery for Discrimination]
+✅ Have you connected with community partners for feedback on the inclusivity and equity of your plan?  [pdh.7.3 | Post-disaster Housing > Identify and Connect with Partners]
+✅ Have you reviewed the equity of your housing resilience plans, specifically addressing potential sources of discrimination, coercion, and bias?  [rsh.2.3 | Resilient Housing > Ensure Equity in Mitigation Resilience]
+✅ Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?  [rsh.2.5 | Resilient Housing > Evaluate and Implement Methods of Community Outreach]

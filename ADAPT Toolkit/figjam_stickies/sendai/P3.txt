@@ -1,0 +1,14 @@
+SENDAI PRIORITY 3 — Investing in Resilience
+
+✅ Have you analyzed how well your current local housing plan reflects your community's long-term housing vision?  [lhv.0.2 | Long-term Housing Vision > Identify Housing Priorities]
+❌ Have you identified concrete, tangible objectives to be completed that will accomplish each long-term housing goal?  [lhv.0.3 | Long-term Housing Vision > Identify Goals and Objectives]
+❌ Have you integrated your long-term housing goals and objectives into your community's current/active housing plans?  [lhv.0.4 | Long-term Housing Vision > Integrate Objectives into Existing Plans]
+✅ Have you identified housing resilience goals and objectives for your community?  [rsh.0.2 | Resilient Housing > Set Resilience Goals and Objectives]
+✅ Have you tested your resilience goals and objectives in scenario planning exercises?  [rsh.0.3 | Resilient Housing > Resilience Objectives: Scenario Planning]
+✅ Have you set a post-disaster rebuilding strategy for your community that considers both the relocation of development to safer areas and the implementation of new, disaster-resilient building standards?  [rsh.1.1 | Resilient Housing > Assess Four Cases for Rebuilding: Standards vs. Location]
+✅ To encourage safer rebuilding, has your community implemented incentives that include updated zoning requirements, tax rate adjustments, and construction standards?  [rsh.1.2 | Resilient Housing > Identify Local Ordinances for Resilient Housing]
+✅ Have you tested your housing resilience measures using both likely and extreme disaster scenarios?  [rsh.1.3 | Resilient Housing > Test Mitigation Strategies]
+❓ Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?  [rsh.2.1 | Resilient Housing > Identify Federal Funding Mechanisms]
+✅ Have you identified, assessed, and planned for STT funding opportunities aimed at building housing resilience in your community?  [rsh.2.2 | Resilient Housing > Identify STT Funding Mechanisms]
+✅ Have you reviewed the equity of your housing resilience plans, specifically addressing potential sources of discrimination, coercion, and bias?  [rsh.2.3 | Resilient Housing > Ensure Equity in Mitigation Resilience]
+❓ Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?  [rsh.2.4 | Resilient Housing > Identify Potential Planning Network Partners]

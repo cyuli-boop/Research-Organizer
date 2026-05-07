@@ -1,0 +1,545 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: sans-serif;
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 32px;
+  }
+  .dashboard {
+    display: flex;
+    gap: 48px;
+    align-items: center;
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    max-width: 800px;
+    width: 100%;
+  }
+  .left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    min-width: 180px;
+  }
+  .ring-label {
+    font-size: 13px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .right h2 {
+    font-size: 15px;
+    color: #444;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .module-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .module-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #555;
+  }
+  .bar-bg {
+    height: 10px;
+    background: #eee;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 1s ease;
+  }
+</style>
+</head>
+<body>
+<div class="dashboard">
+  <div class="left">
+    <span class="ring-label">Overall</span>
+    <svg id="ring" width="160" height="160"></svg>
+    <span class="ring-label" id="ring-pct" style="font-size:15px;color:#333;font-weight:600"></span>
+    <span class="ring-label">Preparedness</span>
+  </div>
+  <div class="right">
+    <h2>Preparedness by Module</h2>
+    <div id="modules"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+  // ── PASTE YOUR DATA HERE ──────────────────────────────
+  const preparednessMap = [
+  {
+    "contentID": 290,
+    "targetStagePath": "gst.2.1",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 291,
+    "targetStagePath": "gst.2.2",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 305,
+    "targetStagePath": "lhv.1.2",
+    "numberOfForms": 2,
+    "userAnswer": false
+  },
+  {
+    "contentID": 306,
+    "targetStagePath": "lhv.1.3",
+    "numberOfForms": 3,
+    "userAnswer": false
+  },
+  {
+    "contentID": 293,
+    "targetStagePath": "gst.3.1",
+    "numberOfForms": 6,
+    "userAnswer": true
+  },
+  {
+    "contentID": 294,
+    "targetStagePath": "gst.3.2",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 295,
+    "targetStagePath": "gst.3.3",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 300,
+    "targetStagePath": "lhv.0.2",
+    "numberOfForms": 2,
+    "userAnswer": true
+  },
+  {
+    "contentID": 302,
+    "targetStagePath": "lhv.0.3",
+    "numberOfForms": 1,
+    "userAnswer": false
+  },
+  {
+    "contentID": 303,
+    "targetStagePath": "lhv.0.4",
+    "numberOfForms": 6,
+    "userAnswer": false
+  },
+  {
+    "contentID": 307,
+    "targetStagePath": "lhv.1.4",
+    "numberOfForms": 15,
+    "userAnswer": false
+  },
+  {
+    "contentID": 308,
+    "targetStagePath": "lhv.1.5",
+    "numberOfForms": 1,
+    "userAnswer": false
+  },
+  {
+    "contentID": 310,
+    "targetStagePath": "smp.0.1",
+    "numberOfForms": 2,
+    "userAnswer": true
+  },
+  {
+    "contentID": 312,
+    "targetStagePath": "smp.0.2",
+    "numberOfForms": 9,
+    "userAnswer": true
+  },
+  {
+    "contentID": 314,
+    "targetStagePath": "smp.0.3",
+    "numberOfForms": 52,
+    "userAnswer": true
+  },
+  {
+    "contentID": 316,
+    "targetStagePath": "smp.0.4",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 320,
+    "targetStagePath": "smp.2",
+    "numberOfForms": 3,
+    "userAnswer": null
+  },
+  {
+    "contentID": 323,
+    "targetStagePath": "pdh.0.1",
+    "numberOfForms": 4,
+    "userAnswer": null
+  },
+  {
+    "contentID": 324,
+    "targetStagePath": "pdh.0.2",
+    "numberOfForms": 6,
+    "userAnswer": true
+  },
+  {
+    "contentID": 325,
+    "targetStagePath": "pdh.0.3",
+    "numberOfForms": 2,
+    "userAnswer": true
+  },
+  {
+    "contentID": 327,
+    "targetStagePath": "pdh.1.2",
+    "numberOfForms": 8,
+    "userAnswer": true
+  },
+  {
+    "contentID": 328,
+    "targetStagePath": "pdh.1.3",
+    "numberOfForms": 8,
+    "userAnswer": false
+  },
+  {
+    "contentID": 329,
+    "targetStagePath": "pdh.1.4",
+    "numberOfForms": 11,
+    "userAnswer": true
+  },
+  {
+    "contentID": 330,
+    "targetStagePath": "pdh.1.5",
+    "numberOfForms": 4,
+    "userAnswer": false
+  },
+  {
+    "contentID": 332,
+    "targetStagePath": "pdh.2.2",
+    "numberOfForms": 6,
+    "userAnswer": true
+  },
+  {
+    "contentID": 333,
+    "targetStagePath": "pdh.2.3",
+    "numberOfForms": 11,
+    "userAnswer": false
+  },
+  {
+    "contentID": 334,
+    "targetStagePath": "pdh.2.4",
+    "numberOfForms": 1,
+    "userAnswer": true
+  },
+  {
+    "contentID": 336,
+    "targetStagePath": "pdh.3.1",
+    "numberOfForms": 11,
+    "userAnswer": true
+  },
+  {
+    "contentID": 337,
+    "targetStagePath": "pdh.3.2",
+    "numberOfForms": 8,
+    "userAnswer": true
+  },
+  {
+    "contentID": 338,
+    "targetStagePath": "pdh.3.3",
+    "numberOfForms": 6,
+    "userAnswer": false
+  },
+  {
+    "contentID": 339,
+    "targetStagePath": "pdh.3.4",
+    "numberOfForms": 7,
+    "userAnswer": true
+  },
+  {
+    "contentID": 340,
+    "targetStagePath": "pdh.3.5",
+    "numberOfForms": 12,
+    "userAnswer": true
+  },
+  {
+    "contentID": 341,
+    "targetStagePath": "pdh.3.6",
+    "numberOfForms": 11,
+    "userAnswer": false
+  },
+  {
+    "contentID": 343,
+    "targetStagePath": "pdh.4.1",
+    "numberOfForms": 3,
+    "userAnswer": null
+  },
+  {
+    "contentID": 344,
+    "targetStagePath": "pdh.4.2",
+    "numberOfForms": 47,
+    "userAnswer": true
+  },
+  {
+    "contentID": 345,
+    "targetStagePath": "pdh.4.3",
+    "numberOfForms": 8,
+    "userAnswer": true
+  },
+  {
+    "contentID": 347,
+    "targetStagePath": "pdh.5.1",
+    "numberOfForms": 3,
+    "userAnswer": true
+  },
+  {
+    "contentID": 350,
+    "targetStagePath": "pdh.5.2",
+    "numberOfForms": 4,
+    "userAnswer": true
+  },
+  {
+    "contentID": 351,
+    "targetStagePath": "pdh.5.3",
+    "numberOfForms": 11,
+    "userAnswer": true
+  },
+  {
+    "contentID": 354,
+    "targetStagePath": "pdh.6.2",
+    "numberOfForms": 3,
+    "userAnswer": true
+  },
+  {
+    "contentID": 355,
+    "targetStagePath": "pdh.6.3",
+    "numberOfForms": 4,
+    "userAnswer": false
+  },
+  {
+    "contentID": 356,
+    "targetStagePath": "pdh.6.4",
+    "numberOfForms": 8,
+    "userAnswer": true
+  },
+  {
+    "contentID": 359,
+    "targetStagePath": "pdh.7.1",
+    "numberOfForms": 3,
+    "userAnswer": true
+  },
+  {
+    "contentID": 358,
+    "targetStagePath": "pdh.7.2",
+    "numberOfForms": 2,
+    "userAnswer": true
+  },
+  {
+    "contentID": 360,
+    "targetStagePath": "pdh.7.3",
+    "numberOfForms": 8,
+    "userAnswer": true
+  },
+  {
+    "contentID": 362,
+    "targetStagePath": "pdh.8.2",
+    "numberOfForms": 3,
+    "userAnswer": true
+  },
+  {
+    "contentID": 363,
+    "targetStagePath": "pdh.8.3",
+    "numberOfForms": 3,
+    "userAnswer": false
+  },
+  {
+    "contentID": 363,
+    "targetStagePath": "pdh.8.4",
+    "numberOfForms": 3,
+    "userAnswer": false
+  },
+  {
+    "contentID": 365,
+    "targetStagePath": "rsh.0.2",
+    "numberOfForms": 1,
+    "userAnswer": true
+  },
+  {
+    "contentID": 366,
+    "targetStagePath": "rsh.0.3",
+    "numberOfForms": 6,
+    "userAnswer": true
+  },
+  {
+    "contentID": 368,
+    "targetStagePath": "rsh.1.1",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 369,
+    "targetStagePath": "rsh.1.2",
+    "numberOfForms": 12,
+    "userAnswer": true
+  },
+  {
+    "contentID": 370,
+    "targetStagePath": "rsh.1.3",
+    "numberOfForms": 3,
+    "userAnswer": true
+  },
+  {
+    "contentID": 372,
+    "targetStagePath": "rsh.2.1",
+    "numberOfForms": 5,
+    "userAnswer": null
+  },
+  {
+    "contentID": 373,
+    "targetStagePath": "rsh.2.2",
+    "numberOfForms": 5,
+    "userAnswer": true
+  },
+  {
+    "contentID": 374,
+    "targetStagePath": "rsh.2.3",
+    "numberOfForms": 2,
+    "userAnswer": true
+  },
+  {
+    "contentID": 375,
+    "targetStagePath": "rsh.2.4",
+    "numberOfForms": 7,
+    "userAnswer": null
+  },
+  {
+    "contentID": 376,
+    "targetStagePath": "rsh.2.5",
+    "numberOfForms": 7,
+    "userAnswer": true
+  }
+];
+  // ─────────────────────────────────────────────────────
+
+  const moduleNames = {
+    gst: "Getting Started",
+    lhv: "Long-term Housing Vision",
+    smp: "Situational Mapping",
+    pdh: "Post-disaster Housing",
+    rsh: "Resilient Housing"
+  };
+
+  const moduleColors = {
+    gst: "#f48fb1",
+    lhv: "#80deea",
+    smp: "#e6d87a",
+    pdh: "#b39ddb",
+    rsh: "#a5d6a7"
+  };
+
+  // ── Overall score ─────────────────────────────────────
+  const total = preparednessMap.length;
+  const score = preparednessMap.filter(d => d.userAnswer).length;
+  const pct = score / total;
+
+  // Ring
+  const svg = d3.select("#ring");
+  const cx = 80, cy = 80, r = 64, strokeW = 14;
+  const tau = 2 * Math.PI;
+
+  const arc = d3.arc()
+    .innerRadius(r - strokeW)
+    .outerRadius(r)
+    .startAngle(0)
+    .cornerRadius(8);
+
+  const g = svg.append("g").attr("transform", `translate(${cx},${cy})`);
+
+  // Background track
+  g.append("path")
+    .datum({ endAngle: tau })
+    .attr("d", arc)
+    .attr("fill", "#eee");
+
+  // Filled arc
+  const filled = g.append("path")
+    .datum({ endAngle: 0 })
+    .attr("d", arc)
+    .attr("fill", "#1D9E75");
+
+  // Animate
+  filled.transition().duration(1200).ease(d3.easeCubicOut)
+    .attrTween("d", function(d) {
+      const interp = d3.interpolate(0, pct * tau);
+      return t => { d.endAngle = interp(t); return arc(d); };
+    });
+
+  // Centre text
+  g.append("text")
+    .attr("text-anchor", "middle")
+    .attr("dy", "0.35em")
+    .attr("font-size", "26px")
+    .attr("font-weight", "600")
+    .attr("fill", "#222")
+    .text(`${Math.round(pct * 100)}%`);
+
+  document.getElementById("ring-pct").textContent = `${score} / ${total} modules`;
+
+  // ── Module bars ───────────────────────────────────────
+  const byModule = {};
+  for (const [key, name] of Object.entries(moduleNames)) {
+    const entries = preparednessMap.filter(d => d.targetStagePath.startsWith(key));
+    const mScore = entries.filter(d => d.userAnswer).length;
+    const mTotal = entries.length;
+    byModule[key] = { name, score: mScore, total: mTotal, pct: mTotal ? mScore / mTotal : 0 };
+  }
+
+  const container = document.getElementById("modules");
+  for (const [key, mod] of Object.entries(byModule)) {
+    if (mod.total === 0) continue;
+    const pctLabel = `${Math.round(mod.pct * 100)}%`;
+    const color = moduleColors[key];
+    container.innerHTML += `
+      <div class="module-row">
+        <div class="module-label">
+          <span>${mod.name}</span>
+          <span style="color:#999">${mod.score}/${mod.total} &nbsp; ${pctLabel}</span>
+        </div>
+        <div class="bar-bg">
+          <div class="bar-fill" id="bar-${key}" style="width:0%; background:${color}"></div>
+        </div>
+      </div>`;
+  }
+
+  // Animate bars after render
+  setTimeout(() => {
+    for (const [key, mod] of Object.entries(byModule)) {
+      const el = document.getElementById(`bar-${key}`);
+      if (el) el.style.width = `${mod.pct * 100}%`;
+    }
+  }, 100);
+</script>
+</body>
+</html>

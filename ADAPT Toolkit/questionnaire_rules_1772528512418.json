@@ -1,0 +1,350 @@
+[
+  {
+    "questionContentPath": "gst.6.1.0#0",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "gst.2.1"
+  },
+  {
+    "questionContentPath": "gst.6.1.0#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "gst.2.2"
+  },
+  {
+    "questionContentPath": "gst.6.2.1#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.1.2"
+  },
+  {
+    "questionContentPath": "gst.6.2.1#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.1.3"
+  },
+  {
+    "questionContentPath": "gst.6.1.1#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "gst.3.1"
+  },
+  {
+    "questionContentPath": "gst.6.1.1#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "gst.3.2"
+  },
+  {
+    "questionContentPath": "gst.6.1.1#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "gst.3.3"
+  },
+  {
+    "questionContentPath": "gst.6.2.0#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.0.2"
+  },
+  {
+    "questionContentPath": "gst.6.2.0#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.0.3"
+  },
+  {
+    "questionContentPath": "gst.6.2.0#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.0.4"
+  },
+  {
+    "questionContentPath": "gst.6.2.1#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.1.4"
+  },
+  {
+    "questionContentPath": "gst.6.2.1#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "lhv.1.5"
+  },
+  {
+    "questionContentPath": "gst.6.3.0#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "smp.0.1"
+  },
+  {
+    "questionContentPath": "gst.6.3.0#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "smp.0.2"
+  },
+  {
+    "questionContentPath": "gst.6.3.0#5",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "smp.0.3"
+  },
+  {
+    "questionContentPath": "gst.6.3.0#7",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "smp.0.4"
+  },
+  {
+    "questionContentPath": "gst.6.3.2#0",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "smp.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.0#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.0.1"
+  },
+  {
+    "questionContentPath": "gst.6.4.0#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.0.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.0#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.0.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.1#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.1.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.1#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.1.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.1#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.1.4"
+  },
+  {
+    "questionContentPath": "gst.6.4.1#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.1.5"
+  },
+  {
+    "questionContentPath": "gst.6.4.2#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.2.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.2#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.2.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.2#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.2.4"
+  },
+  {
+    "questionContentPath": "gst.6.4.3#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.3.1"
+  },
+  {
+    "questionContentPath": "gst.6.4.3#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.3.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.3#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.3.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.3#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.3.4"
+  },
+  {
+    "questionContentPath": "gst.6.4.3#5",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.3.5"
+  },
+  {
+    "questionContentPath": "gst.6.4.3#6",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.3.6"
+  },
+  {
+    "questionContentPath": "gst.6.4.4#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.4.1"
+  },
+  {
+    "questionContentPath": "gst.6.4.4#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.4.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.4#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.4.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.5#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.5.1"
+  },
+  {
+    "questionContentPath": "gst.6.4.5#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.5.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.5#5",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.5.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.6#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.6.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.6#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.6.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.6#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.6.4"
+  },
+  {
+    "questionContentPath": "gst.6.4.7#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.7.1"
+  },
+  {
+    "questionContentPath": "gst.6.4.7#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.7.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.7#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.7.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.8#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.8.2"
+  },
+  {
+    "questionContentPath": "gst.6.4.8#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.8.3"
+  },
+  {
+    "questionContentPath": "gst.6.4.8#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "pdh.8.4"
+  },
+  {
+    "questionContentPath": "gst.6.5.0#0",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.0.2"
+  },
+  {
+    "questionContentPath": "gst.6.5.0#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.0.3"
+  },
+  {
+    "questionContentPath": "gst.6.5.1#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.1.1"
+  },
+  {
+    "questionContentPath": "gst.6.5.1#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.1.2"
+  },
+  {
+    "questionContentPath": "gst.6.5.1#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.1.3"
+  },
+  {
+    "questionContentPath": "gst.6.5.2#1",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.2.1"
+  },
+  {
+    "questionContentPath": "gst.6.5.2#2",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.2.2"
+  },
+  {
+    "questionContentPath": "gst.6.5.2#3",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.2.3"
+  },
+  {
+    "questionContentPath": "gst.6.5.2#4",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.2.4"
+  },
+  {
+    "questionContentPath": "gst.6.5.2#5",
+    "answerValue": "Yes",
+    "action": "hide",
+    "targetStagePath": "rsh.2.5"
+  }
+]

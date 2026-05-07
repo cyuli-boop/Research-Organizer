@@ -1,0 +1,10 @@
+SENDAI PRIORITY 1 — Understanding Disaster Risk
+
+✅ Have you used mapping tools (e.g., GIS, HAZUS, RAPT, etc.) before?  [smp.0.1 | Situational Mapping > Introduction to Mapping Disaster Risk ]
+✅ Have you mapped the hazards in your community?  [smp.0.2 | Situational Mapping > Map Hazards]
+✅ Have you mapped the vulnerabilities in your community?  [smp.0.3 | Situational Mapping > Map Vulnerability]
+✅ Have you mapped the risks in your community?  [smp.0.4 | Situational Mapping > Map Risk]
+❓ Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?  [smp.2 | Situational Mapping > Identify Partners and Plan Outreach]
+✅ Have you assessed previous instances of disaster declarations in your community with the goal of improving the process?  [pdh.2.2 | Post-disaster Housing > Assessing Past Experience]
+✅ Have you assessed previous experience with sheltering and temporary housing in your community with the goal of improving the process?  [pdh.3.1 | Post-disaster Housing > Assess Existing Housing Stock and Past Experience]
+✅ Have you assessed your community's existing construction capacity with the goal of determining efficacy in a disaster scenario?  [pdh.6.2 | Post-disaster Housing > Assessing Existing Construction Capacity]

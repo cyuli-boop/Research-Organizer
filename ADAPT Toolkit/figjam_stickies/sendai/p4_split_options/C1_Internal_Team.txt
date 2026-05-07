@@ -1,0 +1,7 @@
+P4 OPTION C | Sub-dim C1 — Internal Team Readiness
+
+✅ Have you created and formalized a recovery sequence of delivery?  [pdh.0.3 | Post-disaster Housing > Ratify Your Goals and Objectives]
+❌ Do you have a damage assessment team?  [pdh.2.3 | Post-disaster Housing > Assemble a Damage Assessment Team]
+✅ Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?  [pdh.2.4 | Post-disaster Housing > Training and Implementation]
+✅ Have you tested your permitting and inspections streamlining methods in scenario planning exercises?  [pdh.5.2 | Post-disaster Housing > Streamlining Your Permitting and Inspections Processes]
+✅ Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?  [pdh.5.3 | Post-disaster Housing > Implementing Streamlining Strategies]

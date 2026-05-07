@@ -1,0 +1,4296 @@
+[
+    {
+        "id": 38,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 290,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a core planning team that handles housing preparation and response for disasters?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:21.775Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-05T21:08:14.433Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 39,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 291,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Does each member of your core disaster housing planning team have clear roles and responsibilities?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 290,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:21.995Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-05T21:14:10.177Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 40,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 291,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Does each member of your core disaster housing planning team have clear roles and responsibilities?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 290,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:21.995Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-05T21:08:12.940Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 216,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 292,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a broader committee with close ties to the community informing your planning process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:22.176Z",
+            "isQuestionnaire": true,
+            "isRequired": true
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:13:34.066Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 217,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 294,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Does each member of your broader committee have clear roles and responsibilities that pertain to disaster housing planning and recovery?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 292,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:22.603Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:15:58.223Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 218,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 295,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you established formal agreements to clarify each member’s roles, capabilities, and gaps in supporting recovery and mitigation efforts?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 292,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:22.816Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-10T20:22:48.251Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 219,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 296,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a Housing Recovery and Resilience Plan? ",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:23.038Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:13:45.740Z",
+        "audit": {
+            "thread": null,
+            "version": 3
+        }
+    },
+    {
+        "id": 220,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 297,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a plan for communicating, adopting, and maintaining your disaster housing plan?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 296,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:23.258Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-10T20:22:50.692Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 556,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 293,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you ensured that your broader committee that informs the disaster housing planning process is representative of your entire community, including STT, local government, private, and nonprofit partners?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 292,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:22.381Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:13:37.230Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 560,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 297,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a plan for communicating, adopting, and maintaining your disaster housing plan?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 296,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:23.258Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:13:43.843Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 221,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 299,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Does your community have a defined, long-term housing vision?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:23.609Z",
+            "isQuestionnaire": true,
+            "isRequired": true
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:13:52.301Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 222,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 301,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you outlined specific goals that fulfill your community's long-term housing vision?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 299,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:24.029Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:19.727Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 223,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 302,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified concrete, tangible objectives to be completed that will accomplish each long-term housing goal?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 299,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:24.252Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:20.610Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 224,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 303,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you integrated your long-term housing goals and objectives into your community's current/active housing plans?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 299,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:24.471Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:22.155Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 225,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 304,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you done community outreach in the past?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:24.658Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:13:56.961Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 226,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 305,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed the effectiveness of previous community outreach?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:24.865Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:24.602Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 227,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 306,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed which outreach methods work best for each stakeholder in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:25.081Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:27.470Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 228,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 307,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you drafted community outreach materials regarding your long-term housing vision and goals?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:25.303Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:29.850Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 229,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 308,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you already begun community outreach regarding your long-term housing vision and goals?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:25.529Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-18T19:13:59.137Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 564,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 300,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you analyzed how well your current local housing plan reflects your community's long-term housing vision?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 299,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:23.818Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:13:53.423Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 565,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 305,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed the effectiveness of previous community outreach?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:24.865Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:13:56.063Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 566,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 306,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed which outreach methods work best for each stakeholder in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:25.081Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:13:56.074Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 567,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 307,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you drafted community outreach materials regarding your long-term housing vision and goals?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:25.303Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:13:56.086Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 568,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 308,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you already begun community outreach regarding your long-term housing vision and goals?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 304,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:25.529Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:13:56.096Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 230,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 309,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you mapped your community's current and future hazards, vulnerabilities, and risks?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:25.713Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:02.438Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 231,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 311,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified the hazards in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:26.146Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:35.818Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 232,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 312,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you mapped the hazards in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:26.345Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:36.668Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 233,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 313,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified the vulnerabilities in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:26.573Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:37.398Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 234,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 314,
+            "number": 5,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you mapped the vulnerabilities in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:26.778Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:38.202Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 235,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 315,
+            "number": 6,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified risks in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:26.993Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:38.773Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 236,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 316,
+            "number": 7,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you mapped the risks in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:27.226Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:39.640Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 237,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 317,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you built scenarios to test your disaster response and/or housing recovery plans?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:27.407Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:40.555Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 238,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 318,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "In your scenario planning exercises, have you created a \"most likely\" hazard scenario?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 317,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:27.626Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:41.364Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 239,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 319,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "In your scenario planning exercises, have you created a \"most extreme\" hazard scenario?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 4448,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:27.847Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:42.308Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 240,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 320,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:28.026Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:43.166Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 241,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 320,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you reached out to specific community partners that are impacted by the hazards, vulnerabilities, and/or risks you have mapped?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:28.026Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": null
+        },
+        "created": "2026-03-11T05:13:43.167Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 574,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 310,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you used mapping tools (e.g., GIS, HAZUS, RAPT, etc.) before?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 309,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:25.931Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:03.438Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 33,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 335,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you mapped and analyzed the options for sheltering and temporary housing in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:31.208Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:02.127Z",
+        "audit": {
+            "thread": null,
+            "version": 5
+        }
+    },
+    {
+        "id": 242,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 321,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you set recovery objectives and priorities, and understand how they apply in various scenarios and segments of the recovery timeline?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:28.198Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:48.795Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 243,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 322,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified how your housing priorities will apply to recovery?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 321,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:28.417Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:10.595Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 244,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 323,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you set housing recovery objectives for each part of the recovery timeline?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 321,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:28.629Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:51.690Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 245,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 323,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you set housing recovery objectives for each part of the recovery timeline?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 321,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:28.629Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": null
+        },
+        "created": "2026-03-11T05:13:51.691Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 246,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 324,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tested your housing priorities in the context of the most likely and most extreme scenario?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 321,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:28.847Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:11.954Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 247,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 325,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you created and formalized a recovery sequence of delivery?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 321,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:29.053Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:55.440Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 248,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 326,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified the federal, STT, and local grey-skies and blue-skies housing programs relevant to your community, and have team members assigned to handle said programs?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:29.240Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:13.565Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 249,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 331,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a damage assessment team, and are they able to request declarations and conduct damage assessments?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:30.332Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:57.943Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 250,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 332,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed previous instances of disaster declarations in your community with the goal of improving the process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 331,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:30.531Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:13:58.812Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 251,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 333,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a damage assessment team?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 331,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:30.830Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:13:59.974Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 252,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 334,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Is your team trained to conduct a damage assessment and activate federal disaster declaration programs?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 4405,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:31.029Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:00.957Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 254,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 336,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed previous experience with sheltering and temporary housing in your community with the goal of improving the process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 335,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:31.436Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:03.438Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 255,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 337,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have internal and/or external databases for sheltering and temporary housing?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 335,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:31.652Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:04.317Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 256,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 338,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you mapped your sheltering and temporary housing options?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 335,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:31.871Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:14:04.957Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 257,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 339,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Has your team assessed the temporary direct housing options?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 335,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:32.065Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:05.888Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 258,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 340,
+            "number": 5,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tested your sheltering and temporary housing options in the context of the most likely and most extreme scenario?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 335,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:32.281Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:06.819Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 259,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 341,
+            "number": 6,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you made agreements and/or contracts about housing recovery with local contractors, utility providers, neighboring localities, and other partners that are necessary for effective sheltering and temporary housing assistance?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 335,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:32.516Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:14:07.833Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 260,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 342,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Has your community created and/or modified ordinances and regulations that aid the disaster housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:32.700Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:08.887Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 261,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 343,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 342,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:32.903Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:11.652Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 262,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 343,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you analyzed the types of ordinances available to your community in terms of their specificity, jurisdiction, and scope?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 342,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:32.903Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": null
+        },
+        "created": "2026-03-11T05:14:09.897Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 265,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 344,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you examined potential changes to ordinances and policies related to demolition, debris management, repair construction, rebuilding, temporary housing construction, land use, environmental management, and HOA/condo rules?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 342,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:33.118Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:26.807Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 266,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 345,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tested the impacts of changes to ordinances and policies in the context of most likely and most extreme scenarios?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 4417,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:33.357Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:13.854Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 267,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 346,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed and/or amended your disaster-related permitting and inspections processes?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:33.550Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:15.342Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 268,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 347,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Is your community's permitting and inspections process laid out such that it is clear and comprehensible to your planning team(s)?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 346,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:33.772Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:16.205Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 269,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 348,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed your permitting and inspections process in the context of disaster recovery?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 346,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:33.980Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:17.754Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 270,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 349,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you determined ways to streamline the permitting and inspections process in the wake of a disaster?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 346,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:34.204Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:19.302Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 271,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 350,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tested your permitting and inspections streamlining methods in scenario planning exercises?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 346,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:34.423Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:22.116Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 272,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 351,
+            "number": 5,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you implemented your strategies to expand your post-disaster permitting and inspections capacity?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 346,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:34.638Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:23.752Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 273,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 352,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed your current construction capacity (i.e., labor, material, costs) in the context of disaster recovery needs?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:34.817Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:25.165Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 274,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 353,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Are you familiar with current local ordinances that address your construction capacity?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 352,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:35.033Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:14:26.447Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 275,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 354,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed your community's existing construction capacity with the goal of determining efficacy in a disaster scenario?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 352,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:35.253Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:27.061Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 276,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 355,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you planned to change any ordinances that would help strengthen local construction capacity during disaster recovery?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 352,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:35.478Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:14:27.944Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 277,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 356,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have agreements and/or contracts with potential partners (e.g., contractors, labor unions, material suppliers, etc.) that contribute to your community's construction capacity?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 352,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:35.695Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:30.322Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 280,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 357,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Do you have a plan in place to ensure housing equity in the aftermath of a disaster?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:35.878Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:31.559Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 281,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 358,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Does your plan have specific measures to prevent housing discrimination?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 357,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:36.081Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:32.704Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 282,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 359,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tailored your plan to account for tribal cooperative lands, unclear land ownership titles, and informal leases?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 357,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:36.305Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:34.411Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 283,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 360,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "ask": "Have you connected with community partners for feedback on the inclusivity and equity of your plan?",
+                "format": "radio",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 357,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:36.521Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:35.536Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 284,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 361,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you prioritized federal and state post-disaster housing assistance programs based on effectiveness and compatibility with your community's context?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false
+            },
+            "created": "2026-03-03T10:37:36.710Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:36.046Z",
+        "audit": {
+            "thread": null,
+            "version": 2
+        }
+    },
+    {
+        "id": 285,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 362,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 361,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:36.917Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:38.155Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 286,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 363,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 361,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:37.154Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-11T05:14:40.727Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 287,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 364,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you compared and prioritized state and federal programs for permanent housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 361,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:37.371Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:40.739Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 578,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 327,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed existing federal grey-skies and blue skies housing programs?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 326,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:29.456Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:14.489Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 579,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 328,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you assessed the existing state, tribe, and territory roles in housing programs?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 326,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:29.681Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-18T19:14:16.149Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 581,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 329,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you planned for federal and STT programs involving sheltering, temporary housing, and permanent housing?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 326,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:29.900Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:16.647Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 582,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 330,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you determined which members of your team are responsible for each program?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 326,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:30.138Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "No"
+        },
+        "created": "2026-03-18T19:14:17.520Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 587,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 362,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you compared and prioritized state and federal programs for sheltering and transitional housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 361,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:36.917Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:14:34.706Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 588,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 363,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you compared and prioritized state and federal programs for temporary housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 361,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:37.154Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:14:34.717Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 589,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 364,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you compared and prioritized state and federal programs for permanent housing based on how difficult they would be to implement and how much impact they would have in your community's housing recovery process?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 361,
+                "showWhenOptionSelected": "Yes"
+            },
+            "created": "2026-03-03T10:37:37.371Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": null,
+        "created": "2026-03-18T19:14:34.728Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 288,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 365,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified housing resilience goals and objectives for your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:37.555Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:43.742Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 289,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 366,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tested your resilience goals and objectives in scenario planning exercises?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 365,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:37.780Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:41.334Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 290,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 367,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Does your community have a mitigation strategy?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:37.972Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:46.050Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 291,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 368,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you set a post-disaster rebuilding strategy for your community that considers both the relocation of development to safer areas and the implementation of new, disaster-resilient building standards?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 367,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:38.166Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:43.064Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 292,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 369,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "To encourage safer rebuilding, has your community implemented incentives that include updated zoning requirements, tax rate adjustments, and construction standards?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 367,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:38.381Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:47.609Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 293,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 370,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you tested your housing resilience measures using both likely and extreme disaster scenarios?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 367,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:38.589Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:48.990Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 295,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 371,
+            "number": 0,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you already applied for federal and/or state mitigation and resilience programs?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:38.777Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:50.095Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 296,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 372,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.007Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:52.958Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 297,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 372,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.007Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:52.958Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 298,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 372,
+            "number": 1,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified, assessed, and planned for federal funding opportunities aimed at building housing resilience in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.007Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": null
+        },
+        "created": "2026-03-11T05:14:52.967Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 299,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 373,
+            "number": 2,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you identified, assessed, and planned for STT funding opportunities aimed at building housing resilience in your community?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.231Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:52.970Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 300,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 374,
+            "number": 3,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you reviewed the equity of your housing resilience plans, specifically addressing potential sources of discrimination, coercion, and bias?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.452Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:46.790Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 301,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 375,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.678Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-18T19:14:47.680Z",
+        "audit": {
+            "thread": null,
+            "version": 1
+        }
+    },
+    {
+        "id": 302,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 375,
+            "number": 4,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you established relationships and agreements with local partners (including planning, government, and community organizations) that can help your community work towards a more resilient housing future?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.678Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": null
+        },
+        "created": "2026-03-11T05:14:55.033Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    },
+    {
+        "id": 303,
+        "project": {
+            "uuid": "8954aa1e-c88d-4465-8e7e-b1e4301e744d",
+            "created": "2026-03-03T10:56:37.599Z",
+            "updated": "2026-03-03T10:56:37.599Z",
+            "region": {
+                "id": 7099,
+                "subdivisionType": "city",
+                "name": "fairbanks",
+                "abbreviation": null,
+                "path": "alaska.fairbanks north star.fairbanks"
+            }
+        },
+        "content": {
+            "id": 376,
+            "number": 5,
+            "type": "form",
+            "properties": {
+                "format": "radio",
+                "ask": "Have you begun outreach to engage the public around your community's progress towards its resilient housing goals?",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "useSmartWeave": false,
+                "isChildQuestion": true,
+                "parentContentId": 371,
+                "showWhenOptionSelected": "Yes",
+                "childQuestions": []
+            },
+            "created": "2026-03-03T10:37:39.895Z",
+            "isQuestionnaire": true,
+            "isRequired": false
+        },
+        "input": {
+            "selected": "Yes"
+        },
+        "created": "2026-03-11T05:14:56.350Z",
+        "audit": {
+            "thread": null,
+            "version": null
+        }
+    }
+]
+
+
+
